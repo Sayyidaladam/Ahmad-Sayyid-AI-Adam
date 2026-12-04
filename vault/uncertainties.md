@@ -9,3 +9,10 @@ Append open uncertainties here, matching the uncertainty references in decision 
 - Whether AI can meet the "mutual" half of any obligation-bearing relationship is unresolved.
 - H3 — "fraternity requires mutual moral agency and therefore cannot currently apply to AI" — is untested. Until the ontology-failure and non-falsifiability tests are run against it, no AI APPLICATION step may treat DEC-001's REFRAME as settled.
 - The 'illah of ukhuwah in its textual sources, and whether AI plausibly shares it, remains an open scholarly question (see CHANGELOG VER-005).
+
+---
+
+## UNC-002 — Duties *to* a non-agent, and the name "ukhuwah" (opened 2026-12-03)
+
+- DEC-002's narrowing leans on CLM-002 (one-sided obligation). The standing objection is the indirect-duty problem: duties *regarding* an entity (do not be cruel to it, do not waste it) may be duties owed to oneself, to God, or to other humans — not duties *to* the entity. If that objection holds in full, the narrowed concept is an ethic of human conduct around AI, and calling it a *relationship* at all needs fresh argument.
+- Whether a one-sided normative category may still bear the name *ukhuwah* depends on the 'illah identification and typology check (`research/illah-ukhuwwah-dossier.md`, draft): on the classical candidate 'illahs mapped there (shared faith; shared human origin), AI does not share the 'illah, which routes the concept toward NORMATIVE_CATEGORY or SYNONYM rather than analogical extension.
