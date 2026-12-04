@@ -10,6 +10,8 @@ Append open uncertainties here, matching the uncertainty references in decision 
 - H3 — "fraternity requires mutual moral agency and therefore cannot currently apply to AI" — is untested. Until the ontology-failure and non-falsifiability tests are run against it, no AI APPLICATION step may treat DEC-001's REFRAME as settled.
 - The 'illah of ukhuwah in its textual sources, and whether AI plausibly shares it, remains an open scholarly question (see CHANGELOG VER-005).
 
+**Addendum (2026-12-03, VER-025 — the text above is preserved as opened):** two of this uncertainty's three items have since been worked. (i) H3 **was tested** — the ontology-failure and non-falsifiability tests named above were run and produced DEC-002 (NARROW); DEC-001's REFRAME may no longer be treated as unsettled *on H3's account*. (ii) The 'illah question was decided on both routes open to it: the classical route terminates at NORMATIVE_CATEGORY (DEC-004) and the reconstruction route at form-precedent (DEC-006). What remains open from UNC-001 is its first item in general form — whether AI can meet the "mutual" half of any obligation-bearing relationship — which is now carried in narrower, live forms by UNC-002 (the *to/regarding* problem) and UNC-003 (instituted bonds with a non-party object).
+
 ---
 
 ## UNC-002 — Duties *to* a non-agent, and the name "ukhuwah" (opened 2026-12-03)

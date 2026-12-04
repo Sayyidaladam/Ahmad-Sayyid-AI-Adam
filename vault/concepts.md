@@ -18,3 +18,4 @@ Recorded 2026-12-03 from the worked example in `examples/example-research.md`, w
 - **Evidence:** EVD-001 — users report companionship-like value from AI interaction (self-report; low inference confidence for anything beyond the report itself).
 - **Objections:** "companionship" may already do all the work H2 wants to assign to "fraternity".
 - **Unresolved questions:** does companionship, as normally used, actually exclude obligation, or just not require it?
+- **Addendum (2026-12-03, VER-025):** the line above this card's header noting "H3 untested" reflects the recording date. H3 was tested later the same day (DEC-002, NARROW — see `vault/decisions.md`), and this concept's evidence was formalized as EVD-001 in `vault/evidence.md`. The card's status remains **candidate**.

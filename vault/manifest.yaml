@@ -3,11 +3,22 @@ version: 9.0
 focus: human-AI fraternity
 philosophical_horizon: Ukhuwah Dzakaiyah
 candidate_framework: HAFF
-state: PASSAGES
-current_mode: PASSAGE
+state: CLAIMS
+current_mode: CLAIM
 last_updated: 2026-12-03
 public_lab: https://sayyidaladam.github.io/Ahmad-Sayyid-AI-Adam/
 notes: >
+  Update 2026-12-03 (VER-025): the full claim graph is formalized in
+  vault/claim-graph.md — every recorded card (CPT-001, H1, CLM-001..004,
+  THY-001, DEC-001..006, UNC-001..003, EVD-001, SRC-001..009, PSG-001..010)
+  as a node, 36 edges in the schemas/claim.yaml vocabulary with a stated
+  basis per edge, explicit non-edges, the five core queries answered, and
+  gaps listed (H2 and the lens document still lack vault cards). EVD-001
+  carded in vault/evidence.md; stale "H3 untested" lines in CPT-001 and
+  UNC-001 corrected by dated addenda. State advances PASSAGES -> CLAIMS:
+  the CLAIMS-stage work the VER-022 scope note named as ahead is now done
+  for all recorded material. EVIDENCE-state work (per-passage evidence
+  cards with separated confidence levels) remains ahead.
   Update 2026-12-03 (VER-022): route (d) attempted and decided (DEC-006,
   REFRAME to form-precedent); source and passage cards formalized for the
   active research line (SRC-001..009 in vault/sources.md, PSG-001..010 in
