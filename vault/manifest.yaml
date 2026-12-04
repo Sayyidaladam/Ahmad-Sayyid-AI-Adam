@@ -3,11 +3,23 @@ version: 9.0
 focus: human-AI fraternity
 philosophical_horizon: Ukhuwah Dzakaiyah
 candidate_framework: HAFF
-state: EVIDENCE
-current_mode: EVIDENCE
+state: CONTROVERSIES
+current_mode: CONTROVERSY
 last_updated: 2026-12-03
 public_lab: https://sayyidaladam.github.io/Ahmad-Sayyid-AI-Adam/
 notes: >
+  Update 2026-12-03 (VER-029): CONTROVERSIES-state work is done for all
+  recorded material — vault/controversies.md cards the four recorded
+  disputes (CTR-001 duties to vs regarding AI; CTR-002 the ASM-001
+  premise; CTR-003 the ukhuwwah name for instituted bonds with a
+  non-party object; CTR-004 the "mutual half" question, dissolved by
+  DEC-002's narrowing rather than resolved), each with both sides, its
+  status, and what would settle it. No controversy is resolved by being
+  carded; the project has so far advanced by narrowing around them.
+  State advances EVIDENCE -> CONTROVERSIES. Next canonical stage:
+  MECHANISMS (HAFF's stated mechanism — relational framing raising duty
+  salience, bounded by the reciprocity ceiling — is the recorded
+  candidate material).
   Update 2026-12-03 (VER-028): EVIDENCE-state work is done for all
   recorded material — vault/evidence.md now carries per-passage evidence
   cards EVD-002..011 (one per passage PSG-001..010) alongside EVD-001,
