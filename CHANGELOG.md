@@ -124,3 +124,20 @@ Recorded per `core/versioning.md`: later entries do not erase earlier reasoning.
 
 ## Self-audit note (V9)
 VER-013 through VER-015 came from applying `core/adversarial-development.md` to the V8 files themselves: checking every cross-reference actually resolves, every promised file exists and is linked from where it was promised, and every new field matches established notation. The Workflow step-numbers cited in V8's "Bundled resources" (steps 3–4, 6, 7, 11, 13) were checked line-by-line against the current Workflow list and are correct — recorded here as a checked-and-passed result, per the rule to preserve negative and null findings, not only positive ones.
+
+## VER-016 — Validator existed but nothing ran it; extract workflow failed without its zip
+- OLD_VERSION: 9.0 / NEW_VERSION: 9.0 (infrastructure only — no method change)
+- OLD: `scripts/validate_project.py` was only ever run by hand; `.github/workflows/extract-skill.yml` hard-failed (`test -f`) on any manual dispatch after the zip was deleted from the repo.
+- NEW: added `.github/workflows/validate.yml` running the validator on push, PR, and dispatch; the extract workflow now skips cleanly with a notice when no zip is present.
+- REASON: VER-002's regression check only protects the project if something actually runs it.
+- TRIGGERING_EVIDENCE: `.github/workflows/` contained only `extract-skill.yml`; git history shows the zip deleted in 8a8dcb3 while the workflow still required it.
+- IMPLICATIONS / UNRESOLVED_QUESTIONS: none.
+
+## VER-017 — The vault was empty: the worked example had never been recorded, and no benchmark had ever been run
+- OLD_VERSION: 9.0 / NEW_VERSION: 9.0 (research state only — no method change)
+- OLD: every `vault/*.md` log was at its empty template text and the manifest sat at state QUESTION with `current_mode: null`, although `examples/example-research.md` already contained a filled concept card (CPT-001), a decision card (DEC-001, REFRAME), and an applied adversarial test. No benchmark result existed anywhere.
+- NEW: CPT-001, DEC-001, the failed-as-stated H1, and UNC-001 (H3 untested; the 'illah question) are recorded in the vault logs, explicitly marked as originating from the illustrative worked example; BM-001 was run and scored PROVISIONAL PASS in `benchmarks/results.md` against `rubric.md`; manifest advanced to state CONCEPTS, mode CONCEPT, with `last_updated` and the public lab URL.
+- REASON: SKILL.md's State persistence rule says a filled card goes into the matching log, not just into a response — the example run was the project's only run, and it lived outside the vault.
+- TRIGGERING_EVIDENCE: `vault/concepts.md`, `claims.md`, `theories.md`, `decisions.md`, `rejected-hypotheses.md`, `uncertainties.md` all read "No … recorded yet" at audit (2026-12-03).
+- IMPLICATIONS: DEC-001's REFRAME is now the project's recorded position — with its caveats attached. It is not a settled conclusion: H3 is untested and the 'illah/typology gates are unpassed.
+- UNRESOLVED_QUESTIONS: H3 (ontology-failure and non-falsifiability tests); whether HAFF can be stated in a form that reaches the Theory gate; BM-002–BM-005 unrun.

@@ -9,8 +9,11 @@ This is not a claim that human-AI fraternity exists, or that AI has consciousnes
 - Method, rules, and bundled resources: [SKILL.md](SKILL.md)
 - What changed between versions and why: [CHANGELOG.md](CHANGELOG.md)
 
+## Public lab
+An interactive public introduction to this project — the question, the method, the tests, and the current state of the vault: **https://sayyidaladam.github.io/Ahmad-Sayyid-AI-Adam/**
+
 ## Status
-Experimental. Current state: `vault/manifest.yaml`.
+Experimental. Current state: `vault/manifest.yaml` (state: CONCEPTS; HAFF is a candidate framework and does not yet pass the Theory gate in SKILL.md).
 
 ## License
 MIT — see [LICENSE](LICENSE).
