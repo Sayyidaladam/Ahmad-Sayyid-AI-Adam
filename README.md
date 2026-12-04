@@ -13,7 +13,7 @@ This is not a claim that human-AI fraternity exists, or that AI has consciousnes
 An interactive public introduction to this project — the question, the method, the tests, and the current state of the vault: **https://sayyidaladam.github.io/Ahmad-Sayyid-AI-Adam/**
 
 ## Status
-Experimental. Current state: `vault/manifest.yaml` (state: CONCEPTS; HAFF is a candidate framework and does not yet pass the Theory gate in SKILL.md).
+Experimental. Current state: `vault/manifest.yaml` (state: VERSIONED_OUTPUT — the recorded line has passed through all thirteen canonical states; HAFF v0.2 is a candidate framework and does not yet pass the Theory gate in SKILL.md, and its propositions P1/P2 remain untested).
 
 ## License
 MIT — see [LICENSE](LICENSE).
