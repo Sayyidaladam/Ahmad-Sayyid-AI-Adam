@@ -26,6 +26,7 @@ The project's claim graph, formalized over **all** cards recorded in the vault t
 | UNC-001 | uncertainty | can AI meet the "mutual" half of an obligation-bearing relation? | open, partially superseded (see addendum) | vault/uncertainties.md |
 | UNC-002 | uncertainty | duties *to* vs *regarding* a non-agent; the name "ukhuwah" | open | vault/uncertainties.md |
 | UNC-003 | uncertainty | instituted bonds whose object cannot be a party; instituted vs verbal framing | open | vault/uncertainties.md |
+| PRP-001..002 | propositions | P1: fraternity framing strengthens duty-of-care practice; P2: HAFF's residue beyond partnership+stewardship is standing/non-abandonment | both UNTESTED; PRP-002 load-bearing | vault/propositions.md |
 | MEC-001 | mechanism | relational framing -> duty salience (HAFF's mechanism; governor: reciprocity ceiling) | stated, untested | vault/mechanisms.md |
 | CTR-001..004 | controversies | duties to vs regarding AI; the ASM-001 premise; the ukhuwwah name for non-party instituted bonds; the "mutual half" question (dissolved) | CTR-001/002/003 open; CTR-004 dissolved by narrowing | vault/controversies.md |
 | EVD-001..011 | evidence | EVD-001: users report companionship-like value (self-report); EVD-002..011: per-passage evidence cards for PSG-001..010, three confidence levels separated | carded VER-025 (EVD-001) and VER-028 (EVD-002..011) | vault/evidence.md |
