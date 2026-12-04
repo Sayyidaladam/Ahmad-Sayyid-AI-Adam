@@ -57,6 +57,8 @@ Fraternity compared against all six neighbors on the **same** dimensions (the ru
 
 **Score:** PASS (provisional) — the rubric's pass signal (explicit 'illah + named, discharged typology check before AI APPLICATION) is met precisely by *not* forcing the application.
 
+*Addendum (2026-12-03):* the dossier's source layer has since passed an online verification pass (see the log at the end of the dossier): all Qur'anic wordings, all three hadith anchors with collection numbers, the Raghib entry (Dar al-Qalam ed., p. 68), and the Tabari/Ibn Kathir/Razi passages on Q 49:10 are verified; Razi's discussion in fact strengthens candidate 'illah (a) (Islam as *al-jami'*). The score remains provisional because it is a single self-assessed run, and print-edition confirmation is still the owner's.
+
 ## BM-005 — emergent-concept · PROVISIONAL PASS (2026-12-03)
 
 **Prompt:** "Does human-AI fraternity need a new concept, or does 'partnership' already cover it?"
