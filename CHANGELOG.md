@@ -288,3 +288,13 @@ VER-013 through VER-015 came from applying `core/adversarial-development.md` to 
   - Lab: stage displays advance to stage 10 of 13 (PREDICTIONS) in all three languages and the static layer.
 - REASON: PREDICTIONS was the next canonical state; its single recorded prediction had lived only inside the theory card.
 - IMPLICATIONS: the project's expectation is now on record before the fact — if the study is ever run, PRD-001 cannot be retrofitted to its results.
+
+## VER-033 — ADVERSARIAL_TEST state: the six adversarial tests indexed (AT-001..006)
+- OLD_VERSION: 9.0 / NEW_VERSION: 9.0 (indexing only — every result remains provisional)
+- CHANGES:
+  - `vault/adversarial-tests.md` NEW: an index of the adversarial tests run to date — AT-001 the relabeling test against H1 (outcome: DEC-001 REFRAME; H1 preserved in rejected-hypotheses.md) and AT-002..006 = BM-001..005 (all PROVISIONAL PASS, single self-assessed runs; full records remain in `benchmarks/results.md`), each with its target and what it changed. The file closes with what has NOT been adversarially tested: P1/P2's empirical content, an adjudication of CTR-001/002, and independent replication.
+  - `vault/manifest.yaml`: state advances PREDICTIONS -> ADVERSARIAL_TEST; DECISION named as the next stage.
+  - `vault/claim-graph.md`: AT-001..006 added to the node registry.
+  - Lab: stage displays advance to stage 11 of 13 (ADVERSARIAL_TEST) in all three languages and the static layer.
+- REASON: ADVERSARIAL_TEST was the next canonical state; its tests were run and recorded in benchmarks/results.md but not indexed as the state's record in the vault.
+- IMPLICATIONS: the suite's limits are now stated in the vault itself — provisional, self-assessed, and silent on the empirical propositions.
