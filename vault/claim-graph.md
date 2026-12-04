@@ -123,6 +123,8 @@ All benchmark scores remain **provisional** (single, self-assessed runs — `ben
 
 ## Diagram (core graph; SRC/PSG grounding edges omitted for legibility)
 
+*Update (VER-036): the diagram below is the VER-025 core graph. Card groups formalized after VER-025 — H2's card and SRC-010 (VER-027), EVD-002..011 (VER-028), CTR-001..004 (VER-029), MEC-001 (VER-030), PRP-001..002 (VER-031), PRD-001 (VER-032), AT-001..006 (VER-033), OUT-001..004 (VER-035) — are in the node registry above but are not drawn here, for the same legibility reason.*
+
 ```mermaid
 graph LR
   H1 -->|CONTRADICTS| CPT001[CPT-001]
