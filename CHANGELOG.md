@@ -237,3 +237,14 @@ VER-013 through VER-015 came from applying `core/adversarial-development.md` to 
   - Lab: SRC-010 displayed in the sources list in all three languages.
 - REASON: the claim-graph formalization (VER-025) named exactly these two gaps; the owner asked for the lab's unfinished work to be carried through automatically.
 - IMPLICATIONS: the graph is now fully source-backed for all recorded material; the only remaining formalization gap is the EVIDENCE state's per-passage evidence cards.
+
+## VER-028 — EVIDENCE state: per-passage evidence cards EVD-002..011
+- OLD_VERSION: 9.0 / NEW_VERSION: 9.0 (formalization only — no research outcome changes)
+- CHANGES:
+  - `vault/evidence.md`: ten per-passage evidence cards added (EVD-002..011, one per passage PSG-001..010), each following `schemas/evidence.yaml` — claim/source IDs, bounded interpretation, a named rival explanation, and the three confidence levels reported separately. Recorded pattern: evidence confidence is high for most texts (medium for the two Sirah-transmitted passages); interpretation high or medium; **inference confidence toward any AI application is low on every card**.
+  - `vault/manifest.yaml`: state advances CLAIMS -> EVIDENCE (current_mode EVIDENCE), with a VER-028 note naming CONTROVERSIES as the next canonical stage.
+  - `vault/claim-graph.md`: EVD registry row extended to EVD-001..011; the EVIDENCE gap closed with a dated note.
+  - Lab: stage displays advance to stage 6 of 13 (EVIDENCE) in all three languages and the static layer (hero chip, dashboard card, Section 4 intro, 13-stage pipe position, citation box); the vault-summary JSON download now reports vault_state EVIDENCE (it had lagged at PASSAGES since VER-025).
+  - Lab accuracy fix carried along: SRC-010 (the project's internal lens document) no longer wears the "TERVERIFIKASI DARING / verified online" badge — it carries a "DOKUMEN INTERNAL / INTERNAL DOCUMENT" label instead, and the sources subtitle in all three languages now distinguishes the online-checked classical sources from the one internal card.
+- REASON: EVIDENCE was the next canonical state named by the VER-025/027 notes; the owner asked for the lab's unfinished work to be carried through automatically.
+- IMPLICATIONS: passage→claim grounding is now backed by explicit evidence cards; nothing about the research outcomes changes — HAFF remains a v0.2 candidate with P1/P2 untested, and the low inference levels are the formal record of why.
