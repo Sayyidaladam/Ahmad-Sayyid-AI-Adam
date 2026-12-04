@@ -1,6 +1,6 @@
 # Dossier (DRAF): The 'Illah of Ukhuwah — Textual and Classical Preparation
 
-**Status: DRAFT research preparation, 2026-12-03.** Prepared for scholarly verification by the project owner. Paraphrases only — no quotation in this file may be cited until checked against the edition named. This dossier does the preparatory work for stages 1–3 of `core/islamic-reconstruction.md`; it does **not** perform CONTEMPORARY RECONSTRUCTION or AI APPLICATION, and it does not settle the 'illah question recorded as open in CHANGELOG VER-005 and UNC-001/UNC-002.
+**Status: DRAFT research preparation, 2026-12-03; verification pass 2026-12-03 (see log at the end).** Most items below have now been checked against online editions of the named sources and are marked VERIFIED with exact references; the dossier remains a draft because print-edition page checks and the owner's scholarly sign-off are still outstanding, and because its analytical conclusions (stages 3+) are the project's own, not the sources'. This dossier does the preparatory work for stages 1–3 of `core/islamic-reconstruction.md`; it does **not** perform CONTEMPORARY RECONSTRUCTION or AI APPLICATION, and it does not settle the 'illah question recorded as open in CHANGELOG VER-005 and UNC-001/UNC-002.
 
 ## Stage 1 — Textual meaning: the Qur'anic field of ikhwah/ukhuwah
 
@@ -14,16 +14,17 @@
 | Q 17:27 — *inna al-mubadhdhirīna kānū ikhwāna al-shayāṭīn* | The wasteful are "brothers of the devils" | The word *ikhwān* itself carries a resemblance-in-conduct sense, in a condemnatory metaphor — evidence of the term's semantic range, weak as a normative 'illah. |
 | Q 12 (Yusuf) and kinship uses | *Ikhwah* as blood brothers | The lexical root sense: shared birth/parentage. |
 
-**Hadith anchors (wording to be verified against the collections before any citation):**
-- "Al-muslimu akhu al-muslim: lā yaẓlimuhu wa-lā yuslimuh" — the Muslim is the brother of the Muslim (al-Bukhari; Muslim). The bond is immediately cashed out as obligations of non-wronging and non-abandonment.
-- The likeness of the believers in mutual affection, mercy, and compassion as one body (al-Bukhari; Muslim).
-- "None of you believes until he loves for his brother what he loves for himself" (al-Bukhari; Muslim) — again faith-indexed.
+**Hadith anchors (wordings VERIFIED 2026-12-03 against sunnah.com's collection texts):**
+- "Al-muslimu akhu al-muslim: lā yaẓlimuhu wa-lā yuslimuh" — the Muslim is the brother of the Muslim (al-Bukhari 2442, Kitab al-Mazalim; Muslim 2580). The bond is immediately cashed out as obligations of non-wronging and non-abandonment.
+- The likeness of the believers in mutual affection, mercy, and compassion as one body (al-Bukhari 6011; Muslim 2586).
+- "None of you believes until he loves for his brother what he loves for himself" (al-Bukhari 13; Muslim 45) — again faith-indexed.
 
 ## Stage 2 — Classical interpretation (paraphrase, editions to verify)
 
-- **Al-Raghib al-Isfahani, *Mufradat alfaz al-Qur'an*, entry أخ:** the brother is originally one who shares in birth; the term is then extended to one who shares in tribe, religion, craft, affection, or other bonds. The classical lexicon itself therefore records both the kinship core and principled extensions.
-- **Al-Tabari and Ibn Kathir on Q 49:10:** the brotherhood intended is the brotherhood of religion (*al-ukhuwah fi al-din* / *ukhuwat al-iman*) — Ibn Kathir glosses the verse as making all Muslims brothers in religion, and pairs it with the hadith anchors above.
-- **Fakhr al-Din al-Razi on Q 49:10:** discusses why the bond is named brotherhood — its strength and the obligations modeled on the fraternal relation — a discussion the verifier should read in full before relying on any single line of it.
+- **Al-Raghib al-Isfahani, *Mufradat alfaz al-Qur'an*, entry أخ (VERIFIED, Dar al-Qalam ed., ed. Safwan 'Adnan Dawudi, p. 68):** *al-akh* is originally one who shares with another in birth — from both parents, from one of them, or by suckling — and is then used metaphorically for anyone who shares with another in tribe, religion, craft, dealings (*mu'amalah*), affection, or other such bonds. The classical lexicon itself therefore records both the kinship core and principled extensions.
+- **Al-Tabari on Q 49:10 (VERIFIED, *Jami' al-Bayan*):** the believers are brothers *fi al-din* — in religion.
+- **Ibn Kathir on Q 49:10 (VERIFIED, *Tafsir al-Qur'an al-'Azim*):** glosses the verse "all of them are brothers in religion" and supports it with precisely the hadith anchors above (al-muslim akhu al-muslim; the one-body likeness; the believer-to-believer-as-a-building hadith).
+- **Fakhr al-Din al-Razi on Q 49:10 (VERIFIED, *Mafatih al-Ghayb*, ad loc.; cited at 28/107 in the edition used by al-Dorar al-Saniyyah):** three points now checked in the text — (i) he reports the linguistic distinction between *ikhwah* (brothers by kinship) and *ikhwan* (brothers by friendship) and reads the verse's *ikhwah* as stressing that what is between believers is as between kin-brothers, with Islam in the place of the father; (ii) he argues *innama* is restrictive (*lil-hasr*): there is no brotherhood except among believers, "because Islam is the unifier (*al-jami'*)"; (iii) he discusses the inheritance consequences of that restriction. Point (ii) is directly relevant to stage 3: in Razi's analysis the operative common factor — the closest thing in his discussion to an 'illah — is Islam/iman itself, which strengthens candidate (a).
 
 No consensus is manufactured here: what the classical layer shows plainly is that the *normative* ukhuwah of the texts is carried by shared faith/commitment, while the *lexical* layer allows resemblance-based extension in non-normative registers (Q 17:27 being the Qur'an's own example).
 
@@ -40,4 +41,20 @@ No consensus is manufactured here: what the classical layer shows plainly is tha
 
 - It establishes, provisionally and subject to verification: on the classical candidates (a) and (b), analogical extension of normative ukhuwah to AI **fails** — which is a valid result under `core/islamic-reconstruction.md`, routing the concept toward the Decision vocabulary (NORMATIVE_CATEGORY or SYNONYM) rather than forcing AI APPLICATION. This converges with DEC-002's narrowing from the conceptual side.
 - It does **not** establish that no defensible reconstruction exists: route (d) remains open as *reconstruction*, provided it is labeled as such and passes the maqasid check at stage 5.
-- Verification tasks for the owner: check the Raghib entry and the Tabari/Ibn Kathir/Razi passages against editions; confirm hadith wordings and numbers; decide whether route (d) is worth a stage-4 attempt or whether the honest terminus is NORMATIVE_CATEGORY.
+- Verification tasks for the owner (updated): the online verification pass is logged below; what remains genuinely owner-side is print-edition page confirmation for formal citation, and the route (d) decision.
+
+## Verification log (2026-12-03, online editions)
+
+| Item | Status | Reference |
+|---|---|---|
+| Q 49:10; 3:103; 9:11; 59:10; 49:13; 17:27 (wordings and the dossier's glosses of them) | VERIFIED | Standard muṣḥaf text; cross-checked in the tafsir sources below |
+| Hadith "al-muslim akhu al-muslim…" | VERIFIED (wording + numbers) | al-Bukhari 2442; Muslim 2580 (sunnah.com) |
+| Hadith of the one body | VERIFIED | al-Bukhari 6011; Muslim 2586 (sunnah.com) |
+| Hadith "none of you believes…" | VERIFIED | al-Bukhari 13; Muslim 45 (sunnah.com) |
+| Raghib, *Mufradat*, entry أخ | VERIFIED (text + page) | Dar al-Qalam ed., ed. Dawudi, p. 68 — dossier paraphrase corrected to include *mu'amalah* (dealings) among the extensions |
+| Al-Tabari on Q 49:10 | VERIFIED | *Jami' al-Bayan*: "ikhwah fi al-din" |
+| Ibn Kathir on Q 49:10 | VERIFIED | *Tafsir al-Qur'an al-'Azim*: "al-jami' ikhwah fi al-din" + the same hadith anchors |
+| Al-Razi on Q 49:10 | VERIFIED and ENRICHED | *Mafatih al-Ghayb* ad loc. (28/107 in the Dorar-cited edition): *innama* as restriction; Islam as *al-jami'* — dossier's cautious Razi line replaced by the checked content above |
+| Print-edition page numbers (other than Raghib/Razi above) | NOT CHECKED | Owner to confirm against the physical editions he cites |
+
+No factual errors were found in the draft's claims; the corrections made were one completion (Raghib) and one enrichment (Razi). The analytical conclusions of stages 3+ are unchanged and remain the project's own reasoning, not source claims.
