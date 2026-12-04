@@ -3,11 +3,21 @@ version: 9.0
 focus: human-AI fraternity
 philosophical_horizon: Ukhuwah Dzakaiyah
 candidate_framework: HAFF
-state: CLAIMS
-current_mode: CLAIM
+state: EVIDENCE
+current_mode: EVIDENCE
 last_updated: 2026-12-03
 public_lab: https://sayyidaladam.github.io/Ahmad-Sayyid-AI-Adam/
 notes: >
+  Update 2026-12-03 (VER-028): EVIDENCE-state work is done for all
+  recorded material — vault/evidence.md now carries per-passage evidence
+  cards EVD-002..011 (one per passage PSG-001..010) alongside EVD-001,
+  each with the three confidence levels reported separately per
+  schemas/evidence.yaml and a named rival explanation. The pattern is
+  stated on the file itself: evidence confidence is high for most of the
+  texts; inference confidence toward any AI application is low on every
+  card. State advances CLAIMS -> EVIDENCE. Next canonical stage:
+  CONTROVERSIES (the duties-to vs duties-regarding dispute, UNC-002 /
+  ASM-001, is the recorded candidate material).
   Update 2026-12-03 (VER-027): the two carding gaps named in VER-025 are
   closed — H2 is carded in vault/hypotheses.md (supported-in-part, scope
   limit stated) and the lens document is carded as SRC-010 in

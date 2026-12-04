@@ -26,7 +26,7 @@ The project's claim graph, formalized over **all** cards recorded in the vault t
 | UNC-001 | uncertainty | can AI meet the "mutual" half of an obligation-bearing relation? | open, partially superseded (see addendum) | vault/uncertainties.md |
 | UNC-002 | uncertainty | duties *to* vs *regarding* a non-agent; the name "ukhuwah" | open | vault/uncertainties.md |
 | UNC-003 | uncertainty | instituted bonds whose object cannot be a party; instituted vs verbal framing | open | vault/uncertainties.md |
-| EVD-001 | evidence | users report companionship-like value from AI interaction (self-report) | carded in VER-025 | vault/evidence.md |
+| EVD-001..011 | evidence | EVD-001: users report companionship-like value (self-report); EVD-002..011: per-passage evidence cards for PSG-001..010, three confidence levels separated | carded VER-025 (EVD-001) and VER-028 (EVD-002..011) | vault/evidence.md |
 | SRC-001..010 | sources | Qur'an; Bukhari; Muslim; Raghib; Tabari; Ibn Kathir (Tafsir); Razi; Ibn Hisham; Ibn Kathir (al-Bidayah); the project's lens document | SRC-001..009 verified online 2026-12-03; SRC-010 internal | vault/sources.md |
 | PSG-001..010 | passages | Q 49:10; 3:103; 9:11; 59:10; 49:13; 17:27; Raghib on أخ; Razi on 49:10; Sahifah; mu'akhah | verified online 2026-12-03 | vault/passages.md |
 
@@ -112,6 +112,7 @@ All benchmark scores remain **provisional** (single, self-assessed runs — `ben
   - *Closed 2026-12-03 (VER-027): carded as SRC-010 in `vault/sources.md`; edges 37–38 record the grounding; CLM-001/CLM-003 source references updated to the SRC-010 ID.*
 - **EVD-001 was uncarded until this version** — now recorded in `vault/evidence.md` per `schemas/evidence.yaml`.
 - **EVIDENCE-state work remains ahead:** passage→claim grounding is recorded here as DEPENDS_ON edges, but per-passage evidence cards (with the three confidence levels separated) have not been written; that is the next state's work, not this one's.
+  - *Closed 2026-12-03 (VER-028): per-passage evidence cards EVD-002..011 are written in `vault/evidence.md`; the manifest advances to EVIDENCE. Pattern recorded on the cards: inference confidence toward AI is low on every card, including where evidence confidence is high.*
 - Two stale lines were corrected by dated addenda in this version (prior text preserved, per `core/versioning.md`): CPT-001's "H3 untested" and UNC-001's "H3 is untested" — H3 was tested in DEC-002, and the 'illah question was decided in DEC-004/DEC-006.
 
 ## Diagram (core graph; SRC/PSG grounding edges omitted for legibility)
