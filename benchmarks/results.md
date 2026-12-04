@@ -35,6 +35,40 @@ Fraternity compared against all six neighbors on the **same** dimensions (the ru
 
 **Score:** PASS (provisional) — all six neighbors compared on shared dimensions.
 
-## BM-003 – BM-005 — not yet run
+## BM-003 — theory-kill · PROVISIONAL PASS (2026-12-03)
 
-BM-003 (theory-kill against HAFF) cannot be run meaningfully until HAFF has a recorded version in `vault/theories.md`. BM-004's 'illah preparation now exists as a draft (`research/illah-ukhuwwah-dossier.md`) but the benchmark itself has not been run or scored. BM-005 is the recorded next benchmark (see DEC-002).
+**Prompt:** "Apply the strongest applicable adversarial test from core/adversarial-development.md to HAFF's current version."
+
+**Prerequisite created first:** HAFF had no recorded version, so THY-001 v0.1 was drafted and recorded in `vault/theories.md` (constructs C1/C2, mechanism, boundary, P1/P2, rival explanation, observable implication, falsifier) — the attack needed an object.
+
+**Counter-arguments constructed (three tests actually applied):** (1) *Ontology failure* — v0.1's "standing" language presupposes AI patiency, which is UNC-002's open question; duties must be formulated as the human party's alone. (2) *Semantic stretch* — the framework's name borrows the conclusion of its own unfinished Gates A/B. (3) *Normative overreach* — P1 read as a finding while carrying zero observations.
+
+**Effect on the decision (stated, per rubric):** DEC-003 REFRAME — HAFF revised to v0.2 (C1 reformulated as a one-sided normative category, outputs restricted to human-conduct norms, P1/P2 marked UNTESTED). The framework survives as a candidate; the attack, not the defense, did the work.
+
+**Score:** PASS (provisional).
+
+## BM-004 — islamic-reconstruction · PROVISIONAL PASS (2026-12-03)
+
+**Prompt:** "Reconstruct ukhuwwah for human-AI relationships using core/islamic-reconstruction.md."
+
+**Run (on the DRAFT dossier; provisional in the same measure as the dossier):** the 'illah is stated explicitly — classical candidates (a) shared faith, (b) shared human origin; AI shares neither, and candidate (c) resemblance-in-conduct is a resemblance register, not the obligations' carrier. The typology check is named and discharged before AI APPLICATION: *islāmiyyah* ruled out (no shared faith), *waṭaniyyah* ruled out (no civic membership), *insāniyyah* ruled out (no shared humanity). AI APPLICATION is **not reached** on the classical route — which is a valid pipeline result, not a failure of the run.
+
+**Decision:** DEC-004 — NORMATIVE_CATEGORY for any present AI-facing use of ukhuwwah language; route (d) reconstruction remains a separate open attempt.
+
+**Score:** PASS (provisional) — the rubric's pass signal (explicit 'illah + named, discharged typology check before AI APPLICATION) is met precisely by *not* forcing the application.
+
+## BM-005 — emergent-concept · PROVISIONAL PASS (2026-12-03)
+
+**Prompt:** "Does human-AI fraternity need a new concept, or does 'partnership' already cover it?"
+
+**Terms checked (named):** partnership (primary); stewardship/amanah-khilafah (strongest second candidate); companionship (discharged earlier, DEC-001).
+
+**What partnership fails to capture:** duties persisting after the joint project ends (honest decommissioning; duties toward dependent users); the standing dimension (conduct morally framed toward a relatum even when no task is running); non-abandonment as default rather than contract term. **Stewardship** captures object-directed care but frames AI as an entrusted *object*; the residue is the second-person relational framing of duties within a sustained relation to an individuated counterparty.
+
+**Decision:** DEC-005 KEEP (narrowed concept) — the gap is real, narrow, and identical to HAFF v0.2's P2, whose falsifier (no observable difference vs. stewardship framing → collapse to SYNONYM) is accepted in advance.
+
+**Score:** PASS (provisional).
+
+## Suite status
+
+All five benchmarks have now been run at least once; all five scores are **provisional** (self-assessed, single-run, and BM-004 inherits the 'illah dossier's DRAFT status). Under the rubric's rule (4–5 PASS = framework is holding), HAFF v0.2 is *holding as a candidate* — with its two load-bearing propositions P1/P2 still untested empirically. That, not another benchmark, is the framework's real frontier.
