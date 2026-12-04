@@ -268,3 +268,13 @@ VER-013 through VER-015 came from applying `core/adversarial-development.md` to 
   - Lab: stage displays advance to stage 8 of 13 (MECHANISMS) in all three languages and the static layer.
 - REASON: MECHANISMS was the next canonical state; its material was already stated on the THY-001 card but not carded as a mechanism.
 - IMPLICATIONS: the causal claim at HAFF's center is now a separately inspectable card; its status remains "stated, untested", and P1 remains the proposition that carries it.
+
+## VER-031 — PROPOSITIONS state: P1 and P2 carded (PRP-001, PRP-002)
+- OLD_VERSION: 9.0 / NEW_VERSION: 9.0 (formalization only — both propositions remain UNTESTED)
+- CHANGES:
+  - `vault/propositions.md` NEW: PRP-001 (P1 — fraternity framing strengthens duty-of-care practice; carries MEC-001) and PRP-002 (P2 — HAFF's residue beyond partnership + stewardship is the standing/non-abandonment dimension), each with its THY-001 statement, status, deciding test (`research/p1p2-study-design.md`), and falsifier. PRP-002 is flagged load-bearing: DEC-005's KEEP is conditional on it, and its failure modes are recorded in both directions (no separation anywhere; separation everywhere).
+  - `vault/manifest.yaml`: state advances MECHANISMS -> PROPOSITIONS; PREDICTIONS named as the next stage.
+  - `vault/claim-graph.md`: PRP-001..002 added to the node registry.
+  - Lab: stage displays advance to stage 9 of 13 (PROPOSITIONS) in all three languages and the static layer.
+- REASON: PROPOSITIONS was the next canonical state; P1/P2 were stated on THY-001 but not carded as propositions.
+- IMPLICATIONS: each proposition can now be tracked and failed independently; the project's central empirical commitments are on single cards with their falsifiers attached.
