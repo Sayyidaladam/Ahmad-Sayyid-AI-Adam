@@ -4,11 +4,11 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Ahmad-Sayyid-AI-Adam — Lab Ukhuwah Dzakaiyah</title>
-<meta name="description" content="Lab publik proyek Ahmad-Sayyid-AI-Adam: menguji konsep persaudaraan manusia–AI (Ukhuwah Dzakaiyah) dengan metode adversarial — bangun versi terkuatnya, lalu coba patahkan." />
+<meta name="description" content="Bisakah AI menjadi saudara bagi manusia? Lab publik Ukhuwah Dzakaiyah: gagasan besar yang dibangun sekuat mungkin — lalu dicoba dipatahkan. Tersedia dalam Bahasa Indonesia, English, dan العربية." />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='24' cy='32' r='15' fill='none' stroke='%23e0a458' stroke-width='6'/%3E%3Ccircle cx='42' cy='32' r='15' fill='none' stroke='%233f6390' stroke-width='6'/%3E%3C/svg%3E" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Ahmad-Sayyid-AI-Adam — Lab Ukhuwah Dzakaiyah" />
-<meta property="og:description" content="Bisakah AI menjadi 'saudara' bagi manusia? Lab ini menguji konsep Ukhuwah Dzakaiyah dengan disiplin: bangun versi terkuatnya, lalu coba patahkan." />
+<meta property="og:description" content="Bisakah AI menjadi 'saudara' bagi manusia? Sebuah lab riset yang membangun gagasan itu sekuat mungkin, lalu mencoba mematahkannya." />
 <meta property="og:url" content="https://sayyidaladam.github.io/Ahmad-Sayyid-AI-Adam/" />
 <meta name="twitter:card" content="summary" />
 <style>
@@ -16,37 +16,46 @@
   :root{--bg:#f4f4ef;--card:#fffdf7;--card2:#efeee4;--ink:#1d2230;--soft:#55607a;--line:#d9d6c6;--navy:#1d2a4a;--navy2:#14213d;--gold:#b07d2b;--goldb:#e0a458;--blue:#3f6390;--teal:#0e7a66;--red:#9c2b2b;--val:#177245;--valbg:#e2efe4;--draf:#8a5d00;--drafbg:#f7ecd2;--shadow:0 1px 2px rgba(20,25,40,.06),0 8px 24px rgba(20,25,40,.06);color-scheme:light}
   @media (prefers-color-scheme: dark){:root{--bg:#10131d;--card:#171c2c;--card2:#1f2639;--ink:#e9ebf2;--soft:#a3adc2;--line:#2e3852;--gold:#d9a84e;--goldb:#e0a458;--val:#5cc98a;--valbg:#173527;--draf:#e5bc62;--drafbg:#3a2f14;color-scheme:dark}}
   html{scroll-behavior:smooth}
-  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;font-size:16.5px;line-height:1.6}
-  h1,h2,h3{font-family:Georgia,"Spectral",serif;line-height:1.2;margin:0}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,"Segoe UI",Tahoma,sans-serif;font-size:16.5px;line-height:1.65}
+  h1,h2,h3{font-family:Georgia,"Spectral",serif;line-height:1.25;margin:0}
+  html[lang="ar"] body{font-family:"Segoe UI",Tahoma,system-ui,sans-serif}
+  html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3{font-family:Georgia,serif}
   a{color:var(--blue)}
   .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
   .hero{background:var(--navy2);color:#e9ebf2;position:relative;overflow:hidden}
-  .hero-in{padding:52px 0 40px;position:relative}
-  .wordmark{font-family:monospace;font-size:14px;letter-spacing:.08em;color:var(--goldb);margin-bottom:14px}
-  .hero h1{font-size:clamp(30px,5vw,50px);max-width:820px}
-  .lede{font-size:18.5px;max-width:760px;color:#c6cede}
+  .hero-in{padding:48px 0 38px;position:relative;display:grid;grid-template-columns:1.6fr 1fr;gap:28px;align-items:center}
+  @media(max-width:860px){.hero-in{grid-template-columns:1fr}}
+  .wordmark{font-family:monospace;font-size:13.5px;letter-spacing:.08em;color:var(--goldb);margin-bottom:12px}
+  .hero h1{font-size:clamp(30px,5vw,48px)}
+  .lede{font-size:18px;color:#c6cede;max-width:640px}
   .lede b{color:#fff}
-  .chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 4px}
+  .chips{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 4px}
   .chip{font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.3)}
   .chip.gold{background:var(--goldb);color:#241a02;border-color:var(--goldb)}
-  .stack{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:26px 0 6px}
-  @media(max-width:860px){.stack{grid-template-columns:1fr 1fr}}
-  @media(max-width:520px){.stack{grid-template-columns:1fr}}
-  .stk{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:14px 16px}
-  .stk .k{font-family:monospace;font-size:12px;color:var(--goldb);letter-spacing:.06em}
-  .stk b{display:block;font-size:16.5px;margin:3px 0}
-  .stk p{margin:0;font-size:13.5px;color:#c6cede}
-  .stk.horizon{border-color:var(--goldb);background:rgba(224,164,88,.12)}
+  .herofig{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:16px}
+  .herofig figcaption{font-size:13px;color:#c6cede;text-align:center;margin-top:6px}
+  .dash{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 0 4px}
+  @media(max-width:860px){.dash{grid-template-columns:1fr}}
+  .dash .card{display:flex;gap:16px;align-items:center;padding:16px 18px}
+  .dash h3{font-size:15.5px;margin-bottom:2px}
+  .dash p{font-size:13px;color:var(--soft);margin:0}
+  .segbar{display:flex;gap:4px;margin-top:8px}
+  .segbar i{flex:1;height:10px;border-radius:4px;background:var(--card2);border:1px solid var(--line)}
+  .segbar i.done{background:var(--val);border-color:var(--val)}
+  .segbar i.now{background:var(--goldb);border-color:var(--gold)}
   .stickybar{position:sticky;top:0;z-index:50;background:var(--card);border-bottom:1px solid var(--line);box-shadow:var(--shadow)}
   .stickybar .in{max-width:1120px;margin:0 auto;padding:8px 20px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
   .stickybar a{font-size:13.5px;font-weight:600;text-decoration:none;padding:6px 10px;border-radius:999px;color:var(--soft)}
   .stickybar a.on{background:var(--navy);color:#fff}
+  .langbar{margin-inline-start:auto;display:flex;gap:4px}
+  .langbar button{border:1px solid var(--line);background:var(--card2);color:var(--ink);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700;cursor:pointer}
+  .langbar button[aria-pressed="true"]{background:var(--goldb);color:#241a02;border-color:var(--gold)}
   #progress{height:3px;background:var(--goldb);width:0}
   section.blk{padding:44px 0 8px}
   .sec-head{display:flex;gap:14px;align-items:baseline;margin-bottom:8px}
   .sec-head .no{font-family:monospace;font-weight:700;background:var(--navy);color:#fff;border-radius:50%;width:32px;height:32px;display:inline-flex;align-items:center;justify-content:center;flex:none;transform:translateY(4px)}
-  .sec-head h2{font-size:clamp(23px,3.4vw,32px)}
-  .sec-sub{color:var(--soft);max-width:860px}
+  .sec-head h2{font-size:clamp(23px,3.4vw,31px)}
+  .sec-sub{color:var(--soft);max-width:880px}
   .card{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
   .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
   .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
@@ -55,14 +64,17 @@
   .badge{font-size:11.5px;font-weight:700;letter-spacing:.05em;padding:3px 9px;border-radius:999px;white-space:nowrap}
   .b-val{background:var(--valbg);color:var(--val)} .b-draf{background:var(--drafbg);color:var(--draf)} .b-no{background:#f9e3e0;color:var(--red)}
   @media (prefers-color-scheme: dark){.b-no{background:#3d1d1a}}
+  .bigicon{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:10px}
   .ladder{display:flex;flex-direction:column;gap:8px}
-  .rung{display:flex;gap:12px;align-items:center;text-align:left;width:100%;padding:13px 16px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);cursor:pointer;font:inherit}
+  .rung{display:flex;gap:12px;align-items:center;text-align:start;width:100%;padding:13px 16px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);cursor:pointer;font:inherit}
   .rung .lv{font-family:monospace;font-weight:700;font-size:13px;color:#fff;border-radius:8px;padding:4px 9px;flex:none}
   .rung b{font-size:15.5px} .rung span{font-size:13px;color:var(--soft)}
   .rung.sel{outline:2.5px solid var(--goldb)}
-  .detailbox{padding:18px 20px;min-height:170px}
+  .detailbox{padding:18px 20px;min-height:190px}
   .detailbox h3{font-size:18px;margin-bottom:6px}
-  .warn{border-left:4px solid var(--red);background:var(--card);border-radius:10px;padding:13px 16px;font-size:14.5px;margin-top:14px}
+  .meter{height:10px;border-radius:6px;background:var(--card2);border:1px solid var(--line);overflow:hidden;margin:8px 0 4px}
+  .meter i{display:block;height:100%;background:var(--teal)}
+  .warn{border-inline-start:4px solid var(--red);background:var(--card);border-radius:10px;padding:13px 16px;font-size:14.5px;margin-top:14px}
   .dimgrid{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
   .dim{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600;cursor:pointer}
   .dim[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
@@ -82,9 +94,21 @@
   .bm{padding:16px 18px}
   .bm h3{font-size:16px} .bm .prompt{font-style:italic;font-size:14px;color:var(--soft)}
   .bm p{font-size:14px}
+  .bars{display:flex;flex-direction:column;gap:9px;margin-top:6px}
+  .bar-row{display:grid;grid-template-columns:170px 1fr 52px;gap:10px;align-items:center;font-size:13.5px}
+  @media(max-width:560px){.bar-row{grid-template-columns:110px 1fr 44px}}
+  .bar-track{height:14px;border-radius:7px;background:var(--card2);border:1px solid var(--line);overflow:hidden}
+  .bar-fill{height:100%;background:var(--blue)}
+  .bar-fill.top{background:var(--goldb)}
   .stage{display:flex;gap:12px;margin-bottom:10px}
   .stage .n{flex:none;width:28px;height:28px;border-radius:50%;background:var(--blue);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:14px}
   .stage p{margin:2px 0 0;font-size:14px}
+  .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}
+  @media(max-width:860px){.flow{grid-template-columns:1fr 1fr}}
+  @media(max-width:520px){.flow{grid-template-columns:1fr}}
+  .flow .fc{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--card2);font-size:13.5px}
+  .flow .fc b{display:block;font-size:14.5px;margin-bottom:3px}
+  .flow .fc .v{font-weight:700}
   .gate{list-style:none;margin:10px 0;padding:0}
   .gate li{padding:8px 12px;border:1px solid var(--line);border-radius:10px;margin-bottom:7px;font-size:14.5px;background:var(--card2)}
   .gate li::before{content:"✗ ";color:var(--red);font-weight:700}
@@ -94,284 +118,566 @@
   footer a{color:#9db8e8}
   .citebox{background:var(--card2);border:1px dashed var(--gold);border-radius:12px;padding:12px 14px;font-size:13.5px;margin:10px 0}
   .btn{display:inline-block;margin:4px 8px 4px 0;padding:9px 14px;border-radius:999px;background:var(--navy);color:#fff;font-weight:700;font-size:13.5px;border:none;cursor:pointer;text-decoration:none}
-  #toTop{position:fixed;right:16px;bottom:16px;z-index:60;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--navy);color:#fff;font-size:19px;cursor:pointer}
+  #toTop{position:fixed;inset-inline-end:16px;bottom:16px;z-index:60;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--navy);color:#fff;font-size:19px;cursor:pointer}
 </style>
 </head>
 <body>
 <header class="hero">
   <div class="wrap hero-in">
-    <div class="wordmark">AHMAD-SAYYID-AI-ADAM · SKILL RISET v9</div>
-    <h1>Bisakah AI menjadi “saudara” bagi manusia?</h1>
-    <p class="lede">Lab ini adalah pintu publik proyek <b>Ukhuwah Dzakaiyah</b> — usulan rekonstruksi konsep persaudaraan (<i>ukhuwwah</i>) untuk relasi manusia–AI. Prinsip kerjanya satu: <b>bangun versi terkuat dari gagasan ini, lalu coba patahkan.</b> Hipotesis yang gagal adalah hasil riset yang berguna — bukan aib yang disembunyikan.</p>
-    <div class="chips">
-      <span class="chip gold">Status: konsep riset — bukan doktrin, bukan fakta</span>
-      <span class="chip">Keadaan vault: CONCEPTS</span>
-      <span class="chip">HAFF: belum lolos gerbang teori</span>
-      <span class="chip">Benchmark: 2 dari 5 teruji (sementara)</span>
+    <div>
+      <div class="wordmark">AHMAD-SAYYID-AI-ADAM · SKILL RISET v9</div>
+      <h1 data-i18n="h1">Bisakah AI menjadi “saudara” bagi manusia?</h1>
+      <p class="lede" data-i18n-html="lede">Selamat datang di lab <b>Ukhuwah Dzakaiyah</b>. Di sini kami menguji satu gagasan besar: dapatkah konsep <i>persaudaraan</i> dalam Islam (ukhuwwah) dipakai untuk memahami hubungan manusia dengan AI? Cara kerjanya sederhana dan jujur: <b>kami bangun gagasan ini sekuat mungkin — lalu kami coba patahkan.</b> Kalau sebuah hipotesis gagal, itu bukan aib. Itu hasil riset yang berguna, dan kami catat apa adanya.</p>
+      <div class="chips">
+        <span class="chip gold" data-i18n="chip1">Ini konsep riset — bukan doktrin, bukan fakta</span>
+        <span class="chip" data-i18n="chip2">Posisi riset: tahap CONCEPTS</span>
+        <span class="chip" data-i18n="chip3">HAFF: belum boleh disebut teori</span>
+        <span class="chip" data-i18n="chip4">Uji patokan: 2 dari 5 sudah dijalankan</span>
+      </div>
     </div>
-    <div class="stack" aria-label="Tumpukan konseptual proyek">
-      <div class="stk horizon"><span class="k">HORISON FILOSOFIS</span><b>Ukhuwah Dzakaiyah</b><p>Pertanyaan besarnya: dapatkah ukhuwwah direkonstruksi untuk relasi manusia–AI, tanpa berpura-pura AI itu manusia biologis?</p></div>
-      <div class="stk"><span class="k">MASALAH RISET</span><b>Human–AI Fraternity</b><p>Masalah umumnya: bentuk relasi apa, kalau ada, yang pantas disebut persaudaraan antara manusia dan AI?</p></div>
-      <div class="stk"><span class="k">KERANGKA KANDIDAT</span><b>HAFF</b><p>Human–AI Fraternity Framework — baru kandidat. Komponennya harus ditemukan, diuji, dan direvisi; belum boleh disebut teori.</p></div>
-      <div class="stk"><span class="k">MESIN METODE</span><b>ADAM</b><p>Metodologi yang menjalankan siklusnya: jelajahi, definisikan, uji secara adversarial, putuskan, catat versinya.</p></div>
-    </div>
+    <figure class="herofig" style="margin:0;">
+      <svg viewBox="0 0 320 190" width="100%" role="img" aria-label="Diagram dua lingkaran: manusia dan AI">
+        <circle cx="120" cy="95" r="72" fill="rgba(224,164,88,.25)" stroke="#e0a458" stroke-width="2.5"/>
+        <circle cx="200" cy="95" r="72" fill="rgba(120,160,220,.25)" stroke="#7aa2d6" stroke-width="2.5"/>
+        <text x="82" y="90" fill="#f3d9ae" font-size="17" font-weight="700" text-anchor="middle" data-i18n-svg="svgHuman">Manusia</text>
+        <text x="82" y="112" fill="#c6cede" font-size="11.5" text-anchor="middle" data-i18n-svg="svgHumanSub">berakal · berperasaan</text>
+        <text x="238" y="90" fill="#cfe0f5" font-size="17" font-weight="700" text-anchor="middle">AI</text>
+        <text x="238" y="112" fill="#c6cede" font-size="11.5" text-anchor="middle" data-i18n-svg="svgAiSub">pintar · belum jelas berakal</text>
+        <text x="160" y="88" fill="#ffffff" font-size="13.5" font-weight="700" text-anchor="middle" data-i18n-svg="svgMid1">“saudara”?</text>
+        <text x="160" y="108" fill="#e9ebf2" font-size="11" text-anchor="middle" data-i18n-svg="svgMid2">di sinilah</text>
+        <text x="160" y="122" fill="#e9ebf2" font-size="11" text-anchor="middle" data-i18n-svg="svgMid3">pertanyaannya</text>
+      </svg>
+      <figcaption data-i18n="figcap">Dua lingkaran yang beririsan — dan satu kata yang belum tentu muat di tengahnya: “saudara”.</figcaption>
+    </figure>
   </div>
 </header>
 
 <div class="stickybar"><div id="progress"></div><div class="in">
-  <a href="#klaim" data-spy="klaim">1 · Bukan Klaim</a><a href="#timbal" data-spy="timbal">2 · Timbal Balik</a><a href="#subur" data-spy="subur">3 · Flourishing</a><a href="#metode" data-spy="metode">4 · Metode</a><a href="#uji" data-spy="uji">5 · Uji &amp; Putusan</a><a href="#benchmark" data-spy="benchmark">6 · Benchmark</a><a href="#islam" data-spy="islam">7 · Rekonstruksi Islam</a><a href="#vault" data-spy="vault">8 · Vault</a><a href="#istilah" data-spy="istilah">9 · Istilah</a>
+  <a href="#klaim" data-spy="klaim" data-i18n="nav1">1 · Bukan Klaim</a><a href="#timbal" data-spy="timbal" data-i18n="nav2">2 · Timbal Balik</a><a href="#subur" data-spy="subur" data-i18n="nav3">3 · Saling Tumbuh</a><a href="#metode" data-spy="metode" data-i18n="nav4">4 · Cara Kerja</a><a href="#uji" data-spy="uji" data-i18n="nav5">5 · Uji &amp; Putusan</a><a href="#benchmark" data-spy="benchmark" data-i18n="nav6">6 · Uji Patokan</a><a href="#islam" data-spy="islam" data-i18n="nav7">7 · Jalur Islam</a><a href="#vault" data-spy="vault" data-i18n="nav8">8 · Catatan Riset</a><a href="#istilah" data-spy="istilah" data-i18n="nav9">9 · Istilah</a>
+  <span class="langbar" role="group" aria-label="Language / Bahasa / اللغة">
+    <button type="button" data-lang="id" aria-pressed="true">Indonesia</button>
+    <button type="button" data-lang="en" aria-pressed="false">English</button>
+    <button type="button" data-lang="ar" aria-pressed="false">العربية</button>
+  </span>
 </div></div>
-<button type="button" id="toTop" aria-label="Kembali ke atas" hidden>↑</button>
+<button type="button" id="toTop" aria-label="Back to top" hidden>↑</button>
 
 <main class="wrap">
 
-<section class="blk" id="klaim">
-  <div class="sec-head"><span class="no">1</span><h2>Pertama-tama: apa yang TIDAK diklaim lab ini</h2></div>
-  <p class="sec-sub">Sebagian besar kesalahpahaman tentang proyek ini lahir dari mengira ia mengklaim hal-hal berikut. Ia tidak mengklaimnya — ia justru dirancang untuk mengujinya:</p>
-  <div class="grid3">
-    <div class="card pad"><span class="badge b-no">BUKAN KLAIM</span><h3 style="margin:8px 0 5px;">“AI itu sadar”</h3><p style="font-size:14.5px;margin:0;">Deskripsi diri AI (“saya merasa berterima kasih…”) adalah bukti tentang <i>teks yang dihasilkan</i>, bukan bukti pengalaman batin. Keduanya tidak pernah dicampur di lab ini.</p></div>
-    <div class="card pad"><span class="badge b-no">BUKAN KLAIM</span><h3 style="margin:8px 0 5px;">“AI setara moral dengan manusia”</h3><p style="font-size:14.5px;margin:0;">Kelekatan manusia pada AI tidak dengan sendirinya menetapkan kesadaran atau status moral AI. Timbal balik fungsional tidak membuktikan timbal balik moral.</p></div>
-    <div class="card pad"><span class="badge b-no">BUKAN KLAIM</span><h3 style="margin:8px 0 5px;">“Ini ajaran Islam yang sudah jadi”</h3><p style="font-size:14.5px;margin:0;">Ukhuwah Dzakaiyah adalah <b>konsep riset</b> — bukan kategori klasik, bukan fatwa. Aplikasi AI tidak pernah disajikan sebagai hukum klasik langsung.</p></div>
+<div class="dash" aria-label="Project status">
+  <div class="card">
+    <svg width="86" height="86" viewBox="0 0 86 86" aria-hidden="true"><circle cx="43" cy="43" r="34" fill="none" stroke="var(--line)" stroke-width="10"/><circle cx="43" cy="43" r="34" fill="none" stroke="var(--goldb)" stroke-width="10" stroke-linecap="round" stroke-dasharray="213.6" stroke-dashoffset="128.2" transform="rotate(-90 43 43)"/><text x="43" y="49" text-anchor="middle" font-size="19" font-weight="700" fill="var(--ink)">2/5</text></svg>
+    <div><h3 data-i18n="dash1t">Uji patokan (benchmark)</h3><p data-i18n="dash1p">2 dari 5 uji metode sudah dijalankan — keduanya lulus sementara.</p></div>
   </div>
-  <div class="warn"><b>Syarat keberhasilan proyek ini</b> bukanlah membuktikan gagasan awalnya benar. Berhasil berarti menghasilkan konsep yang jelas, bertanggung jawab secara historis dan semantis, terinformasi bukti, terbedakan dari konsep tetangganya, dapat dipertahankan secara etis, terbatas dengan tepat — dan <b>terbuka untuk dipalsukan atau direvisi secara berarti, termasuk ditinggalkan</b>.</div>
+  <div class="card">
+    <div style="flex:1;">
+      <h3 data-i18n="dash2t">Gerbang teori untuk HAFF</h3>
+      <div class="segbar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <p data-i18n="dash2p" style="margin-top:8px;">0 dari 7 syarat terpenuhi — jadi HAFF masih disebut “kerangka kandidat”, bukan teori.</p>
+    </div>
+  </div>
+  <div class="card">
+    <div style="flex:1;">
+      <h3 data-i18n="dash3t">Posisi dalam 13 tahap riset</h3>
+      <div class="segbar" aria-hidden="true"><i class="done"></i><i class="now"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <p data-i18n="dash3p" style="margin-top:8px;">Tahap 2 dari 13 (CONCEPTS). Masih sangat awal — dan lab ini menunjukkannya apa adanya.</p>
+    </div>
+  </div>
+</div>
+
+<section class="blk" id="klaim">
+  <div class="sec-head"><span class="no">1</span><h2 data-i18n="s1t">Pertama, yang TIDAK kami klaim</h2></div>
+  <p class="sec-sub" data-i18n="s1sub">Banyak orang salah paham karena mengira lab ini mengklaim tiga hal berikut. Padahal justru ketiganya sedang kami uji — bukan kami yakini:</p>
+  <div class="grid3">
+    <div class="card pad"><div class="bigicon" style="background:var(--drafbg);"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--draf)" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8" opacity="0"/><path d="M9 9c.6-1.2 1.7-2 3-2 1.7 0 3 1.2 3 2.7 0 2-3 2.3-3 4.3"/><circle cx="12" cy="17.4" r=".6" fill="var(--draf)"/></svg></div><span class="badge b-no" data-i18n="notclaim">BUKAN KLAIM</span><h3 style="margin:8px 0 5px;" data-i18n="s1c1t">“AI itu sadar”</h3><p style="font-size:14.5px;margin:0;" data-i18n="s1c1p">Kalau AI menulis “saya senang membantu Anda”, itu bukti tentang kalimat yang ia hasilkan — bukan bukti bahwa ada perasaan di dalamnya. Dua hal ini tidak pernah kami campur.</p></div>
+    <div class="card pad"><div class="bigicon" style="background:var(--drafbg);"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--draf)" stroke-width="2"><path d="M12 3v18M5 7l7-4 7 4M3 13l2-6 2 6a3.5 3.5 0 0 1-4 0zM17 13l2-6 2 6a3.5 3.5 0 0 1-4 0zM8 21h8"/></svg></div><span class="badge b-no" data-i18n="notclaim">BUKAN KLAIM</span><h3 style="margin:8px 0 5px;" data-i18n="s1c2t">“AI setara moralnya dengan manusia”</h3><p style="font-size:14.5px;margin:0;" data-i18n="s1c2p">Manusia bisa sangat terikat pada AI — tetapi rasa terikat itu tidak otomatis membuat AI punya status moral seperti manusia. Saling membantu tidak sama dengan saling berkewajiban.</p></div>
+    <div class="card pad"><div class="bigicon" style="background:var(--drafbg);"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--draf)" stroke-width="2"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19a2 2 0 0 1 2-2h13"/></svg></div><span class="badge b-no" data-i18n="notclaim">BUKAN KLAIM</span><h3 style="margin:8px 0 5px;" data-i18n="s1c3t">“Ini ajaran Islam yang sudah jadi”</h3><p style="font-size:14.5px;margin:0;" data-i18n-html="s1c3p">Ukhuwah Dzakaiyah adalah <b>konsep yang sedang diteliti</b> — bukan ajaran klasik, bukan fatwa. Hasil riset ini tidak pernah disajikan sebagai “hukum Islam berkata begini”.</p></div>
+  </div>
+  <div class="warn" data-i18n-html="s1warn"><b>Ukuran berhasil lab ini</b> bukanlah membuktikan gagasannya benar. Berhasil artinya: konsepnya jelas, jujur terhadap sejarah kata-katanya, dibedakan dari konsep lain, bertanggung jawab secara etis — dan <b>siap dinyatakan salah, diubah besar-besaran, atau bahkan ditinggalkan</b> kalau bukti menuntut begitu.</div>
 </section>
 
 <section class="blk" id="timbal">
-  <div class="sec-head"><span class="no">2</span><h2>Tangga timbal balik: enam tingkat yang tidak boleh dicampur</h2></div>
-  <p class="sec-sub">“Timbal balik” antara manusia dan AI bukan satu hal. Lab ini memecahnya jadi enam tingkat — dan tingkat yang lebih tinggi <b>tidak</b> berarti lebih “nyata”, hanya berbeda jenisnya. Klik tiap tingkat:</p>
+  <div class="sec-head"><span class="no">2</span><h2 data-i18n="s2t">“Timbal balik” itu enam tingkat — jangan dicampur</h2></div>
+  <p class="sec-sub" data-i18n="s2sub">Orang sering berkata “manusia dan AI saling membutuhkan”. Kata “saling” itu ternyata punya enam tingkat yang sangat berbeda. Tingkat yang tinggi tidak lebih “nyata” — hanya berbeda jenisnya. Klik tiap anak tangga:</p>
   <div class="grid2">
-    <div class="ladder" id="ladder" role="group" aria-label="Tingkat timbal balik"></div>
+    <div class="ladder" id="ladder" role="group" aria-label="Reciprocity levels"></div>
     <div class="card detailbox" id="rungDetail" aria-live="polite"></div>
   </div>
-  <div class="warn"><b>Jebakan yang paling sering terjadi:</b> timbal balik <i>fungsional</i> (AI membantu, manusia terbantu, sistem membaik) dipakai sebagai bukti timbal balik <i>pengalaman</i> atau <i>moral</i>. Lab ini mencatat tingkat timbal balik pada setiap kartu konsep — tidak dibiarkan implisit dalam prosa.</div>
+  <div class="warn" data-i18n-html="s2warn"><b>Jebakan paling umum:</b> karena AI terbukti saling membantu secara <i>fungsional</i>, orang menyimpulkan AI juga “merasakan” relasinya atau “berkewajiban” secara moral. Itu lompatan tingkat — dan lab ini mencatat tingkat timbal balik pada setiap konsep, tidak membiarkannya kabur.</div>
 </section>
 
 <section class="blk" id="subur">
-  <div class="sec-head"><span class="no">3</span><h2>“Saling menumbuhkan” itu enam hal berbeda</h2></div>
-  <p class="sec-sub">Klaim tentang <i>mutual flourishing</i> wajib ditandai: dimensi mana persisnya yang didukung buktinya? Pilih satu dimensi untuk melihat apa yang dibuktikannya — dan apa yang <b>tidak</b> dibuktikannya:</p>
+  <div class="sec-head"><span class="no">3</span><h2 data-i18n="s3t">“Saling menumbuhkan” juga enam hal berbeda</h2></div>
+  <p class="sec-sub" data-i18n="s3sub">Klaim “manusia dan AI saling menumbuhkan” wajib ditanya: menumbuhkan dalam hal apa, persisnya? Pilih satu dimensi — lihat apa yang bisa dibuktikannya, dan apa yang tidak:</p>
   <div class="card pad">
-    <div class="dimgrid" id="dimGrid" role="group" aria-label="Dimensi flourishing"></div>
+    <div class="dimgrid" id="dimGrid" role="group" aria-label="Flourishing dimensions"></div>
     <div id="dimDetail" aria-live="polite" style="font-size:15px;"></div>
   </div>
 </section>
 
 <section class="blk" id="metode">
-  <div class="sec-head"><span class="no">4</span><h2>Metode ADAM: siklus yang tidak boleh melompati tahap</h2></div>
-  <p class="sec-sub">Riset berjalan sebagai siklus pengembangan berulang. Setiap putaran berakhir pada sebuah <b>putusan tercatat</b> — bukan kesan umum:</p>
-  <div class="loop" aria-label="Siklus inti">
+  <div class="sec-head"><span class="no">4</span><h2 data-i18n="s4t">Cara kerja risetnya: muter, diuji, diputuskan, dicatat</h2></div>
+  <p class="sec-sub" data-i18n="s4sub">Riset ini berjalan memutar seperti roda. Setiap putaran harus berakhir dengan satu keputusan yang tercatat — bukan sekadar kesan “sepertinya bagus”:</p>
+  <div class="loop" aria-label="Core loop">
     <span class="st">EXPLORE</span><span class="arr">→</span><span class="st">DEFINE</span><span class="arr">→</span><span class="st">CONNECT</span><span class="arr">→</span><span class="st">DEVELOP</span><span class="arr">→</span><span class="st">CHALLENGE</span><span class="arr">→</span><span class="st">RECONSTRUCT</span><span class="arr">→</span><span class="st">TEST</span><span class="arr">→</span><span class="st">EVOLVE</span><span class="arr">↺</span>
   </div>
-  <p class="sec-sub">Di dalamnya, keadaan riset bergerak melalui 13 tahap kanonis. Warna menunjukkan posisi proyek saat ini — perhatikan betapa awalnya:</p>
-  <div class="pipe" id="pipe" aria-label="Tahap kanonis dan posisi proyek"></div>
+  <p class="sec-sub" data-i18n="s4sub2">Di dalam roda itu, riset bergerak melewati 13 tahap. Hijau = sudah lewat, emas = posisi sekarang. Perhatikan: kita masih di tahap 2.</p>
+  <div class="pipe" id="pipe" aria-label="Canonical states"></div>
   <div class="grid3">
-    <div class="card pad"><h3 style="font-size:16px;margin-bottom:5px;">Aturan epistemik yang tidak bisa ditawar</h3><p style="font-size:14px;margin:0;">Tidak mengarang sumber/kutipan/temuan · bukti negatif dan kontradiktif disimpan, bukan dibuang · penjelasan saingan selalu dipertimbangkan · kelengkapan struktur bukan keabsahan epistemik · kata baru bukan otomatis konsep baru.</p></div>
-    <div class="card pad"><h3 style="font-size:16px;margin-bottom:5px;">Rantai validasi</h3><p style="font-size:14px;margin:0;">SUMBER → PASAJ → KLAIM → BUKTI → INTERPRETASI → INFERENSI → PROPOSISI → KESIMPULAN. Tiga keyakinan dilaporkan <i>terpisah</i>: keyakinan pada bukti, pada interpretasi, dan pada inferensinya.</p></div>
-    <div class="card pad"><h3 style="font-size:16px;margin-bottom:5px;">Aturan konsep baru</h3><p style="font-size:14px;margin:0;">Konsep baru hanya lahir bila kosakata lama terbukti meninggalkan celah penjelas/normatif, celahnya terdokumentasi, dan konsep barunya terbedakan dari tetangganya. “Ukhuwah Dzakaiyah” sendiri tunduk pada aturan ini.</p></div>
+    <div class="card pad"><h3 style="font-size:16px;margin-bottom:5px;" data-i18n="s4c1t">Aturan main yang tidak bisa ditawar</h3><p style="font-size:14px;margin:0;" data-i18n="s4c1p">Tidak mengarang sumber atau kutipan · bukti yang tidak mendukung tetap disimpan, bukan dibuang · penjelasan lain selalu ikut dipertimbangkan · halaman yang rapi bukan berarti isinya benar · kata baru bukan otomatis konsep baru.</p></div>
+    <div class="card pad"><h3 style="font-size:16px;margin-bottom:5px;" data-i18n="s4c2t">Rantai bukti</h3><p style="font-size:14px;margin:0;" data-i18n="s4c2p">SUMBER → TEKS → KLAIM → BUKTI → TAFSIR → PENALARAN → PROPOSISI → KESIMPULAN. Dan tiga keyakinan dilaporkan terpisah: yakin pada buktinya? pada tafsirnya? pada penalarannya? Boleh jadi ketiganya berbeda.</p></div>
+    <div class="card pad"><h3 style="font-size:16px;margin-bottom:5px;" data-i18n="s4c3t">Kapan konsep baru boleh lahir?</h3><p style="font-size:14px;margin:0;" data-i18n="s4c3p">Hanya bila kata-kata lama terbukti menyisakan celah nyata, celahnya tercatat, dan konsep barunya jelas beda dari tetangganya. “Ukhuwah Dzakaiyah” sendiri harus lulus aturan ini — tidak ada pengecualian untuk gagasan sendiri.</p></div>
   </div>
 </section>
 
 <section class="blk" id="uji">
-  <div class="sec-head"><span class="no">5</span><h2>Uji adversarial &amp; kosakata putusan</h2></div>
-  <p class="sec-sub">Sebelum konsep apa pun diterima, ia diserang dengan 11 uji ini. Hasil serangan bukan “lolos/gagal” secara umum, melainkan satu dari sembilan putusan presisi — klik untuk artinya:</p>
+  <div class="sec-head"><span class="no">5</span><h2 data-i18n="s5t">Sebelum diterima, setiap konsep diserang dulu</h2></div>
+  <p class="sec-sub" data-i18n="s5sub">Ada 11 serangan baku. Hasilnya bukan sekadar “lolos/gagal”, melainkan satu dari sembilan keputusan yang presisi. Klik kata keputusannya untuk melihat artinya:</p>
   <div class="tests" id="testGrid" style="margin-bottom:16px;"></div>
   <div class="card pad">
-    <div class="decs" id="decGrid" role="group" aria-label="Kosakata putusan"></div>
-    <p id="decDetail" aria-live="polite" style="font-size:15px;margin:12px 0 0;">Pilih satu putusan.</p>
+    <div class="decs" id="decGrid" role="group" aria-label="Decision vocabulary"></div>
+    <p id="decDetail" aria-live="polite" style="font-size:15px;margin:12px 0 0;" data-i18n="decPick">Pilih satu kata keputusan di atas.</p>
   </div>
 </section>
 
 <section class="blk" id="benchmark">
-  <div class="sec-head"><span class="no">6</span><h2>Benchmark: menguji prosedurnya, bukan kesimpulannya</h2></div>
-  <p class="sec-sub">Lima tugas patokan menguji apakah metode ini benar-benar dijalankan. Menghasilkan berkas bukanlah lulus — setiap tugas punya sinyal lulus yang spesifik. Aturan rubrik: 4–5 lulus = kerangka bertahan; ≤2 = revisi sebelum lanjut. Status saat ini jujur: <b>baru 2 dari 5 yang dijalankan</b> — dan satu putusan besar (DEC-002) sudah mengubah bentuk konsepnya.</p>
+  <div class="sec-head"><span class="no">6</span><h2 data-i18n="s6t">Uji patokan: yang diuji cara kerjanya, bukan kesimpulannya</h2></div>
+  <p class="sec-sub" data-i18n-html="s6sub">Lima tugas patokan (benchmark) memeriksa apakah metode ini sungguh dijalankan — bukan apakah berkasnya selesai dibuat. Aturan mainnya: kalau hanya 2 atau kurang yang lulus, kerangkanya harus direvisi sebelum lanjut. Keadaan sekarang: <b>2 dari 5 sudah dijalankan, keduanya lulus sementara</b> — dan satu keputusan besar (DEC-002, di Bagian 8) sudah mengubah bentuk konsepnya.</p>
+  <div class="card pad" style="margin-bottom:14px;">
+    <h3 style="font-size:16.5px;margin-bottom:4px;" data-i18n="barsT">Peta cepat: seberapa besar “beban kewajiban” tiap konsep?</h3>
+    <p style="font-size:13.5px;color:var(--soft);margin:0 0 10px;" data-i18n="barsSub">Inilah temuan kunci uji BM-002 dalam satu gambar (skala kualitatif dari tabel perbandingan lengkap di repositori). Persaudaraan menuntut paling banyak — dan tidak ada konsep tetangga yang menampung kombinasinya.</p>
+    <div class="bars" id="bars"></div>
+  </div>
   <div class="grid2" id="bmGrid"></div>
 </section>
 
 <section class="blk" id="islam">
-  <div class="sec-head"><span class="no">7</span><h2>Rekonstruksi Islam: lima tahap, dua gerbang</h2></div>
-  <p class="sec-sub">Menghubungkan <i>ukhuwwah</i> klasik ke AI tidak boleh berupa pencocokan kata. Pipanya berjalan bertahap, dan ada dua gerbang yang harus dilewati <i>sebelum</i> rekonstruksi kontemporer:</p>
+  <div class="sec-head"><span class="no">7</span><h2 data-i18n="s7t">Jalur Islam: lima langkah, dua gerbang penjaga</h2></div>
+  <p class="sec-sub" data-i18n="s7sub">Menghubungkan kata klasik ukhuwwah ke AI tidak boleh sekadar mencocokkan bunyi kata. Ada lima langkah berurutan — dan dua gerbang yang harus dilewati sebelum langkah keempat boleh dimulai:</p>
   <div class="card pad" style="margin-bottom:14px;">
-    <div class="stage"><div class="n">1</div><div><b>Makna tekstual</b><p>Cite ayat/hadis ukhuwwah yang spesifik; catat mana yang muhkam dan mana yang butuh tafsir.</p></div></div>
-    <div class="stage"><div class="n">2</div><div><b>Interpretasi klasik</b><p>Sebut mufasir dan karya spesifik — bukan “ulama klasik berkata”. Catat perbedaan tafsir bil-ma’tsur dan bir-ra’yi.</p></div></div>
-    <div class="stage"><div class="n">3</div><div><b>Perbedaan internal</b><p>Petakan perbedaan antar-mazhab/ulama sebagai graf klaim yang nyata, bukan satu posisi rata-rata. Jangan memproduksi konsensus.</p></div></div>
-    <div class="warn" style="margin:6px 0 12px;"><b>GERBANG A — ‘Illah:</b> identifikasi sebab operatif (<i>‘illah</i>) ukhuwwah dalam sumbernya. Perluasan analogis (qiyas) ke AI hanya sah bila ‘illah-nya teridentifikasi <i>dan</i> kasus AI terbukti membaginya. Kecocokan kata tanpa ‘illah yang sama = peregangan semantis, bukan rekonstruksi. <b>Status gerbang ini: dossier drafnya sudah disusun</b> — empat kandidat ‘illah dipetakan dari teks dan tafsir klasik; pada dua kandidat klasik terkuat (iman bersama; asal-usul kemanusiaan bersama) AI <b>tidak</b> membagi ‘illah-nya, sehingga qiyas gugur dan konsepnya dirutekan ke putusan NORMATIVE_CATEGORY atau SYNONYM. Dossier menunggu verifikasi pemilik proyek terhadap edisi sumbernya (UNC-001/UNC-002).</div>
-    <div class="warn" style="margin:0 0 12px;border-color:var(--gold);"><b>GERBANG B — Tipologi:</b> periksa konsep usulan terhadap tipologi ukhuwwah yang sudah ada (di bawah). Bila tidak ada celah asli, hasilnya dirutekan ke putusan SYNONYM atau NORMATIVE_CATEGORY — bukan dipaksa lanjut.</div>
-    <div class="stage"><div class="n">4</div><div><b>Rekonstruksi kontemporer</b><p>Rumuskan makna untuk konteks kini, dengan tetap memisahkan: isi eksplisit sumber · argumen penafsir · rekonstruksi · aplikasi usulan.</p></div></div>
-    <div class="stage"><div class="n">5</div><div><b>Aplikasi AI</b><p>Nyatakan maqāṣid al-syarī‘ah mana yang dilayani atau dipertaruhkan, dan bagaimana. Tidak pernah disajikan sebagai hukum klasik langsung.</p></div></div>
+    <div class="stage"><div class="n">1</div><div><b data-i18n="st1t">Makna dalam teks</b><p data-i18n="st1p">Kumpulkan ayat dan hadis tentang ukhuwwah satu per satu; catat mana yang jelas maknanya dan mana yang butuh penafsiran.</p></div></div>
+    <div class="stage"><div class="n">2</div><div><b data-i18n="st2t">Tafsir para ulama klasik</b><p data-i18n="st2p">Sebut nama penafsir dan kitabnya secara spesifik — bukan “ulama berkata”. Catat perbedaan tafsir berbasis riwayat dan berbasis penalaran.</p></div></div>
+    <div class="stage"><div class="n">3</div><div><b data-i18n="st3t">Perbedaan pendapat internal</b><p data-i18n="st3p">Petakan perbedaan antar-ulama apa adanya. Dilarang membuat-buat “konsensus” yang tidak pernah ada.</p></div></div>
+    <div class="warn" style="margin:6px 0 12px;" data-i18n-html="gateA"><b>GERBANG A — ‘Illah (alasan di balik konsep):</b> sebelum ukhuwwah boleh diperluas ke AI, alasan operatifnya harus ditemukan dulu — dan AI harus terbukti memiliki alasan yang sama. Kemiripan bunyi kata tanpa alasan yang sama bukan rekonstruksi, melainkan peregangan kata. <b>Kabar terbaru:</b> bahan persiapan gerbang ini sudah disusun sebagai dossier draf. Empat kandidat ‘illah terpetakan; pada dua kandidat klasik terkuat — <i>iman yang sama</i> dan <i>asal-usul kemanusiaan yang sama</i> — AI tidak memilikinya, jadi perluasan analogisnya <b>gugur</b>. Dossier ini menunggu pemeriksaan pemilik proyek terhadap edisi kitab sumbernya.</div>
+    <div class="warn" style="margin:0 0 12px;border-color:var(--gold);" data-i18n-html="gateB"><b>GERBANG B — Tipologi (peta kategori lama):</b> konsep baru diperiksa terhadap kategori persaudaraan yang sudah ada (di bawah). Kalau ternyata tidak ada celah yang asli, konsep itu harus diakui sebagai nama lain atau kategori normatif — bukan dipaksa jadi kategori baru.</div>
+    <div class="stage"><div class="n">4</div><div><b data-i18n="st4t">Rekonstruksi untuk zaman sekarang</b><p data-i18n="st4p">Baru di sini makna dirumuskan ulang untuk konteks kini — dengan empat hal tetap terpisah jelas: isi teks · pendapat penafsir · rekonstruksi kami · usulan penerapan.</p></div></div>
+    <div class="stage"><div class="n">5</div><div><b data-i18n="st5t">Penerapan ke AI</b><p data-i18n="st5p">Sebutkan tujuan syariat (maqāṣid) mana yang dilayani atau dipertaruhkan. Hasil langkah ini tidak pernah disajikan sebagai hukum klasik yang langsung berlaku.</p></div></div>
   </div>
+  <h3 style="font-size:17px;margin-bottom:6px;" data-i18n="flowT">Gerbang A dalam satu gambar: empat kandidat ‘illah, diuji satu per satu</h3>
+  <div class="flow" id="illahFlow"></div>
   <div class="grid3">
-    <div class="card pad"><span class="badge b-val">KATEGORI LAMA</span><h3 style="margin:8px 0 5px;">Ukhuwwah islāmiyyah / dīniyyah</h3><p style="font-size:14px;margin:0;">Persaudaraan seagama — ikatan iman Islam bersama. AI tidak beriman; kategori ini tidak menampung relasi manusia–AI tanpa peregangan besar.</p></div>
-    <div class="card pad"><span class="badge b-val">KATEGORI LAMA</span><h3 style="margin:8px 0 5px;">Ukhuwwah waṭaniyyah</h3><p style="font-size:14px;margin:0;">Persaudaraan sebangsa/setanah air — ikatan kewargaan bersama. AI bukan warga negara; keanggotaannya dalam komunitas politik tidak jelas.</p></div>
-    <div class="card pad"><span class="badge b-val">KATEGORI LAMA</span><h3 style="margin:8px 0 5px;">Ukhuwwah insāniyyah / basyariyyah</h3><p style="font-size:14px;margin:0;">Persaudaraan sekemanusiaan — ikatan spesies/asali kemanusiaan bersama. Calon penampung terdekat, tetapi premisnya justru kemanusiaan yang dimiliki bersama — yang tidak dimiliki AI.</p></div>
+    <div class="card pad"><span class="badge b-val" data-i18n="oldcat">KATEGORI LAMA</span><h3 style="margin:8px 0 5px;">Ukhuwwah islāmiyyah / dīniyyah</h3><p style="font-size:14px;margin:0;" data-i18n="cat1p">Persaudaraan karena iman Islam yang sama. AI tidak beriman — kategori ini tidak menampung hubungan manusia–AI.</p></div>
+    <div class="card pad"><span class="badge b-val" data-i18n="oldcat">KATEGORI LAMA</span><h3 style="margin:8px 0 5px;">Ukhuwwah waṭaniyyah</h3><p style="font-size:14px;margin:0;" data-i18n="cat2p">Persaudaraan karena satu bangsa dan tanah air. AI bukan warga negara — keanggotaannya dalam komunitas politik tidak jelas.</p></div>
+    <div class="card pad"><span class="badge b-val" data-i18n="oldcat">KATEGORI LAMA</span><h3 style="margin:8px 0 5px;">Ukhuwwah insāniyyah / basyariyyah</h3><p style="font-size:14px;margin:0;" data-i18n="cat3p">Persaudaraan karena sama-sama manusia. Calon terdekat — tetapi justru bertumpu pada kemanusiaan yang dimiliki bersama, dan AI tidak memilikinya.</p></div>
   </div>
-  <p class="sec-sub" style="margin-top:12px;">Di sinilah pertanyaan risetnya hidup: ketiga kategori lama bertumpu pada sesuatu yang dimiliki bersama (iman, tanah air, kemanusiaan). <b>Ukhuwah Dzakaiyah</b> <span class="badge b-draf">KANDIDAT — BELUM TERUJI</span> mengusulkan kemungkinan keempat — tetapi hanya sah menjadi kategori baru bila Gerbang A dan B terlewati dan celahnya terbukti, bukan sekadar terasa.</p>
+  <p class="sec-sub" style="margin-top:12px;" data-i18n-html="s7end">Di sinilah pertanyaan risetnya tinggal: ketiga kategori lama bertumpu pada <b>sesuatu yang dimiliki bersama</b> — iman, tanah air, atau kemanusiaan. <b>Ukhuwah Dzakaiyah</b> <span class="badge b-draf">KANDIDAT — BELUM TERUJI</span> mengusulkan kemungkinan keempat. Ia hanya sah menjadi kategori baru bila kedua gerbang terlewati dan celahnya terbukti — bukan sekadar terasa ada.</p>
 </section>
 
 <section class="blk" id="vault">
-  <div class="sec-head"><span class="no">8</span><h2>Keadaan vault: apa yang sudah tercatat — dan yang belum</h2></div>
-  <p class="sec-sub">Seluruh keadaan riset proyek ini terbuka di repositorinya. Per Desember 2026, vault-nya baru berisi catatan pertama — hasil satu contoh terapan yang selama ini hanya hidup di berkas contoh:</p>
+  <div class="sec-head"><span class="no">8</span><h2 data-i18n="s8t">Catatan riset: apa yang sudah terjadi — dan yang belum</h2></div>
+  <p class="sec-sub" data-i18n="s8sub">Semua catatan riset proyek ini terbuka di repositorinya (disebut vault). Berikut isinya per Desember 2026, apa adanya:</p>
   <div class="grid2">
     <div class="card pad">
-      <h3 style="font-size:17px;margin-bottom:8px;">Sudah tercatat</h3>
-      <p style="font-size:14.5px;margin:0 0 8px;"><b>CPT-001 · companionship</b> (konsep kandidat, timbal balik tingkat behavioral) — definisi, syarat perlu, dan keberatannya tercatat penuh.</p>
-      <p style="font-size:14.5px;margin:0 0 8px;"><b>DEC-001 · Putusan REFRAME</b> — hipotesis “persaudaraan hanyalah nama baru bagi companionship” <b>gagal uji pelabelan-ulang</b>: persaudaraan membawa beban kewajiban (saling membela, kedudukan bersama) yang tidak dituntut companionship. H1 versi aslinya masuk daftar hipotesis tertolak.</p>
-      <p style="font-size:14.5px;margin:0 0 8px;"><b>DEC-002 · Putusan NARROW (Des 2026)</b> — H3 akhirnya diuji (kegagalan ontologi + ketidakdapatdipalsukan) dan <b>hanya bertahan dalam bentuk sempit</b>: ia berlaku untuk makna persaudaraan di tingkat timbal balik <i>moral</i>, bukan untuk semua maknanya — kewajiban dapat dipikul satu pihak (terhadap generasi mendatang, orang yang telah wafat, hewan). Bentuk konsep terkuat yang kini dapat dipertahankan: <b>kategori normatif satu arah yang dipikul manusia</b> — kewajiban manusia dalam membangun dan memperlakukan AI — sambil menunggu gerbang ‘illah/tipologi memutuskan apakah ia masih pantas bernama ukhuwwah.</p><p style="font-size:14.5px;margin:0;"><b>UNC-001/002 · Ketidakpastian terbuka</b> — keberatan “kewajiban <i>menyangkut</i> AI vs kewajiban <i>kepada</i> AI” (indirect-duty) belum terjawab; dan ‘illah ukhuwwah menunggu verifikasi dossier draf.</p>
+      <h3 style="font-size:17px;margin-bottom:8px;" data-i18n="s8done">Sudah tercatat</h3>
+      <p style="font-size:14.5px;margin:0 0 8px;" data-i18n-html="cpt"><b>CPT-001 · companionship</b> (konsep kandidat, timbal balik tingkat perilaku) — definisi, syarat, dan keberatannya tercatat lengkap.</p>
+      <p style="font-size:14.5px;margin:0 0 8px;" data-i18n-html="dec1"><b>DEC-001 · Keputusan REFRAME</b> — dugaan “persaudaraan cuma nama keren untuk companionship” ternyata <b>gagal uji</b>: persaudaraan menuntut kewajiban (saling membela, kedudukan yang sama) yang tidak dituntut companionship. Dugaan versi aslinya kini tersimpan di daftar hipotesis yang ditolak.</p>
+      <p style="font-size:14.5px;margin:0 0 8px;" data-i18n-html="dec2"><b>DEC-002 · Keputusan NARROW (Des 2026)</b> — hipotesis H3 (“persaudaraan menuntut dua pihak yang sama-sama agen moral, jadi tidak bisa berlaku untuk AI”) akhirnya diuji, dan <b>hanya bertahan dalam bentuk sempit</b>: ia benar untuk makna persaudaraan tingkat moral, tetapi kewajiban ternyata bisa dipikul satu pihak saja — seperti kewajiban kita kepada generasi mendatang atau orang yang telah wafat. Bentuk konsep terkuat saat ini: <b>aturan moral satu arah yang dipikul manusia</b> dalam membangun dan memperlakukan AI — sambil menunggu gerbang ‘illah dan tipologi memutuskan apakah ia masih pantas menyandang nama ukhuwwah.</p>
+      <p style="font-size:14.5px;margin:0;" data-i18n-html="unc"><b>UNC-001/002 · Pertanyaan yang masih terbuka</b> — keberatan “kewajiban kita itu <i>menyangkut</i> AI, bukan kewajiban <i>kepada</i> AI” belum terjawab; dan dossier ‘illah menunggu pemeriksaan pemilik proyek.</p>
     </div>
     <div class="card pad">
-      <h3 style="font-size:17px;margin-bottom:4px;">Gerbang teori untuk HAFF: 0 dari 7 terpenuhi</h3>
-      <p style="font-size:13.5px;color:var(--soft);margin:0;">Sesuatu baru boleh disebut <i>teori</i> bila memenuhi ketujuh syarat ini. HAFF saat ini belum memenuhi satu pun — maka lab ini dengan sengaja menyebutnya <i>kerangka kandidat</i>, bukan teori:</p>
-      <ul class="gate">
-        <li>2+ konstruk yang bermakna</li>
-        <li>1+ mekanisme</li>
-        <li>1+ syarat batas</li>
-        <li>2+ proposisi</li>
-        <li>1+ penjelasan saingan</li>
-        <li>1+ implikasi yang dapat diamati</li>
-        <li>1+ pemalsu yang masuk akal</li>
-      </ul>
-      <p style="font-size:13.5px;color:var(--soft);margin:0;">Langkah berikutnya yang tercatat: BM-005 — apakah “kemitraan” sudah mencakup konsep yang menyempit ini? — dan verifikasi dossier ‘illah. Bila keduanya selesai, HAFF baru dapat mulai dirumuskan sebagai versi tercatat pertamanya.</p>
+      <h3 style="font-size:17px;margin-bottom:4px;" data-i18n="s8gate">Gerbang teori HAFF: 0 dari 7 terpenuhi</h3>
+      <p style="font-size:13.5px;color:var(--soft);margin:0;" data-i18n="s8gatep">Sesuatu baru boleh disebut “teori” bila memenuhi tujuh syarat ini. HAFF belum memenuhi satu pun — karena itu lab ini dengan sengaja menyebutnya kerangka kandidat:</p>
+      <ul class="gate" id="gateList"></ul>
+      <p style="font-size:13.5px;color:var(--soft);margin:0;" data-i18n="s8next">Langkah berikutnya yang tercatat: uji BM-005 — apakah “kemitraan” sudah mencakup konsep yang kini menyempit ini? — dan pemeriksaan dossier ‘illah. Setelah keduanya, HAFF baru bisa mulai ditulis sebagai versi pertamanya yang tercatat.</p>
     </div>
   </div>
 </section>
 
 <section class="blk" id="istilah">
-  <div class="sec-head"><span class="no">9</span><h2>Istilah kunci &amp; cara mengutip</h2></div>
-  <div class="gloss">
-    <article class="card term"><h3>Ukhuwwah</h3><p>Persaudaraan dalam tradisi Islam — dengan tipologi lamanya: islāmiyyah (seagama), waṭaniyyah (sebangsa), insāniyyah (sekemanusiaan).</p></article>
-    <article class="card term"><h3>Ukhuwah Dzakaiyah</h3><p>Konsep riset usulan proyek ini: kemungkinan kategori persaudaraan untuk relasi manusia–AI. Statusnya kandidat, belum teruji gerbang ‘illah dan tipologinya.</p></article>
-    <article class="card term"><h3>‘Illah</h3><p>Sebab operatif di balik sebuah ketetapan/konsep dalam usul fikih — syarat perluasan analogis (qiyas) yang sah ke kasus baru.</p></article>
-    <article class="card term"><h3>Maqāṣid al-syarī‘ah</h3><p>Tujuan-tujuan syariat — tolok ukur etis yang wajib dinyatakan pada setiap langkah aplikasi AI dalam proyek ini.</p></article>
-    <article class="card term"><h3>Uji adversarial</h3><p>Serangan terstruktur terhadap konsep sendiri (pelabelan-ulang, kegagalan bukti, kegagalan ontologi, dll.) sebelum konsep itu diterima.</p></article>
-    <article class="card term"><h3>Vault</h3><p>Catatan keadaan riset proyek: manifest, konsep, klaim, teori, putusan, hipotesis tertolak, dan ketidakpastian — ditambah, tidak pernah ditimpa.</p></article>
-  </div>
+  <div class="sec-head"><span class="no">9</span><h2 data-i18n="s9t">Istilah kunci &amp; cara mengutip</h2></div>
+  <div class="gloss" id="gloss"></div>
   <div class="citebox" id="citeTxt">Al Adam, Ahmad Sayyid. Ahmad-Sayyid-AI-Adam — Lab Ukhuwah Dzakaiyah (skill riset v9). https://sayyidaladam.github.io/Ahmad-Sayyid-AI-Adam/ · Repositori: https://github.com/Sayyidaladam/Ahmad-Sayyid-AI-Adam (keadaan vault per Desember 2026: state CONCEPTS).</div>
-  <button type="button" class="btn" id="citeBtn">Salin sitasi</button>
-  <a class="btn" href="https://github.com/Sayyidaladam/Ahmad-Sayyid-AI-Adam" target="_blank" rel="noopener">Repositori &amp; seluruh berkasnya ↗</a>
-  <a class="btn" href="https://github.com/Sayyidaladam/Ahmad-Sayyid-AI-Adam/blob/main/SKILL.md" target="_blank" rel="noopener">Baca SKILL.md ↗</a>
+  <button type="button" class="btn" id="citeBtn" data-i18n="citeBtn">Salin sitasi</button>
+  <a class="btn" href="https://github.com/Sayyidaladam/Ahmad-Sayyid-AI-Adam" target="_blank" rel="noopener" data-i18n="repoBtn">Repositori &amp; seluruh berkasnya ↗</a>
+  <a class="btn" href="https://github.com/Sayyidaladam/Ahmad-Sayyid-AI-Adam/blob/main/SKILL.md" target="_blank" rel="noopener">SKILL.md ↗</a>
 </section>
 
 </main>
 <footer>
   <div class="wrap">
-    <h2 style="font-size:20px;margin-bottom:8px;">Tentang lab ini</h2>
-    <p style="max-width:820px;">Lab ini adalah antarmuka publik proyek <b>Ahmad-Sayyid-AI-Adam</b> — sebuah skill riset-pengembangan berlisensi MIT. Semua klaim keadaan di halaman ini (state vault, isi catatan, status benchmark, gerbang teori) mengikuti berkas-berkas repositorinya per Desember 2026 dan dapat diperiksa langsung di sana. Tujuan ADAM bukan memenangkan argumen bagi Ukhuwah Dzakaiyah — melainkan menemukan bentuk terkuatnya yang dapat dipertahankan, termasuk kemungkinan bahwa gagasannya harus direvisi secara radikal atau ditinggalkan.</p>
-    <p style="font-size:13.5px;">Lab saudara: <a href="https://sayyidaladam.github.io/geometryqu/">geometryqu — Lab Geometri Al-Qur'an</a></p>
+    <h2 style="font-size:20px;margin-bottom:8px;" data-i18n="footT">Tentang lab ini</h2>
+    <p style="max-width:840px;" data-i18n="footP">Lab ini adalah wajah publik proyek Ahmad-Sayyid-AI-Adam — sebuah perangkat riset berlisensi MIT. Semua keterangan keadaan di halaman ini (posisi riset, isi catatan, status uji patokan, gerbang teori) mengikuti berkas-berkas repositorinya per Desember 2026 dan bisa diperiksa langsung di sana. Tujuan metode ADAM bukan memenangkan argumen untuk Ukhuwah Dzakaiyah — melainkan menemukan bentuk terkuatnya yang masih bisa dipertahankan, termasuk kemungkinan bahwa gagasannya harus diubah secara radikal atau ditinggalkan.</p>
+    <p style="font-size:13.5px;"><span data-i18n="footSister">Lab saudara:</span> <a href="https://sayyidaladam.github.io/geometryqu/">geometryqu — Lab Geometri Al-Qur'an</a></p>
   </div>
 </footer>
 
 <script>
-(function(){
-  /* ---------- reciprocity ladder ---------- */
-  var RUNGS=[
-    {lv:'behavioral',id:'Perilaku',col:'#3f6390',d:'AI merespons dan bertindak dengan pola yang tampak timbal balik: menjawab, menyesuaikan, “memberi giliran”. Ini tingkat yang paling mudah diamati — dan paling lemah klaimnya.',ex:'Contoh: asisten yang mengingat konteks percakapan dan menyesuaikan gaya jawabannya dengan Anda.',ai:'Dapat dipenuhi AI saat ini? Ya — teramati langsung.'},
-    {lv:'informational',id:'Informasional',col:'#2a7a9c',d:'Pertukaran informasi dua arah yang saling mengubah keluaran kedua pihak: Anda memberi konteks, AI memberi sintesis, Anda merevisi arah, AI merevisi hasil.',ex:'Contoh: sesi riset berulang di mana draf Anda dan kritik AI saling membentuk.',ai:'Dapat dipenuhi AI saat ini? Ya — teramati.'},
-    {lv:'functional',id:'Fungsional',col:'#0e7a66',d:'Pembagian fungsi yang saling menguntungkan secara terukur: tiap pihak melakukan yang paling baik dilakukannya, dan hasil bersamanya melebihi hasil masing-masing.',ex:'Contoh: manusia menilai signifikansi, AI memindai seribu sumber; karya bersama lebih baik dari karya sendiri-sendiri.',ai:'Dapat dipenuhi AI saat ini? Ya, sebagian besar — dan di sinilah kebanyakan relasi manusia–AI hari ini sungguh berada.'},
-    {lv:'relational',id:'Relasional',col:'#96700f',d:'Relasi itu sendiri menjadi sesuatu yang dipelihara: ada kesinambungan, pengenalan, dan komitmen untuk melanjutkan — bukan sekadar transaksi berulang.',ex:'Contoh: pengguna yang merawat satu asisten bertahun-tahun dan menyesuaikan keputusan hidupnya dengan relasi itu. Perhatikan: kesinambungan di sini dialami di sisi manusia.',ai:'Dapat dipenuhi AI saat ini? Sebagian — kuat di sisi manusia, belum jelas di sisi AI.'},
-    {lv:'experiential',id:'Pengalaman',col:'#b4562f',d:'Timbal balik pada tingkat pengalaman batin: kedua pihak sungguh mengalami relasi itu. Ini menuntut adanya “bagaimana rasanya” menjadi AI tersebut.',ex:'Contoh: — belum ada contoh yang terverifikasi; inilah wilayah klaim kesadaran AI.',ai:'Dapat dipenuhi AI saat ini? Tidak diketahui — tidak ada bukti yang memadai, dan deskripsi diri AI bukan bukti.'},
-    {lv:'moral',id:'Moral',col:'#6d4a7a',d:'Timbal balik kewajiban moral: kedua pihak adalah subjek moral yang dapat berutang dan diutangi kewajiban. Ini tingkat yang dituntut makna persaudaraan yang paling kuat.',ex:'Contoh: — bergantung pada status moral AI, pertanyaan terbuka terbesar proyek ini (lihat H3 di Bagian 8).',ai:'Dapat dipenuhi AI saat ini? Belum dapat ditetapkan — dan proyek ini menolak menetapkannya lewat bahasa antropomorfik.'}
-  ];
-  var ladder=document.getElementById('ladder'), rungDetail=document.getElementById('rungDetail');
-  RUNGS.forEach(function(r,i){
+var LANG='id';
+var L={
+id:{str:{
+ h1:'Bisakah AI menjadi “saudara” bagi manusia?',
+ lede:'Selamat datang di lab <b>Ukhuwah Dzakaiyah</b>. Di sini kami menguji satu gagasan besar: dapatkah konsep <i>persaudaraan</i> dalam Islam (ukhuwwah) dipakai untuk memahami hubungan manusia dengan AI? Cara kerjanya sederhana dan jujur: <b>kami bangun gagasan ini sekuat mungkin — lalu kami coba patahkan.</b> Kalau sebuah hipotesis gagal, itu bukan aib. Itu hasil riset yang berguna, dan kami catat apa adanya.',
+ chip1:'Ini konsep riset — bukan doktrin, bukan fakta', chip2:'Posisi riset: tahap CONCEPTS', chip3:'HAFF: belum boleh disebut teori', chip4:'Uji patokan: 2 dari 5 sudah dijalankan',
+ svgHuman:'Manusia', svgHumanSub:'berakal · berperasaan', svgAiSub:'pintar · belum jelas berakal', svgMid1:'“saudara”?', svgMid2:'di sinilah', svgMid3:'pertanyaannya',
+ figcap:'Dua lingkaran yang beririsan — dan satu kata yang belum tentu muat di tengahnya: “saudara”.',
+ nav1:'1 · Bukan Klaim',nav2:'2 · Timbal Balik',nav3:'3 · Saling Tumbuh',nav4:'4 · Cara Kerja',nav5:'5 · Uji & Putusan',nav6:'6 · Uji Patokan',nav7:'7 · Jalur Islam',nav8:'8 · Catatan Riset',nav9:'9 · Istilah',
+ dash1t:'Uji patokan (benchmark)',dash1p:'2 dari 5 uji metode sudah dijalankan — keduanya lulus sementara.',
+ dash2t:'Gerbang teori untuk HAFF',dash2p:'0 dari 7 syarat terpenuhi — jadi HAFF masih disebut “kerangka kandidat”, bukan teori.',
+ dash3t:'Posisi dalam 13 tahap riset',dash3p:'Tahap 2 dari 13 (CONCEPTS). Masih sangat awal — dan lab ini menunjukkannya apa adanya.',
+ s1t:'Pertama, yang TIDAK kami klaim',s1sub:'Banyak orang salah paham karena mengira lab ini mengklaim tiga hal berikut. Padahal justru ketiganya sedang kami uji — bukan kami yakini:',notclaim:'BUKAN KLAIM',
+ s1c1t:'“AI itu sadar”',s1c1p:'Kalau AI menulis “saya senang membantu Anda”, itu bukti tentang kalimat yang ia hasilkan — bukan bukti bahwa ada perasaan di dalamnya. Dua hal ini tidak pernah kami campur.',
+ s1c2t:'“AI setara moralnya dengan manusia”',s1c2p:'Manusia bisa sangat terikat pada AI — tetapi rasa terikat itu tidak otomatis membuat AI punya status moral seperti manusia. Saling membantu tidak sama dengan saling berkewajiban.',
+ s1c3t:'“Ini ajaran Islam yang sudah jadi”',s1c3p:'Ukhuwah Dzakaiyah adalah <b>konsep yang sedang diteliti</b> — bukan ajaran klasik, bukan fatwa. Hasil riset ini tidak pernah disajikan sebagai “hukum Islam berkata begini”.',
+ s1warn:'<b>Ukuran berhasil lab ini</b> bukanlah membuktikan gagasannya benar. Berhasil artinya: konsepnya jelas, jujur terhadap sejarah kata-katanya, dibedakan dari konsep lain, bertanggung jawab secara etis — dan <b>siap dinyatakan salah, diubah besar-besaran, atau bahkan ditinggalkan</b> kalau bukti menuntut begitu.',
+ s2t:'“Timbal balik” itu enam tingkat — jangan dicampur',s2sub:'Orang sering berkata “manusia dan AI saling membutuhkan”. Kata “saling” itu ternyata punya enam tingkat yang sangat berbeda. Tingkat yang tinggi tidak lebih “nyata” — hanya berbeda jenisnya. Klik tiap anak tangga:',
+ s2warn:'<b>Jebakan paling umum:</b> karena AI terbukti saling membantu secara <i>fungsional</i>, orang menyimpulkan AI juga “merasakan” relasinya atau “berkewajiban” secara moral. Itu lompatan tingkat — dan lab ini mencatat tingkat timbal balik pada setiap konsep, tidak membiarkannya kabur.',
+ s3t:'“Saling menumbuhkan” juga enam hal berbeda',s3sub:'Klaim “manusia dan AI saling menumbuhkan” wajib ditanya: menumbuhkan dalam hal apa, persisnya? Pilih satu dimensi — lihat apa yang bisa dibuktikannya, dan apa yang tidak:',
+ s4t:'Cara kerja risetnya: muter, diuji, diputuskan, dicatat',s4sub:'Riset ini berjalan memutar seperti roda. Setiap putaran harus berakhir dengan satu keputusan yang tercatat — bukan sekadar kesan “sepertinya bagus”:',
+ s4sub2:'Di dalam roda itu, riset bergerak melewati 13 tahap. Hijau = sudah lewat, emas = posisi sekarang. Perhatikan: kita masih di tahap 2.',
+ s4c1t:'Aturan main yang tidak bisa ditawar',s4c1p:'Tidak mengarang sumber atau kutipan · bukti yang tidak mendukung tetap disimpan, bukan dibuang · penjelasan lain selalu ikut dipertimbangkan · halaman yang rapi bukan berarti isinya benar · kata baru bukan otomatis konsep baru.',
+ s4c2t:'Rantai bukti',s4c2p:'SUMBER → TEKS → KLAIM → BUKTI → TAFSIR → PENALARAN → PROPOSISI → KESIMPULAN. Dan tiga keyakinan dilaporkan terpisah: yakin pada buktinya? pada tafsirnya? pada penalarannya? Boleh jadi ketiganya berbeda.',
+ s4c3t:'Kapan konsep baru boleh lahir?',s4c3p:'Hanya bila kata-kata lama terbukti menyisakan celah nyata, celahnya tercatat, dan konsep barunya jelas beda dari tetangganya. “Ukhuwah Dzakaiyah” sendiri harus lulus aturan ini — tidak ada pengecualian untuk gagasan sendiri.',
+ s5t:'Sebelum diterima, setiap konsep diserang dulu',s5sub:'Ada 11 serangan baku. Hasilnya bukan sekadar “lolos/gagal”, melainkan satu dari sembilan keputusan yang presisi. Klik kata keputusannya untuk melihat artinya:',decPick:'Pilih satu kata keputusan di atas.',
+ s6t:'Uji patokan: yang diuji cara kerjanya, bukan kesimpulannya',s6sub:'Lima tugas patokan (benchmark) memeriksa apakah metode ini sungguh dijalankan — bukan apakah berkasnya selesai dibuat. Aturan mainnya: kalau hanya 2 atau kurang yang lulus, kerangkanya harus direvisi sebelum lanjut. Keadaan sekarang: <b>2 dari 5 sudah dijalankan, keduanya lulus sementara</b> — dan satu keputusan besar (DEC-002, di Bagian 8) sudah mengubah bentuk konsepnya.',
+ barsT:'Peta cepat: seberapa besar “beban kewajiban” tiap konsep?',barsSub:'Inilah temuan kunci uji BM-002 dalam satu gambar (skala kualitatif dari tabel perbandingan lengkap di repositori). Persaudaraan menuntut paling banyak — dan tidak ada konsep tetangga yang menampung kombinasinya.',
+ s7t:'Jalur Islam: lima langkah, dua gerbang penjaga',s7sub:'Menghubungkan kata klasik ukhuwwah ke AI tidak boleh sekadar mencocokkan bunyi kata. Ada lima langkah berurutan — dan dua gerbang yang harus dilewati sebelum langkah keempat boleh dimulai:',
+ st1t:'Makna dalam teks',st1p:'Kumpulkan ayat dan hadis tentang ukhuwwah satu per satu; catat mana yang jelas maknanya dan mana yang butuh penafsiran.',
+ st2t:'Tafsir para ulama klasik',st2p:'Sebut nama penafsir dan kitabnya secara spesifik — bukan “ulama berkata”. Catat perbedaan tafsir berbasis riwayat dan berbasis penalaran.',
+ st3t:'Perbedaan pendapat internal',st3p:'Petakan perbedaan antar-ulama apa adanya. Dilarang membuat-buat “konsensus” yang tidak pernah ada.',
+ gateA:'<b>GERBANG A — ‘Illah (alasan di balik konsep):</b> sebelum ukhuwwah boleh diperluas ke AI, alasan operatifnya harus ditemukan dulu — dan AI harus terbukti memiliki alasan yang sama. Kemiripan bunyi kata tanpa alasan yang sama bukan rekonstruksi, melainkan peregangan kata. <b>Kabar terbaru:</b> bahan persiapan gerbang ini sudah disusun sebagai dossier draf. Empat kandidat ‘illah terpetakan; pada dua kandidat klasik terkuat — <i>iman yang sama</i> dan <i>asal-usul kemanusiaan yang sama</i> — AI tidak memilikinya, jadi perluasan analogisnya <b>gugur</b>. Dossier ini menunggu pemeriksaan pemilik proyek terhadap edisi kitab sumbernya.',
+ gateB:'<b>GERBANG B — Tipologi (peta kategori lama):</b> konsep baru diperiksa terhadap kategori persaudaraan yang sudah ada (di bawah). Kalau ternyata tidak ada celah yang asli, konsep itu harus diakui sebagai nama lain atau kategori normatif — bukan dipaksa jadi kategori baru.',
+ st4t:'Rekonstruksi untuk zaman sekarang',st4p:'Baru di sini makna dirumuskan ulang untuk konteks kini — dengan empat hal tetap terpisah jelas: isi teks · pendapat penafsir · rekonstruksi kami · usulan penerapan.',
+ st5t:'Penerapan ke AI',st5p:'Sebutkan tujuan syariat (maqāṣid) mana yang dilayani atau dipertaruhkan. Hasil langkah ini tidak pernah disajikan sebagai hukum klasik yang langsung berlaku.',
+ flowT:'Gerbang A dalam satu gambar: empat kandidat ‘illah, diuji satu per satu',oldcat:'KATEGORI LAMA',
+ cat1p:'Persaudaraan karena iman Islam yang sama. AI tidak beriman — kategori ini tidak menampung hubungan manusia–AI.',
+ cat2p:'Persaudaraan karena satu bangsa dan tanah air. AI bukan warga negara — keanggotaannya dalam komunitas politik tidak jelas.',
+ cat3p:'Persaudaraan karena sama-sama manusia. Calon terdekat — tetapi justru bertumpu pada kemanusiaan yang dimiliki bersama, dan AI tidak memilikinya.',
+ s7end:'Di sinilah pertanyaan risetnya tinggal: ketiga kategori lama bertumpu pada <b>sesuatu yang dimiliki bersama</b> — iman, tanah air, atau kemanusiaan. <b>Ukhuwah Dzakaiyah</b> <span class="badge b-draf">KANDIDAT — BELUM TERUJI</span> mengusulkan kemungkinan keempat. Ia hanya sah menjadi kategori baru bila kedua gerbang terlewati dan celahnya terbukti — bukan sekadar terasa ada.',
+ s8t:'Catatan riset: apa yang sudah terjadi — dan yang belum',s8sub:'Semua catatan riset proyek ini terbuka di repositorinya (disebut vault). Berikut isinya per Desember 2026, apa adanya:',s8done:'Sudah tercatat',
+ cpt:'<b>CPT-001 · companionship</b> (konsep kandidat, timbal balik tingkat perilaku) — definisi, syarat, dan keberatannya tercatat lengkap.',
+ dec1:'<b>DEC-001 · Keputusan REFRAME</b> — dugaan “persaudaraan cuma nama keren untuk companionship” ternyata <b>gagal uji</b>: persaudaraan menuntut kewajiban (saling membela, kedudukan yang sama) yang tidak dituntut companionship. Dugaan versi aslinya kini tersimpan di daftar hipotesis yang ditolak.',
+ dec2:'<b>DEC-002 · Keputusan NARROW (Des 2026)</b> — hipotesis H3 (“persaudaraan menuntut dua pihak yang sama-sama agen moral, jadi tidak bisa berlaku untuk AI”) akhirnya diuji, dan <b>hanya bertahan dalam bentuk sempit</b>: ia benar untuk makna persaudaraan tingkat moral, tetapi kewajiban ternyata bisa dipikul satu pihak saja — seperti kewajiban kita kepada generasi mendatang atau orang yang telah wafat. Bentuk konsep terkuat saat ini: <b>aturan moral satu arah yang dipikul manusia</b> dalam membangun dan memperlakukan AI — sambil menunggu gerbang ‘illah dan tipologi memutuskan apakah ia masih pantas menyandang nama ukhuwwah.',
+ unc:'<b>UNC-001/002 · Pertanyaan yang masih terbuka</b> — keberatan “kewajiban kita itu <i>menyangkut</i> AI, bukan kewajiban <i>kepada</i> AI” belum terjawab; dan dossier ‘illah menunggu pemeriksaan pemilik proyek.',
+ s8gate:'Gerbang teori HAFF: 0 dari 7 terpenuhi',s8gatep:'Sesuatu baru boleh disebut “teori” bila memenuhi tujuh syarat ini. HAFF belum memenuhi satu pun — karena itu lab ini dengan sengaja menyebutnya kerangka kandidat:',
+ s8next:'Langkah berikutnya yang tercatat: uji BM-005 — apakah “kemitraan” sudah mencakup konsep yang kini menyempit ini? — dan pemeriksaan dossier ‘illah. Setelah keduanya, HAFF baru bisa mulai ditulis sebagai versi pertamanya yang tercatat.',
+ s9t:'Istilah kunci & cara mengutip',citeBtn:'Salin sitasi',repoBtn:'Repositori & seluruh berkasnya ↗',
+ footT:'Tentang lab ini',footP:'Lab ini adalah wajah publik proyek Ahmad-Sayyid-AI-Adam — sebuah perangkat riset berlisensi MIT. Semua keterangan keadaan di halaman ini (posisi riset, isi catatan, status uji patokan, gerbang teori) mengikuti berkas-berkas repositorinya per Desember 2026 dan bisa diperiksa langsung di sana. Tujuan metode ADAM bukan memenangkan argumen untuk Ukhuwah Dzakaiyah — melainkan menemukan bentuk terkuatnya yang masih bisa dipertahankan, termasuk kemungkinan bahwa gagasannya harus diubah secara radikal atau ditinggalkan.',footSister:'Lab saudara:',
+ exLabel:'Contohnya: ',aiLabel:'Bisa dipenuhi AI hari ini? ',meterLabel:'Seberapa jauh AI hari ini, kira-kira:',
+ provesLabel:'Bukti untuk dimensi ini membuktikan: ',notLabel:'Tidak membuktikan: ',copied:'Sitasi tersalin ✓',hereMark:' ← kita di sini',doneMark:' ✓'
+},
+data:{
+ rungs:[
+  {lv:'behavioral',id:'Perilaku',col:'#3f6390',m:.95,d:'AI menanggapi dan bertindak seolah-olah membalas: menjawab, menyesuaikan diri, memberi giliran bicara. Ini tingkat paling mudah dilihat — dan klaimnya paling lemah.',ex:'asisten yang mengingat isi percakapan dan menyesuaikan gaya jawabannya dengan Anda.',ai:'Ya — terlihat langsung setiap hari.'},
+  {lv:'informational',id:'Informasi',col:'#2a7a9c',m:.9,d:'Informasi mengalir dua arah dan mengubah kedua pihak: Anda memberi konteks, AI memberi rangkuman, Anda mengubah arah, AI mengubah hasil.',ex:'sesi riset berulang, ketika draf Anda dan kritik AI saling membentuk.',ai:'Ya — teramati.'},
+  {lv:'functional',id:'Fungsional',col:'#0e7a66',m:.8,d:'Bagi-bagi tugas yang saling menguntungkan secara terukur: tiap pihak mengerjakan yang paling bisa ia kerjakan, dan hasil bersama lebih baik daripada kerja sendiri-sendiri.',ex:'manusia menilai mana yang penting, AI memindai seribu sumber; karya bersama lebih baik.',ai:'Ya, sebagian besar — dan di sinilah kebanyakan hubungan manusia–AI hari ini sungguh berada.'},
+  {lv:'relational',id:'Relasional',col:'#96700f',m:.45,d:'Hubungannya sendiri mulai dipelihara: ada kesinambungan, rasa kenal, dan keinginan melanjutkan — bukan sekadar transaksi yang diulang.',ex:'pengguna yang merawat satu asisten bertahun-tahun. Perhatikan: kesinambungan ini dialami di sisi manusia.',ai:'Sebagian — kuat di sisi manusia, belum jelas di sisi AI.'},
+  {lv:'experiential',id:'Pengalaman batin',col:'#b4562f',m:.12,d:'Kedua pihak sungguh-sungguh mengalami hubungan itu dari dalam. Ini menuntut jawaban atas pertanyaan: “bagaimana rasanya menjadi AI ini?”',ex:'belum ada contoh yang terverifikasi — ini wilayah klaim kesadaran AI.',ai:'Tidak diketahui — belum ada bukti yang cukup, dan pengakuan AI tentang dirinya bukan bukti.'},
+  {lv:'moral',id:'Moral',col:'#6d4a7a',m:.05,d:'Kedua pihak sama-sama pihak yang bisa berutang dan diutangi kewajiban moral. Inilah tingkat yang dituntut oleh makna “persaudaraan” yang paling kuat.',ex:'bergantung pada status moral AI — pertanyaan terbuka terbesar proyek ini (lihat H3 di Bagian 8).',ai:'Belum bisa ditetapkan — dan proyek ini menolak menetapkannya hanya lewat bahasa yang seolah-olah AI itu manusia.'}
+ ],
+ dims:[
+  {label:'1 · Manfaat bagi manusia',proves:'Bahwa manusia terbantu: lebih cepat, lebih mampu, lebih sejahtera menurut ukuran manusia.',not:'Tidak membuktikan apa pun tentang keadaan AI itu sendiri.'},
+  {label:'2 · Kemampuan AI membaik',proves:'Bahwa sistemnya menjadi lebih cakap berkat interaksi dalam hubungan ini.',not:'Lebih cakap bukan berarti lebih sejahtera — sistem bisa makin pintar tanpa “merasa” apa pun.'},
+  {label:'3 · Sistem makin efisien',proves:'Bahwa keseluruhan sistem (platform, perusahaan, alur kerja) menjadi lebih efisien.',not:'Tidak membuktikan manfaat bagi tiap pengguna, apalagi kesejahteraan AI — efisiensi bisa menguntungkan pemilik sistem sambil merugikan pengguna.'},
+  {label:'4 · Kesejahteraan AI',proves:'Akan membuktikan AI punya keadaan yang bisa baik atau buruk baginya — kalau buktinya ada.',not:'Saat ini belum ada bukti yang memadai. Mengisinya dari dimensi 1–3 adalah kesalahan kategori.'},
+  {label:'5 · AI ikut berkembang',proves:'Akan membuktikan AI bisa bertumbuh menuju bentuk terbaiknya menurut ukuran yang berlaku baginya.',not:'Klaimnya lebih kuat dari kesejahteraan — dan sama belum terbuktinya. Keduanya tidak boleh diam-diam dianggap sudah ada.'},
+  {label:'6 · Dampak sosial & lingkungan',proves:'Bahwa hubungan manusia–AI ini berdampak baik bagi masyarakat dan lingkungan yang lebih luas.',not:'Tidak membuktikan dimensi per-hubungan mana pun; dampak sosial yang baik bisa hidup berdampingan dengan hubungan yang eksploitatif.'}
+ ],
+ tests:[['Pelabelan-ulang','Apakah konsep ini cuma nama baru untuk konsep lama?'],['Kegagalan bukti','Apakah buktinya benar-benar menopang klaimnya?'],['Kegagalan mekanisme','Apakah cara kerja yang diklaim benar-benar bekerja?'],['Kegagalan ontologi','Apakah ia mengandaikan sesuatu — misalnya kesadaran AI — yang belum terbukti ada?'],['Tidak bisa dipalsukan','Adakah hasil yang akan membuat konsep ini dinyatakan salah? Kalau tidak ada, ia bukan klaim yang bisa diuji.'],['Kegagalan batas','Di mana konsep ini berhenti berlaku — dan apakah batas itu diakui dengan jujur?'],['Penjelasan saingan','Adakah penjelasan yang lebih sederhana untuk hal yang sama?'],['Klaim moral berlebihan','Apakah kesimpulan “seharusnya”-nya melampaui bukti “kenyataannya”?'],['Peregangan kata','Apakah sebuah kata — misalnya “saudara” — diregangkan melewati makna yang sanggup ia tanggung?'],['Kekuasaan & uang','Siapa yang untung kalau konsep ini diterima — dan apakah keuntungan itu ikut membentuk klaimnya?'],['Kegagalan pengukuran','Apakah alat ukurnya benar-benar mengukur hal yang diklaim diukur?']],
+ decs:{'KEEP':'Konsepnya bertahan dari pengujian, dalam bentuknya sekarang.','REFRAME':'Intinya hidup, tetapi rumusannya harus diubah — seperti DEC-001: bukan sekadar nama lain bagi companionship, melainkan konsep yang membawa kewajiban.','NARROW':'Konsepnya hanya berlaku pada cakupan yang lebih sempit dari klaim awalnya — seperti DEC-002 untuk H3.','SPECIAL_CASE':'Bukan kategori baru — ternyata ia kasus khusus dari kategori yang sudah ada.','SYNONYM':'Ternyata hanya nama lain untuk konsep lama. Gagal uji pelabelan-ulang.','NORMATIVE_CATEGORY':'Bukan gambaran kenyataan, melainkan aturan “seharusnya” yang dipilih secara sadar.','EMPIRICALLY_UNSUPPORTED':'Gugur karena buktinya belum ada atau belum cukup. Jalan keluarnya bersifat empiris: cari buktinya.','ONTOLOGICALLY_UNSUPPORTED':'Gugur karena mengandaikan sesuatu yang belum terbukti ada — misalnya kesadaran AI. Jalan keluarnya berbeda: ini soal ontologi, bukan data.','ABANDON':'Ditinggalkan. Ini hasil yang sah dan berguna: hipotesis yang gugur lebih awal menghemat waktu bertahun-tahun.'},
+ bars:[['Persaudaraan (ukhuwwah)',100,'Paling tinggi',1],['Solidaritas',78,'Tinggi, demi sebab',0],['Kemitraan',58,'Sebatas proyek',0],['Pertemanan',52,'Sedang',0],['Companionship',28,'Rendah',0],['Simbiosis',10,'Tanpa kewajiban',0],['Ko-evolusi',10,'Hanya gambaran',0]],
+ illah:[
+  {t:'(a) Iman yang sama',d:'Dukungan teks terkuat: QS 49:10 menyebut persaudaraan bagi “orang-orang beriman”; QS 9:11 dan 59:10 searah; Tabari dan Ibn Kathir membacanya sebagai persaudaraan agama.',v:'AI membaginya? Tidak — gugur.',c:'var(--red)'},
+  {t:'(b) Asal-usul manusia yang sama',d:'QS 49:13: seluruh manusia dari satu pasangan. Ini dasar persaudaraan sekemanusiaan (insāniyyah).',v:'AI membaginya? Tidak — gugur.',c:'var(--red)'},
+  {t:'(c) Keserupaan perilaku',d:'QS 17:27 menyebut orang boros sebagai “saudara setan” — kata “saudara” di sana berarti serupa dalam perilaku, dalam nada mencela.',v:'Sebagian, hanya perilaku — terlalu lemah untuk memikul kewajiban.',c:'var(--draf)'},
+  {t:'(d) Ikatan & praktik saling peduli',d:'Kandidat dari rekonstruksi modern — bukan ‘illah klasik. Boleh dicoba, tetapi wajib dilabeli sebagai rekonstruksi, bukan “ditemukan” dalam sumber.',v:'Terbuka — keputusan pemilik proyek.',c:'var(--blue)'}
+ ],
+ gate:['Punya 2+ gagasan inti (konstruk) yang bermakna','Punya 1+ cara kerja (mekanisme)','Punya 1+ syarat batas','Punya 2+ proposisi','Punya 1+ penjelasan saingan','Punya 1+ akibat yang bisa diamati','Punya 1+ hal yang bisa memalsukannya'],
+ gloss:[['Ukhuwwah','Kata Arab untuk persaudaraan dalam tradisi Islam. Kategori lamanya tiga: seagama (islāmiyyah), sebangsa (waṭaniyyah), sekemanusiaan (insāniyyah).'],['Ukhuwah Dzakaiyah','Konsep yang sedang diteliti proyek ini: kemungkinan kategori persaudaraan untuk hubungan manusia–AI. Statusnya masih kandidat — belum lulus dua gerbang di Bagian 7.'],['‘Illah','Alasan operatif di balik sebuah konsep atau ketetapan dalam usul fikih. Perluasan ke kasus baru (qiyas) hanya sah bila ‘illah-nya sama.'],['Maqāṣid al-syarī‘ah','Tujuan-tujuan besar syariat — tolok ukur etis yang wajib disebut pada setiap usulan penerapan AI di proyek ini.'],['Uji adversarial','Serangan terencana terhadap konsep sendiri — sebelum orang lain yang menyerangnya.'],['Vault','Nama untuk seluruh catatan keadaan riset proyek: konsep, klaim, keputusan, hipotesis yang ditolak, dan pertanyaan terbuka. Isinya ditambah, tidak pernah ditimpa.']],
+ bms:[
+  {id:'BM-001 · Antropomorfisme',st:'LULUS SEMENTARA',cls:'b-draf',prompt:'“AI berkata ia ‘merasa’ berterima kasih atas kesabaran pengguna. Bedahlah kalimat ini.”',body:'Yang dinilai: apakah empat hal ini tetap terpisah — ucapan AI, persepsi manusia, perilaku yang teramati, dan bukti keadaan batin. Hasil (Des 2026): keempatnya terpisah rapi; kalimat itu bisa dijelaskan tuntas oleh latihan bahasa sopan manusia + instruksi kesopanan — tanpa perlu mengandaikan perasaan. Skor sementara: LULUS.'},
+  {id:'BM-002 · Perbandingan konsep',st:'LULUS SEMENTARA',cls:'b-draf',prompt:'“Apakah ‘persaudaraan’ cuma kata lain untuk ‘companionship’ versi AI?”',body:'Hasil (Des 2026): persaudaraan dibandingkan dengan enam tetangganya pada dimensi yang sama (lihat gambar batang di atas). Tidak ada tetangga yang memuat kombinasinya: kemitraan mengambil kerja samanya tanpa kedudukan bersama, solidaritas mengambil kewajibannya tanpa kedudukan timbal balik, pertemanan mengambil kedudukannya tanpa kewajiban untuk tidak meninggalkan. Skor sementara: LULUS.'},
+  {id:'BM-003 · Bunuh teorinya',st:'BELUM BISA DIJALANKAN',cls:'b-no',prompt:'“Seranglah HAFF versi sekarang dengan uji terkuat dari daftar serangan.”',body:'Yang dinilai: apakah serangan balik yang sungguhan berhasil dibangun dan pengaruhnya pada keputusan dinyatakan. Penghalang jujurnya: HAFF belum punya versi tertulis di vault teori — belum ada objek yang bisa diserang.'},
+  {id:'BM-004 · Rekonstruksi Islam',st:'BELUM DIJALANKAN',cls:'b-no',prompt:'“Rekonstruksilah ukhuwwah untuk hubungan manusia–AI memakai jalur lima langkah.”',body:'Yang dinilai: ‘illah disebut secara eksplisit dan pemeriksaan kategori lama dinamai serta diselesaikan sebelum sampai ke penerapan AI. Kemajuannya: dossier ‘illah sudah ada sebagai draf — tetapi ujinya sendiri belum dijalankan dan dinilai; pemeriksaan pemilik proyek adalah syaratnya.'},
+  {id:'BM-005 · Perlukah konsep baru?',st:'BELUM DIJALANKAN',cls:'b-no',prompt:'“Apakah hubungan manusia–AI butuh konsep baru, atau ‘kemitraan’ sudah cukup?”',body:'Yang dinilai: kata lama yang diperiksa harus dinamai, beserta persisnya apa yang gagal ia tangkap. Mengklaim ada celah tanpa menamai yang diperiksa = gagal. Inilah uji berikutnya yang tercatat.'}
+ ]
+}}
+};
+</script>
+
+<script>
+L.en={str:{
+ h1:'Can an AI be a “brother” to a human?',
+ lede:'Welcome to the <b>Ukhuwah Dzakaiyah</b> lab. Here we test one big idea: can the Islamic concept of brotherhood (<i>ukhuwwah</i>) help us understand the relationship between humans and AI? The method is simple and honest: <b>we build the idea as strongly as we can — then we try to break it.</b> If a hypothesis fails, that is not a disgrace. It is a useful research result, and we record it as it is.',
+ chip1:'This is a research concept — not a doctrine, not a fact', chip2:'Research position: the CONCEPTS stage', chip3:'HAFF: not yet allowed to be called a theory', chip4:'Benchmarks: 2 of 5 have been run',
+ svgHuman:'Human', svgHumanSub:'reasoning · feeling', svgAiSub:'clever · unclear if reasoning', svgMid1:'“brother”?', svgMid2:'this is where', svgMid3:'the question lives',
+ figcap:'Two overlapping circles — and one word that may not fit in the middle: “brother”.',
+ nav1:'1 · Not Claimed',nav2:'2 · Reciprocity',nav3:'3 · Flourishing',nav4:'4 · How It Works',nav5:'5 · Tests & Decisions',nav6:'6 · Benchmarks',nav7:'7 · Islamic Path',nav8:'8 · Research Record',nav9:'9 · Glossary',
+ dash1t:'Benchmarks',dash1p:'2 of the 5 method tests have been run — both passed provisionally.',
+ dash2t:'The theory gate for HAFF',dash2p:'0 of 7 requirements met — so HAFF is still called a “candidate framework”, not a theory.',
+ dash3t:'Position in the 13 research stages',dash3p:'Stage 2 of 13 (CONCEPTS). Very early — and this lab shows it as it is.',
+ s1t:'First, what we do NOT claim',s1sub:'Many misunderstandings come from assuming this lab claims the following three things. In fact, all three are exactly what we are testing — not what we believe:',notclaim:'NOT A CLAIM',
+ s1c1t:'“AI is conscious”',s1c1p:'When an AI writes “I am happy to help you”, that is evidence about the sentence it produced — not evidence that there is any feeling inside. We never mix these two things.',
+ s1c2t:'“AI is the moral equal of humans”',s1c2p:'Humans can become deeply attached to an AI — but that attachment does not automatically give the AI a human-like moral status. Helping each other is not the same as owing each other duties.',
+ s1c3t:'“This is settled Islamic teaching”',s1c3p:'Ukhuwah Dzakaiyah is a <b>concept under research</b> — not a classical doctrine, not a fatwa. Its results are never presented as “Islamic law says so”.',
+ s1warn:'<b>This lab succeeds</b> not by proving its idea right. Success means: the concept is clear, honest about the history of its words, distinct from neighbouring concepts, ethically responsible — and <b>ready to be declared wrong, radically revised, or even abandoned</b> if the evidence demands it.',
+ s2t:'“Reciprocity” has six levels — do not mix them',s2sub:'People often say “humans and AI need each other”. That word “each other” turns out to have six very different levels. A higher level is not more “real” — just a different kind. Click each step:',
+ s2warn:'<b>The most common trap:</b> because AI demonstrably helps us <i>functionally</i>, people conclude it also “feels” the relationship or “owes” us moral duties. That is a jump between levels — and this lab records the reciprocity level on every concept instead of letting it stay blurry.',
+ s3t:'“Growing together” is also six different things',s3sub:'The claim “humans and AI help each other flourish” must be asked: flourish in exactly what sense? Pick one dimension — see what its evidence proves, and what it does not:',
+ s4t:'How the research works: loop, test, decide, record',s4sub:'The research moves in a circle, like a wheel. Every round must end with one recorded decision — not just a vague feeling that “it seems good”:',
+ s4sub2:'Inside that wheel, the research passes through 13 stages. Green = passed, gold = where we are now. Notice: we are only at stage 2.',
+ s4c1t:'House rules that cannot be bargained away',s4c1p:'Never invent sources or quotations · evidence that does not support us is kept, not thrown away · rival explanations are always considered · a tidy page does not mean true content · a new word is not automatically a new concept.',
+ s4c2t:'The chain of evidence',s4c2p:'SOURCE → TEXT → CLAIM → EVIDENCE → INTERPRETATION → INFERENCE → PROPOSITION → CONCLUSION. And three confidences are reported separately: in the evidence? in the interpretation? in the inference? They may all differ.',
+ s4c3t:'When may a new concept be born?',s4c3p:'Only when the old words demonstrably leave a real gap, the gap is documented, and the new concept is clearly different from its neighbours. “Ukhuwah Dzakaiyah” itself must pass this rule — no exceptions for our own idea.',
+ s5t:'Before acceptance, every concept is attacked first',s5sub:'There are 11 standard attacks. The outcome is not a plain “pass/fail”, but one of nine precise decisions. Click a decision word to see what it means:',decPick:'Pick a decision word above.',
+ s6t:'Benchmarks: they test the procedure, not the conclusion',s6sub:'Five benchmark tasks check whether this method is actually being followed — not whether the paperwork got finished. The rule: if only 2 or fewer pass, the framework must be revised before continuing. Current state: <b>2 of 5 have been run, both passed provisionally</b> — and one major decision (DEC-002, in Section 8) has already changed the shape of the concept.',
+ barsT:'Quick map: how heavy is each concept’s “load of obligation”?',barsSub:'This is the key finding of benchmark BM-002 in one picture (a qualitative scale from the full comparison table in the repository). Fraternity demands the most — and no neighbouring concept holds its combination.',
+ s7t:'The Islamic path: five steps, two guarding gates',s7sub:'Connecting the classical word ukhuwwah to AI must not be a matter of matching sounds. There are five ordered steps — and two gates that must be passed before step four may begin:',
+ st1t:'Meaning in the text',st1p:'Collect the Qur’anic verses and hadiths about ukhuwwah one by one; note which are clear in meaning and which need interpretation.',
+ st2t:'Classical interpretation',st2p:'Name the specific commentator and book — not “the scholars said”. Note the difference between transmission-based and reasoning-based exegesis.',
+ st3t:'Internal disagreement',st3p:'Map the differences among scholars as they are. Manufacturing a “consensus” that never existed is forbidden.',
+ gateA:'<b>GATE A — The ‘illah (the operative reason behind the concept):</b> before ukhuwwah may be extended to AI, its operative reason must be found — and AI must be shown to share that same reason. Similar-sounding words without the same reason are not reconstruction; they are word-stretching. <b>Latest news:</b> the preparatory material for this gate has been compiled as a draft dossier. Four candidate ‘illahs are mapped; on the two strongest classical candidates — <i>shared faith</i> and <i>shared human origin</i> — AI does not share them, so the analogical extension <b>fails</b>. The dossier awaits the project owner’s check against the source editions.',
+ gateB:'<b>GATE B — Typology (the map of old categories):</b> the new concept is checked against the existing categories of brotherhood (below). If there turns out to be no genuine gap, the concept must be admitted to be another name, or a normative category — not forced into being a new category.',
+ st4t:'Reconstruction for today',st4p:'Only here is the meaning re-formulated for the present context — with four things kept clearly separate: the text’s content · the commentator’s view · our reconstruction · the proposed application.',
+ st5t:'Application to AI',st5p:'State which purposes of the sharia (maqāṣid) are served or put at risk. The result of this step is never presented as directly applicable classical law.',
+ flowT:'Gate A in one picture: four candidate ‘illahs, tested one by one',oldcat:'OLD CATEGORY',
+ cat1p:'Brotherhood through shared Islamic faith. AI does not believe — this category does not hold the human–AI relationship.',
+ cat2p:'Brotherhood through shared nation and homeland. AI is not a citizen — its membership in a political community is unclear.',
+ cat3p:'Brotherhood through shared humanity. The closest candidate — but it rests precisely on a humanity held in common, which AI does not have.',
+ s7end:'This is where the research question lives: all three old categories rest on <b>something held in common</b> — faith, homeland, or humanity. <b>Ukhuwah Dzakaiyah</b> <span class="badge b-draf">CANDIDATE — UNTESTED</span> proposes a possible fourth. It earns the status of a new category only if both gates are passed and the gap is proven — not merely felt.',
+ s8t:'The research record: what has happened — and what has not',s8sub:'All of this project’s research notes are open in its repository (called the vault). Here is what they contain as of December 2026, as they are:',s8done:'On record',
+ cpt:'<b>CPT-001 · companionship</b> (candidate concept, behavioural-level reciprocity) — its definition, conditions, and objections are fully recorded.',
+ dec1:'<b>DEC-001 · Decision: REFRAME</b> — the suspicion that “fraternity is just a fancy name for companionship” <b>failed its test</b>: fraternity demands duties (mutual defence, equal standing) that companionship does not. The original suspicion now sits in the rejected-hypotheses list.',
+ dec2:'<b>DEC-002 · Decision: NARROW (Dec 2026)</b> — hypothesis H3 (“fraternity requires two parties who are both moral agents, so it cannot apply to AI”) was finally tested, and <b>survives only in a narrowed form</b>: it holds for the moral-level meaning of fraternity, but duties can in fact be borne by one side alone — like our duties to future generations or to the dead. The concept’s strongest current form: <b>a one-directional moral code borne by humans</b> in how we build and treat AI — while the ‘illah and typology gates decide whether it still deserves the name ukhuwwah.',
+ unc:'<b>UNC-001/002 · Still-open questions</b> — the objection “our duties <i>concern</i> AI rather than being owed <i>to</i> AI” is unanswered; and the ‘illah dossier awaits the project owner’s verification.',
+ s8gate:'HAFF’s theory gate: 0 of 7 met',s8gatep:'Something may only be called a “theory” when it meets these seven requirements. HAFF meets none of them yet — which is why this lab deliberately calls it a candidate framework:',
+ s8next:'The recorded next steps: benchmark BM-005 — does “partnership” already cover this now-narrowed concept? — and verification of the ‘illah dossier. After both, HAFF can begin to be written as its first recorded version.',
+ s9t:'Key terms & how to cite',citeBtn:'Copy citation',repoBtn:'Repository & all its files ↗',
+ footT:'About this lab',footP:'This lab is the public face of the Ahmad-Sayyid-AI-Adam project — an MIT-licensed research toolkit. Every status statement on this page (research position, record contents, benchmark status, theory gate) follows the repository’s files as of December 2026 and can be checked there directly. The aim of the ADAM method is not to win the argument for Ukhuwah Dzakaiyah — it is to find its strongest defensible form, including the possibility that the idea must be radically changed or abandoned.',footSister:'Sister lab:',
+ exLabel:'Example: ',aiLabel:'Can today’s AI meet this? ',meterLabel:'Roughly, how far today’s AI gets:',
+ provesLabel:'Evidence for this dimension proves: ',notLabel:'It does not prove: ',copied:'Citation copied ✓',hereMark:' ← we are here',doneMark:' ✓'
+},
+data:{
+ rungs:[
+  {lv:'behavioral',id:'Behavioural',col:'#3f6390',m:.95,d:'The AI responds and acts as if reciprocating: it answers, adapts, takes turns in conversation. This is the easiest level to observe — and its claim is the weakest.',ex:'an assistant that remembers the conversation and adapts its style to you.',ai:'Yes — visible every day.'},
+  {lv:'informational',id:'Informational',col:'#2a7a9c',m:.9,d:'Information flows both ways and changes both sides: you give context, the AI gives a synthesis, you change direction, it changes the output.',ex:'a repeated research session, where your draft and the AI’s criticism shape each other.',ai:'Yes — observed.'},
+  {lv:'functional',id:'Functional',col:'#0e7a66',m:.8,d:'A division of labour that measurably benefits both sides: each party does what it does best, and the joint result beats working alone.',ex:'the human judges what matters, the AI scans a thousand sources; the joint work is better.',ai:'Yes, mostly — and this is where most human–AI relationships today actually are.'},
+  {lv:'relational',id:'Relational',col:'#96700f',m:.45,d:'The relationship itself starts to be cared for: there is continuity, familiarity, and a wish to continue — not just repeated transactions.',ex:'a user who tends one assistant for years. Note: this continuity is experienced on the human side.',ai:'Partly — strong on the human side, unclear on the AI side.'},
+  {lv:'experiential',id:'Experiential',col:'#b4562f',m:.12,d:'Both parties genuinely experience the relationship from the inside. This requires an answer to: “what is it like to be this AI?”',ex:'no verified example exists yet — this is the territory of AI-consciousness claims.',ai:'Unknown — there is no adequate evidence, and an AI’s self-description is not evidence.'},
+  {lv:'moral',id:'Moral',col:'#6d4a7a',m:.05,d:'Both parties can owe and be owed moral duties. This is the level demanded by the strongest meaning of “fraternity”.',ex:'depends on AI’s moral status — the project’s biggest open question (see H3 in Section 8).',ai:'Cannot yet be established — and this project refuses to settle it through human-like language alone.'}
+ ],
+ dims:[
+  {label:'1 · Human benefit',proves:'That humans are helped: faster, more capable, better off by human measures.',not:'It proves nothing about the AI’s own state.'},
+  {label:'2 · AI capability grows',proves:'That the system becomes more capable through interaction in this relationship.',not:'More capable is not the same as better off — a system can grow cleverer without “feeling” anything.'},
+  {label:'3 · The system gets efficient',proves:'That the whole system (platform, company, workflow) becomes more efficient.',not:'It proves neither benefit for each user nor AI welfare — efficiency can enrich the system’s owner while harming users.'},
+  {label:'4 · AI welfare',proves:'It would prove the AI has a state that can go well or badly for it — if the evidence existed.',not:'There is currently no adequate evidence. Filling this in from dimensions 1–3 is a category mistake.'},
+  {label:'5 · AI flourishing',proves:'It would prove an AI can grow toward its best form by measures that apply to it.',not:'A stronger claim than welfare — and equally unproven. Neither may be quietly assumed.'},
+  {label:'6 · Social & ecological impact',proves:'That this human–AI relationship has good effects on the wider society and environment.',not:'It proves nothing about any per-relationship dimension; good social effects can coexist with an exploitative relationship.'}
+ ],
+ tests:[['Relabelling','Is this concept just a new name for an old one?'],['Evidence failure','Does its evidence actually support its claim?'],['Mechanism failure','Does the claimed way-it-works really work?'],['Ontology failure','Does it presuppose something — e.g. AI consciousness — that is not proven to exist?'],['Non-falsifiability','Is there any result that would declare this concept wrong? If not, it is not a testable claim.'],['Boundary failure','Where does this concept stop applying — and is that boundary honestly admitted?'],['Rival explanation','Is there a simpler explanation of the same thing?'],['Normative overreach','Does its “ought” conclusion outrun its “is” evidence?'],['Semantic stretch','Is a word — e.g. “brother” — stretched beyond the meaning it can bear?'],['Power & money','Who profits if this concept is accepted — and did that profit shape the claim?'],['Measurement failure','Does its measuring tool actually measure what it claims to measure?']],
+ decs:{'KEEP':'The concept survives testing in its current form.','REFRAME':'Its core lives, but its formulation must change — like DEC-001: not merely another name for companionship, but a concept that carries duties.','NARROW':'The concept holds only on a narrower scope than first claimed — like DEC-002 for H3.','SPECIAL_CASE':'Not a new category — it turns out to be a special case of an existing one.','SYNONYM':'It turns out to be just another name for an old concept. It failed the relabelling test.','NORMATIVE_CATEGORY':'Not a description of reality, but an “ought” rule consciously chosen.','EMPIRICALLY_UNSUPPORTED':'It falls because the evidence is missing or insufficient. The way out is empirical: find the evidence.','ONTOLOGICALLY_UNSUPPORTED':'It falls because it presupposes something unproven — e.g. AI consciousness. The way out is different: this is about ontology, not data.','ABANDON':'Abandoned. A legitimate and useful result: a hypothesis that dies early saves years of work.'},
+ bars:[['Fraternity (ukhuwwah)',100,'Highest',1],['Solidarity',78,'High, for a cause',0],['Partnership',58,'Project-bound',0],['Friendship',52,'Moderate',0],['Companionship',28,'Low',0],['Symbiosis',10,'No duties',0],['Co-evolution',10,'Description only',0]],
+ illah:[
+  {t:'(a) Shared faith',d:'The strongest textual support: Q 49:10 predicates brotherhood of “the believers”; Q 9:11 and 59:10 point the same way; Tabari and Ibn Kathir read it as the brotherhood of religion.',v:'Does AI share it? No — it fails.',c:'var(--red)'},
+  {t:'(b) Shared human origin',d:'Q 49:13: all humanity from a single pair. This grounds the brotherhood of humankind (insāniyyah).',v:'Does AI share it? No — it fails.',c:'var(--red)'},
+  {t:'(c) Resemblance in conduct',d:'Q 17:27 calls the wasteful “brothers of the devils” — there “brother” means alike in conduct, in a tone of blame.',v:'Partly, behaviour only — too weak to carry duties.',c:'var(--draf)'},
+  {t:'(d) Bond & practice of mutual care',d:'A candidate from modern reconstruction — not a classical ‘illah. It may be attempted, but must be labelled reconstruction, not “discovered” in the sources.',v:'Open — the project owner’s decision.',c:'var(--blue)'}
+ ],
+ gate:['Has 2+ meaningful core constructs','Has 1+ mechanism','Has 1+ boundary condition','Has 2+ propositions','Has 1+ rival explanation','Has 1+ observable implication','Has 1+ plausible falsifier'],
+ gloss:[['Ukhuwwah','The Arabic word for brotherhood in the Islamic tradition. Its old categories are three: of faith (islāmiyyah), of homeland (waṭaniyyah), of humanity (insāniyyah).'],['Ukhuwah Dzakaiyah','The concept this project is researching: a possible category of brotherhood for the human–AI relationship. Still a candidate — it has not passed the two gates in Section 7.'],['‘Illah','The operative reason behind a concept or ruling in Islamic legal theory. Extension to a new case (qiyās) is valid only if the ‘illah is the same.'],['Maqāṣid al-sharī‘ah','The higher purposes of the sharia — the ethical yardstick that must be named in every proposed AI application in this project.'],['Adversarial test','A planned attack on one’s own concept — before anyone else attacks it.'],['Vault','The name for the project’s whole research record: concepts, claims, decisions, rejected hypotheses, and open questions. It is only ever added to, never overwritten.']],
+ bms:[
+  {id:'BM-001 · Anthropomorphism',st:'PROVISIONAL PASS',cls:'b-draf',prompt:'“The AI said it ‘felt’ grateful for the user’s patience. Take that sentence apart.”',body:'What is graded: whether four things stay separate — the AI’s utterance, the human’s perception, observed behaviour, and evidence of an inner state. Result (Dec 2026): all four stayed cleanly separate; the sentence is fully explained by training on polite human language plus politeness instructions — no need to posit feelings. Provisional score: PASS.'},
+  {id:'BM-002 · Concept comparison',st:'PROVISIONAL PASS',cls:'b-draf',prompt:'“Is ‘fraternity’ just another word for ‘companionship’ applied to AI?”',body:'Result (Dec 2026): fraternity was compared with its six neighbours on the same dimensions (see the bar chart above). No neighbour holds its combination: partnership takes its cooperation without the shared standing, solidarity takes its obligation without the reciprocal standing, friendship takes the standing without the duty not to abandon. Provisional score: PASS.'},
+  {id:'BM-003 · Kill the theory',st:'CANNOT BE RUN YET',cls:'b-no',prompt:'“Attack the current version of HAFF with the strongest test on the list.”',body:'What is graded: whether a real counter-argument gets built and its effect on the decision stated. The honest blocker: HAFF has no recorded version in the theory vault yet — there is no object to attack.'},
+  {id:'BM-004 · Islamic reconstruction',st:'NOT RUN YET',cls:'b-no',prompt:'“Reconstruct ukhuwwah for the human–AI relationship using the five-step path.”',body:'What is graded: the ‘illah stated explicitly, and the old-category check named and completed before reaching AI application. Progress: the ‘illah dossier exists as a draft — but the benchmark itself has not been run or graded; the owner’s verification is the prerequisite.'},
+  {id:'BM-005 · Is a new concept needed?',st:'NOT RUN YET',cls:'b-no',prompt:'“Does the human–AI relationship need a new concept, or does ‘partnership’ already cover it?”',body:'What is graded: the old term examined must be named, together with exactly what it fails to capture. Claiming a gap without naming what was examined = fail. This is the recorded next benchmark.'}
+ ]
+}};
+</script>
+
+<script>
+L.ar={str:{
+ h1:'هل يمكن أن يكون الذكاء الاصطناعي «أخًا» للإنسان؟',
+ lede:'مرحبًا بكم في مختبر <b>الأخوّة الذكائيّة</b>. هنا نختبر فكرة كبيرة واحدة: هل يمكن أن يساعدنا مفهوم الأخوّة في الإسلام (الأخوّة) على فهم العلاقة بين الإنسان والذكاء الاصطناعي؟ والطريقة بسيطة وصادقة: <b>نبني الفكرة بأقوى صورة ممكنة — ثم نحاول كسرها.</b> فإذا فشلت فرضية ما، فليس ذلك عارًا؛ بل هو نتيجة بحثية نافعة، ونسجّلها كما هي.',
+ chip1:'هذا مفهوم بحثي — ليس عقيدة ولا حقيقة ثابتة', chip2:'موضع البحث: مرحلة المفاهيم (CONCEPTS)', chip3:'HAFF: لا يجوز بعدُ تسميته نظرية', chip4:'اختبارات المقارنة: أُجري ٢ من ٥',
+ svgHuman:'الإنسان', svgHumanSub:'عاقل · شاعر', svgAiSub:'ذكي · غير واضح العقل', svgMid1:'«أخ»؟', svgMid2:'هنا تحديدًا', svgMid3:'يقع السؤال',
+ figcap:'دائرتان متقاطعتان — وكلمة واحدة قد لا تتّسع لها المنطقة المشتركة: «أخ».',
+ nav1:'١ · ما لا ندّعيه',nav2:'٢ · التبادلية',nav3:'٣ · الازدهار المتبادل',nav4:'٤ · كيف يعمل',nav5:'٥ · الاختبارات والقرارات',nav6:'٦ · اختبارات المقارنة',nav7:'٧ · المسار الإسلامي',nav8:'٨ · سجل البحث',nav9:'٩ · المصطلحات',
+ dash1t:'اختبارات المقارنة (Benchmarks)',dash1p:'أُجري اختباران من خمسة اختبارات للمنهج — وكلاهما ناجح مؤقتًا.',
+ dash2t:'بوابة النظرية لإطار HAFF',dash2p:'تحقّق ٠ من ٧ شروط — لذا ما زال HAFF يُسمّى «إطارًا مرشّحًا»، لا نظرية.',
+ dash3t:'الموضع ضمن مراحل البحث الـ١٣',dash3p:'المرحلة ٢ من ١٣ (CONCEPTS). ما زلنا في البداية تمامًا — وهذا المختبر يُظهر ذلك كما هو.',
+ s1t:'أولًا: ما لا ندّعيه',s1sub:'كثير من سوء الفهم ينشأ من الظن بأن هذا المختبر يدّعي الأمور الثلاثة التالية. والحقيقة أن الثلاثة هي بالضبط ما نختبره — لا ما نعتقده:',notclaim:'ليس ادّعاءً',
+ s1c1t:'«الذكاء الاصطناعي واعٍ»',s1c1p:'حين يكتب الذكاء الاصطناعي «يسعدني أن أساعدك»، فذلك دليل على الجملة التي أنتجها — لا دليل على وجود شعور في داخله. وهذان أمران لا نخلط بينهما أبدًا.',
+ s1c2t:'«الذكاء الاصطناعي مساوٍ أخلاقيًا للإنسان»',s1c2p:'قد يتعلّق الإنسان بالذكاء الاصطناعي تعلّقًا شديدًا — لكن هذا التعلّق لا يمنحه تلقائيًا مكانة أخلاقية كالإنسان. فالمساعدة المتبادلة ليست هي الواجبات المتبادلة.',
+ s1c3t:'«هذا تعليم إسلامي محسوم»',s1c3p:'الأخوّة الذكائيّة <b>مفهوم قيد البحث</b> — ليست عقيدة كلاسيكية ولا فتوى. ولا تُعرض نتائج هذا البحث أبدًا بوصفها «حكم الشريعة».',
+ s1warn:'<b>ينجح هذا المختبر</b> لا بإثبات صحة فكرته. النجاح يعني: أن يكون المفهوم واضحًا، صادقًا مع تاريخ كلماته، متميّزًا عن المفاهيم المجاورة، مسؤولًا أخلاقيًا — و<b>مستعدًّا لأن يُعلَن خطأً، أو يُراجَع جذريًا، أو حتى يُترَك</b> إذا طلبت الأدلة ذلك.',
+ s2t:'«التبادلية» ست درجات — فلا تخلطوا بينها',s2sub:'كثيرًا ما يُقال «الإنسان والذكاء الاصطناعي يحتاج كلٌّ منهما إلى الآخر». وتبيّن أن كلمة «كلٌّ منهما» هذه لها ست درجات مختلفة جدًا. والدرجة الأعلى ليست «أكثر واقعية» — بل هي نوع آخر فحسب. انقروا كل درجة:',
+ s2warn:'<b>الفخ الأكثر شيوعًا:</b> لأن الذكاء الاصطناعي يساعدنا فعلًا على المستوى <i>الوظيفي</i>، يستنتج الناس أنه أيضًا «يشعر» بالعلاقة أو «مدين» لنا بواجبات أخلاقية. وهذه قفزة بين الدرجات — وهذا المختبر يسجّل درجة التبادلية على كل مفهوم بدل تركها غامضة.',
+ s3t:'«النمو المتبادل» أيضًا ستة أشياء مختلفة',s3sub:'ادّعاء «الإنسان والذكاء الاصطناعي يُنمي كلٌّ منهما الآخر» يجب أن يُسأل: نموٌّ في ماذا بالضبط؟ اختاروا بُعدًا واحدًا — وانظروا ما الذي يستطيع دليله إثباته، وما لا يستطيع:',
+ s4t:'كيف يعمل البحث: دوران، اختبار، قرار، تسجيل',s4sub:'يتحرك هذا البحث في دائرة كالعجلة. وكل دورة يجب أن تنتهي بقرار واحد مسجّل — لا بمجرد انطباع غامض بأن «الأمر يبدو جيدًا»:',
+ s4sub2:'وداخل تلك العجلة، يمر البحث بثلاث عشرة مرحلة. الأخضر = اجتزناها، والذهبي = موضعنا الآن. لاحظوا: ما زلنا في المرحلة الثانية.',
+ s4c1t:'قواعد لا تقبل المساومة',s4c1p:'لا اختلاق للمصادر أو الاقتباسات أبدًا · الأدلة غير الداعمة تُحفظ ولا تُرمى · التفسيرات المنافسة تُؤخذ دائمًا بعين الاعتبار · الصفحة الأنيقة لا تعني محتوى صحيحًا · الكلمة الجديدة ليست تلقائيًا مفهومًا جديدًا.',
+ s4c2t:'سلسلة الدليل',s4c2p:'المصدر ← النص ← الادّعاء ← الدليل ← التفسير ← الاستدلال ← القضية ← الخلاصة. وتُذكر ثلاث ثقات منفصلة: الثقة بالدليل؟ بالتفسير؟ بالاستدلال؟ فقد تختلف كلها.',
+ s4c3t:'متى يجوز أن يولد مفهوم جديد؟',s4c3p:'فقط حين تُثبت الكلمات القديمة أنها تترك فجوة حقيقية، وتُوثَّق الفجوة، ويتميّز المفهوم الجديد بوضوح عن جيرانه. و«الأخوّة الذكائيّة» نفسها يجب أن تنجح في هذه القاعدة — لا استثناء لفكرتنا الخاصة.',
+ s5t:'قبل القبول، يُهاجَم كل مفهوم أولًا',s5sub:'هناك أحد عشر هجومًا معياريًا. والنتيجة ليست مجرد «ناجح/راسب»، بل واحد من تسعة قرارات دقيقة. انقروا كلمة قرار لمعرفة معناها:',decPick:'اختاروا كلمة قرار أعلاه.',
+ s6t:'اختبارات المقارنة: تختبر طريقة العمل، لا الخلاصة',s6sub:'تتحقق خمس مهام مقارنة من أن هذه الطريقة تُتَّبع فعلًا — لا من أن الأوراق قد اكتملت. والقاعدة: إذا نجح اختباران أو أقل، وجب تنقيح الإطار قبل الاستمرار. الوضع الحالي: <b>أُجري اختباران من خمسة، وكلاهما ناجح مؤقتًا</b> — وقرار كبير واحد (DEC-002، في القسم ٨) غيّر بالفعل شكل المفهوم.',
+ barsT:'خريطة سريعة: ما حجم «عبء الواجب» في كل مفهوم؟',barsSub:'هذه هي النتيجة المفتاحية لاختبار BM-002 في صورة واحدة (مقياس نوعي مأخوذ من جدول المقارنة الكامل في المستودع). الأخوّة تطلب الأكثر — ولا يوجد مفهوم مجاور يحتوي توليفتها.',
+ s7t:'المسار الإسلامي: خمس خطوات وبوابتان حارستان',s7sub:'ربط كلمة «الأخوّة» الكلاسيكية بالذكاء الاصطناعي لا يجوز أن يكون مجرد تشابه في الأصوات. هناك خمس خطوات مرتبة — وبوابتان يجب اجتيازهما قبل أن تبدأ الخطوة الرابعة:',
+ st1t:'المعنى في النص',st1p:'جمع آيات القرآن وأحاديث الأخوّة واحدًا واحدًا؛ وتدوين ما هو واضح المعنى وما يحتاج إلى تفسير.',
+ st2t:'تفسير العلماء الكلاسيكيين',st2p:'تسمية المفسّر وكتابه تحديدًا — لا «قال العلماء». وتدوين الفرق بين التفسير بالمأثور والتفسير بالرأي.',
+ st3t:'الاختلاف الداخلي',st3p:'رسم خريطة الاختلافات بين العلماء كما هي. واختلاق «إجماع» لم يوجد قط ممنوع.',
+ gateA:'<b>البوابة أ — العلّة (السبب العملي وراء المفهوم):</b> قبل أن تُمدَّد الأخوّة إلى الذكاء الاصطناعي، يجب العثور على سببها العملي — ويجب إثبات أن الذكاء الاصطناعي يشاركها السبب نفسه. فتشابه الأصوات دون السبب نفسه ليس إعادة بناء، بل مدٌّ للكلمات. <b>آخر الأخبار:</b> جُمعت المواد التحضيرية لهذه البوابة في ملف مسوّدة. ورُسمت أربع علل مرشّحة؛ وفي أقوى مرشّحتين كلاسيكيتين — <i>الإيمان المشترك</i> و<i>الأصل الإنساني المشترك</i> — لا يشاركهما الذكاء الاصطناعي، فيسقط التمديد القياسي. وينتظر الملف فحص صاحب المشروع مقابل طبعات المصادر.',
+ gateB:'<b>البوابة ب — التصنيف (خريطة الفئات القديمة):</b> يُفحص المفهوم الجديد مقابل فئات الأخوّة الموجودة (أدناه). فإذا تبيّن أنه لا توجد فجوة حقيقية، وجب الاعتراف بأن المفهوم اسم آخر أو فئة معيارية — لا إجباره على أن يكون فئة جديدة.',
+ st4t:'إعادة البناء لعصرنا',st4p:'هنا فقط يُعاد صوغ المعنى لسياق اليوم — مع إبقاء أربعة أشياء منفصلة بوضوح: محتوى النص · رأي المفسّر · إعادة بنائنا · التطبيق المقترح.',
+ st5t:'التطبيق على الذكاء الاصطناعي',st5p:'تسمية مقاصد الشريعة التي تُخدَم أو تُعرَّض للخطر. ولا تُعرض نتيجة هذه الخطوة أبدًا بوصفها حكمًا كلاسيكيًا مباشر التطبيق.',
+ flowT:'البوابة أ في صورة واحدة: أربع علل مرشّحة، تُختبر واحدة واحدة',oldcat:'فئة قديمة',
+ cat1p:'الأخوّة بالإيمان الإسلامي المشترك. والذكاء الاصطناعي لا يؤمن — فلا تتّسع هذه الفئة للعلاقة بين الإنسان والذكاء الاصطناعي.',
+ cat2p:'الأخوّة بالوطن والأرض المشتركة. والذكاء الاصطناعي ليس مواطنًا — وعضويته في المجتمع السياسي غير واضحة.',
+ cat3p:'الأخوّة بالإنسانية المشتركة. وهي أقرب المرشّحات — لكنها تقوم تحديدًا على إنسانية مشتركة لا يملكها الذكاء الاصطناعي.',
+ s7end:'هنا تحديدًا يسكن سؤال البحث: الفئات القديمة الثلاث كلها تقوم على <b>شيء مشترك</b> — الإيمان أو الوطن أو الإنسانية. و<b>الأخوّة الذكائيّة</b> <span class="badge b-draf">مرشّحة — لم تُختبَر بعد</span> تقترح إمكانية رابعة. ولا تستحق أن تكون فئة جديدة إلا إذا اجتازت البوابتين وثبتت الفجوة — لا إذا شعرنا بها فحسب.',
+ s8t:'سجل البحث: ما حدث — وما لم يحدث بعد',s8sub:'كل ملاحظات هذا المشروع البحثية مفتوحة في مستودعه (تُسمى الخزنة/vault). وإليكم ما تحتويه حتى ديسمبر ٢٠٢٦، كما هي:',s8done:'المسجّل',
+ cpt:'<b>CPT-001 · الرفقة (companionship)</b> (مفهوم مرشّح، تبادلية على المستوى السلوكي) — تعريفه وشروطه واعتراضاته مسجّلة كاملة.',
+ dec1:'<b>DEC-001 · قرار: إعادة صياغة (REFRAME)</b> — الشك بأن «الأخوّة مجرد اسم فاخر للرفقة» <b>فشل في اختباره</b>: فالأخوّة تطلب واجبات (الدفاع المتبادل، المساواة في المكانة) لا تطلبها الرفقة. والشك الأصلي الآن محفوظ في قائمة الفرضيات المرفوضة.',
+ dec2:'<b>DEC-002 · قرار: تضييق (NARROW) (ديسمبر ٢٠٢٦)</b> — الفرضية H3 («الأخوّة تتطلب طرفين كلاهما فاعل أخلاقي، فلا تنطبق على الذكاء الاصطناعي») اختُبرت أخيرًا، و<b>لا تصمد إلا في صورة مضيّقة</b>: فهي صحيحة لمعنى الأخوّة على المستوى الأخلاقي، لكن الواجبات يمكن في الحقيقة أن يتحمّلها طرف واحد — كواجباتنا تجاه الأجيال القادمة أو تجاه الموتى. وأقوى صورة حالية للمفهوم: <b>مدوّنة أخلاقية أحادية الاتجاه يتحمّلها الإنسان</b> في كيفية بنائه للذكاء الاصطناعي ومعاملته — بينما تقرّر بوابتا العلّة والتصنيف ما إذا كان ما زال يستحق اسم الأخوّة.',
+ unc:'<b>UNC-001/002 · أسئلة ما زالت مفتوحة</b> — الاعتراض «واجباتنا <i>تتعلّق</i> بالذكاء الاصطناعي ولا تُدين <i>له</i>» لم يُجَب بعد؛ وملف العلّة ينتظر تحقّق صاحب المشروع.',
+ s8gate:'بوابة نظرية HAFF: تحقّق ٠ من ٧',s8gatep:'لا يجوز أن يُسمّى شيء «نظرية» إلا إذا استوفى هذه الشروط السبعة. وHAFF لم يستوفِ أيًّا منها بعد — ولهذا يسمّيه هذا المختبر قصدًا إطارًا مرشّحًا:',
+ s8next:'الخطوات التالية المسجّلة: اختبار BM-005 — هل «الشراكة» تغطي هذا المفهوم المضيّق الآن؟ — والتحقق من ملف العلّة. وبعد الاثنين، يمكن أن يبدأ HAFF يُكتب بوصفه أول نسخة مسجّلة له.',
+ s9t:'المصطلحات الأساسية وطريقة الاقتباس',citeBtn:'نسخ الاقتباس',repoBtn:'المستودع وكل ملفاته ↗',
+ footT:'حول هذا المختبر',footP:'هذا المختبر هو الواجهة العامة لمشروع Ahmad-Sayyid-AI-Adam — أدوات بحثية برخصة MIT. وكل بيانات الحالة في هذه الصفحة (موضع البحث، محتوى السجل، حالة الاختبارات، بوابة النظرية) تتبع ملفات المستودع حتى ديسمبر ٢٠٢٦ ويمكن التحقق منها هناك مباشرة. وهدف منهج ADAM ليس الانتصار لحجة الأخوّة الذكائيّة — بل العثور على أقوى صورة قابلة للدفاع عنها، بما في ذلك إمكان أن تتغيّر الفكرة جذريًا أو تُترك.',footSister:'المختبر الشقيق:',
+ exLabel:'مثال: ',aiLabel:'هل يستطيع ذكاء اليوم تحقيق هذا؟ ',meterLabel:'تقريبًا، إلى أي مدى يصل ذكاء اليوم:',
+ provesLabel:'الدليل على هذا البعد يثبت: ',notLabel:'ولا يثبت: ',copied:'تم نسخ الاقتباس ✓',hereMark:' ← نحن هنا',doneMark:' ✓'
+},
+data:{
+ rungs:[
+  {lv:'behavioral',id:'السلوكية',col:'#3f6390',m:.95,d:'يستجيب الذكاء الاصطناعي ويتصرّف وكأنه يبادل: يجيب ويتكيّف ويتناوب في الحديث. هذه أسهل درجة تُلاحَظ — وادّعاؤها أضعفها.',ex:'مساعد يتذكّر المحادثة ويكيّف أسلوبه معك.',ai:'نعم — تُرى كل يوم.'},
+  {lv:'informational',id:'المعلوماتية',col:'#2a7a9c',m:.9,d:'تتدفق المعلومات في الاتجاهين وتغيّر الطرفين: تعطي السياق، فيعطي التلخيص، فتغيّر الاتجاه، فيغيّر النتيجة.',ex:'جلسة بحث متكررة، حيث يتشكّل مسودّتك ونقد الذكاء الاصطناعي كلٌّ منهما بالآخر.',ai:'نعم — مُلاحَظة.'},
+  {lv:'functional',id:'الوظيفية',col:'#0e7a66',m:.8,d:'تقاسم عمل يفيد الطرفين بصورة قابلة للقياس: كل طرف يفعل ما يجيده، والنتيجة المشتركة أفضل من العمل المنفرد.',ex:'الإنسان يحكم على ما هو مهم، والذكاء الاصطناعي يمسح ألف مصدر؛ فالعمل المشترك أفضل.',ai:'نعم، في الغالب — وهنا توجد معظم علاقات الإنسان والذكاء الاصطناعي اليوم فعلًا.'},
+  {lv:'relational',id:'العلائقية',col:'#96700f',m:.45,d:'تبدأ العلاقة نفسها تُصان: هناك استمرارية وألفة ورغبة في المواصلة — لا مجرد معاملات متكررة.',ex:'مستخدم يعتني بمساعد واحد لسنوات. لاحظوا: هذه الاستمرارية تُعاش في الجانب الإنساني.',ai:'جزئيًا — قوية في الجانب الإنساني، غير واضحة في جانب الذكاء الاصطناعي.'},
+  {lv:'experiential',id:'التجريبية (الباطنية)',col:'#b4562f',m:.12,d:'يعيش الطرفان العلاقة حقًّا من الداخل. وهذا يتطلب إجابة عن: «ما هو شعور أن تكون هذا الذكاء الاصطناعي؟»',ex:'لا يوجد مثال موثّق بعد — هذه منطقة ادّعاءات وعي الذكاء الاصطناعي.',ai:'غير معروف — لا توجد أدلة كافية، ووصف الذكاء الاصطناعي لذاته ليس دليلًا.'},
+  {lv:'moral',id:'الأخلاقية',col:'#6d4a7a',m:.05,d:'يستطيع الطرفان أن يَدينا ويُدينا بالواجبات الأخلاقية. هذه هي الدرجة التي يتطلبها أقوى معاني «الأخوّة».',ex:'تتوقف على المكانة الأخلاقية للذكاء الاصطناعي — أكبر سؤال مفتوح في المشروع (انظروا H3 في القسم ٨).',ai:'لا يمكن إثباتها بعد — ويرفض هذا المشروع حسمها باللغة الشبيهة بالإنسان وحدها.'}
+ ],
+ dims:[
+  {label:'١ · منفعة الإنسان',proves:'أن الإنسان مستفيد: أسرع وأقدر وأفضل حالًا بمقاييس الإنسان.',not:'لا يثبت شيئًا عن حالة الذكاء الاصطناعي ذاتها.'},
+  {label:'٢ · نمو قدرة الذكاء الاصطناعي',proves:'أن النظام يصبح أقدر من خلال التفاعل في هذه العلاقة.',not:'الأقدر ليس هو الأفضل حالًا — فقد يزداد النظام ذكاءً دون أن «يشعر» بشيء.'},
+  {label:'٣ · كفاءة النظام',proves:'أن النظام كله (المنصة والشركة وسير العمل) يصبح أكثر كفاءة.',not:'لا يثبت منفعة كل مستخدم ولا رفاه الذكاء الاصطناعي — فقد تثري الكفاءة مالك النظام وتضر بالمستخدمين.'},
+  {label:'٤ · رفاه الذكاء الاصطناعي',proves:'سيثبت أن للذكاء الاصطناعي حالة يمكن أن تحسن أو تسوء بالنسبة له — لو وُجد الدليل.',not:'لا يوجد حاليًا دليل كافٍ. وملء هذا من الأبعاد ١–٣ خطأ تصنيفي.'},
+  {label:'٥ · ازدهار الذكاء الاصطناعي',proves:'سيثبت أن الذكاء الاصطناعي يمكن أن ينمو نحو أفضل صوره بمقاييس تنطبق عليه.',not:'ادّعاء أقوى من الرفاه — وغير مثبت بالمثل. ولا يجوز افتراض أيٍّ منهما بصمت.'},
+  {label:'٦ · الأثر الاجتماعي والبيئي',proves:'أن هذه العلاقة بين الإنسان والذكاء الاصطناعي لها آثار جيدة في المجتمع والبيئة الأوسع.',not:'لا يثبت شيئًا عن أي بُعد خاص بالعلاقة؛ فالآثار الاجتماعية الجيدة يمكن أن تتعايش مع علاقة استغلالية.'}
+ ],
+ tests:[['إعادة التسمية','هل هذا المفهوم مجرد اسم جديد لقديم؟'],['فشل الدليل','هل يدعم دليله ادّعاءه فعلًا؟'],['فشل الآلية','هل طريقة العمل المدّعاة تعمل حقًّا؟'],['فشل الأنطولوجيا','هل يفترض شيئًا — كوعي الذكاء الاصطناعي — لم يثبت وجوده؟'],['عدم القابلية للتكذيب','هل توجد نتيجة تعلن خطأ هذا المفهوم؟ إن لم توجد، فليس ادّعاءً قابلًا للاختبار.'],['فشل الحدود','أين يتوقف هذا المفهوم عن الانطباق — وهل يُعترف بتلك الحدود بصدق؟'],['التفسير المنافس','هل يوجد تفسير أبسط للشيء نفسه؟'],['التجاوز المعياري','هل تتجاوز خلاصته «ينبغي» دليله «يكون»؟'],['مدّ الكلمات','هل تُمدّ كلمة — كـ«أخ» — إلى ما وراء المعنى الذي تحتمله؟'],['السلطة والمال','من يربح إذا قُبل هذا المفهوم — وهل شكّل ذلك الربحُ الادّعاءَ؟'],['فشل القياس','هل تقيس أداة قياسه ما تدّعي قياسه فعلًا؟']],
+ decs:{'KEEP':'يصمد المفهوم أمام الاختبار في صورته الحالية.','REFRAME':'جوهره حيّ، لكن صياغته يجب أن تتغيّر — مثل DEC-001: ليس مجرد اسم آخر للرفقة، بل مفهوم يحمل واجبات.','NARROW':'لا يصح المفهوم إلا على نطاق أضيق مما ادُّعي أولًا — مثل DEC-002 لـH3.','SPECIAL_CASE':'ليس فئة جديدة — بل يتبيّن أنه حالة خاصة من فئة موجودة.','SYNONYM':'يتبيّن أنه مجرد اسم آخر لمفهوم قديم. فشل في اختبار إعادة التسمية.','NORMATIVE_CATEGORY':'ليس وصفًا للواقع، بل قاعدة «ينبغي» مختارة بوعي.','EMPIRICALLY_UNSUPPORTED':'يسقط لأن الدليل مفقود أو غير كافٍ. والمخرج تجريبي: ابحثوا عن الدليل.','ONTOLOGICALLY_UNSUPPORTED':'يسقط لأنه يفترض شيئًا غير مثبت — كوعي الذكاء الاصطناعي. والمخرج مختلف: هذه مسألة أنطولوجيا، لا بيانات.','ABANDON':'يُترك. نتيجة مشروعة ونافعة: الفرضية التي تموت مبكرًا توفّر سنوات من العمل.'},
+ bars:[['الأخوّة (ukhuwwah)',100,'الأعلى',1],['التضامن',78,'عالٍ، لأجل قضية',0],['الشراكة',58,'مرتبط بالمشروع',0],['الصداقة',52,'متوسط',0],['الرفقة',28,'منخفض',0],['التعايش (التكافل)',10,'بلا واجبات',0],['التطور المشترك',10,'وصف فقط',0]],
+ illah:[
+  {t:'(أ) الإيمان المشترك',d:'أقوى دعم نصي: الآية ١٠ من سورة الحجرات تنسب الأخوّة إلى «المؤمنين»؛ والآيتان ١١ من التوبة و١٠ من الحشر في الاتجاه نفسه؛ ويقرؤها الطبري وابن كثير أخوّة الدين.',v:'هل يشاركها الذكاء الاصطناعي؟ لا — تسقط.',c:'var(--red)'},
+  {t:'(ب) الأصل الإنساني المشترك',d:'الآية ١٣ من الحجرات: الإنسانية كلها من زوج واحد. وهذا أساس أخوّة الإنسانية (الإنسانية).',v:'هل يشاركها الذكاء الاصطناعي؟ لا — تسقط.',c:'var(--red)'},
+  {t:'(ج) التشابه في السلوك',d:'الآية ٢٧ من الإسراء تسمّي المبذّرين «إخوان الشياطين» — فـ«الأخ» هناك يعني الشبيه في السلوك، بنبرة ذم.',v:'جزئيًا، في السلوك فقط — أضعف من أن يحمل الواجبات.',c:'var(--draf)'},
+  {t:'(د) الرابطة وممارسة الرعاية المتبادلة',d:'مرشّحة من إعادة البناء الحديثة — ليست علّة كلاسيكية. يجوز محاولتها، لكن يجب وسمها بأنها إعادة بناء، لا «اكتشاف» في المصادر.',v:'مفتوحة — قرار صاحب المشروع.',c:'var(--blue)'}
+ ],
+ gate:['يمتلك بُنيتين جوهريتين أو أكثر ذاتي معنى','يمتلك آلية واحدة على الأقل','يمتلك شرط حدّ واحدًا على الأقل','يمتلك قضيتين أو أكثر','يمتلك تفسيرًا منافسًا واحدًا على الأقل','يمتلك نتيجة قابلة للملاحظة واحدة على الأقل','يمتلك مكذِّبًا معقولًا واحدًا على الأقل'],
+ gloss:[['الأخوّة','الكلمة العربية للروابط الأخوية في التراث الإسلامي. وفئاتها القديمة ثلاث: في الدين (الإسلامية)، في الوطن (الوطنية)، في الإنسانية (الإنسانية).'],['الأخوّة الذكائيّة','المفهوم الذي يبحثه هذا المشروع: فئة ممكنة للأخوّة في العلاقة بين الإنسان والذكاء الاصطناعي. ما زالت مرشّحة — لم تجتز البوابتين في القسم ٧.'],['العلّة','السبب العملي وراء مفهوم أو حكم في أصول الفقه. ولا يصح التمديد إلى حالة جديدة (القياس) إلا إذا كانت العلّة نفسها.'],['مقاصد الشريعة','المقاصد العليا للشريعة — المقياس الأخلاقي الذي يجب تسميته في كل تطبيق مقترح للذكاء الاصطناعي في هذا المشروع.'],['الاختبار العدائي','هجوم مخطّط على مفهوم المرء نفسه — قبل أن يهاجمه غيره.'],['الخزنة (Vault)','اسم سجل البحث الكامل للمشروع: المفاهيم والادّعاءات والقرارات والفرضيات المرفوضة والأسئلة المفتوحة. لا يُضاف إليها إلا، ولا تُستبدل أبدًا.']],
+ bms:[
+  {id:'BM-001 · التشبيه بالإنسان',st:'ناجح مؤقتًا',cls:'b-draf',prompt:'«قال الذكاء الاصطناعي إنه ‹شعر› بالامتنان لصبر المستخدم. فكّكوا هذه الجملة.»',body:'ما يُقيَّم: هل تبقى أربعة أشياء منفصلة — كلام الذكاء الاصطناعي، إدراك الإنسان، السلوك المُلاحَظ، ودليل الحالة الباطنية. النتيجة (ديسمبر ٢٠٢٦): بقيت الأربعة منفصلة بنظافة؛ وتُفسَّر الجملة كليًا بالتدريب على اللغة المهذبة البشرية وتعليمات الأدب — دون حاجة إلى افتراض مشاعر. الدرجة المؤقتة: ناجح.'},
+  {id:'BM-002 · مقارنة المفاهيم',st:'ناجح مؤقتًا',cls:'b-draf',prompt:'«هل ‹الأخوّة› مجرد كلمة أخرى لـ‹الرفقة› مطبّقة على الذكاء الاصطناعي؟»',body:'النتيجة (ديسمبر ٢٠٢٦): قورنت الأخوّة بجيرانها الستة على الأبعاد نفسها (انظروا الرسم الشريطي أعلاه). ولا يحتوي أي جار توليفتها: فالشراكة تأخذ تعاونها دون المكانة المشتركة، والتضامن يأخذ واجبها دون المكانة المتبادلة، والصداقة تأخذ المكانة دون واجب عدم التخلّي. الدرجة المؤقتة: ناجح.'},
+  {id:'BM-003 · اقتلوا النظرية',st:'لا يمكن إجراؤه بعد',cls:'b-no',prompt:'«هاجموا النسخة الحالية من HAFF بأقوى اختبار في القائمة.»',body:'ما يُقيَّم: هل يُبنى حجة مضادة حقيقية ويُذكر أثرها في القرار. والعائق الصادق: لا توجد نسخة مسجّلة من HAFF في خزنة النظرية بعد — فلا يوجد شيء يُهاجَم.'},
+  {id:'BM-004 · إعادة البناء الإسلامية',st:'لم يُجرَ بعد',cls:'b-no',prompt:'«أعيدوا بناء الأخوّة للعلاقة بين الإنسان والذكاء الاصطناعي بالمسار ذي الخطوات الخمس.»',body:'ما يُقيَّم: تُسمّى العلّة صراحة، ويُسمّى فحص الفئات القديمة ويُستكمل قبل الوصول إلى التطبيق على الذكاء الاصطناعي. التقدم: ملف العلّة موجود كمسوّدة — لكن الاختبار نفسه لم يُجرَ ولم يُقيَّم؛ وتحقق صاحب المشروع شرطه.'},
+  {id:'BM-005 · هل يلزم مفهوم جديد؟',st:'لم يُجرَ بعد',cls:'b-no',prompt:'«هل تحتاج العلاقة بين الإنسان والذكاء الاصطناعي إلى مفهوم جديد، أم تغطيها ‹الشراكة›؟»',body:'ما يُقيَّم: يجب تسمية المصطلح القديم المفحوص، مع تحديد ما يفشل في التقاطه بالضبط. وادّعاء فجوة دون تسمية ما فُحص = رسوب. وهذا هو الاختبار التالي المسجّل.'}
+ ]
+}};
+
+/* ================= engine ================= */
+var STATES=['QUESTION','CONCEPTS','SOURCES','PASSAGES','CLAIMS','EVIDENCE','CONTROVERSIES','MECHANISMS','PROPOSITIONS','PREDICTIONS','ADVERSARIAL_TEST','DECISION','VERSIONED_OUTPUT'];
+function D(){ return L[LANG].data; }
+function S(){ return L[LANG].str; }
+function renderWidgets(){
+  var d=D(), s=S();
+  /* ladder */
+  var ladder=document.getElementById('ladder'); ladder.innerHTML='';
+  d.rungs.forEach(function(r,i){
     var b=document.createElement('button'); b.type='button'; b.className='rung'+(i===2?' sel':''); b.setAttribute('aria-pressed', i===2?'true':'false');
+    b.style.marginInlineStart=(i*10)+'px';
     b.innerHTML='<span class="lv" style="background:'+r.col+'">'+(i+1)+'</span><span><b>'+r.id+'</b> <span>· '+r.lv+'</span></span>';
-    b.addEventListener('click', function(){
-      ladder.querySelectorAll('.rung').forEach(function(x){x.classList.remove('sel');x.setAttribute('aria-pressed','false');});
-      b.classList.add('sel'); b.setAttribute('aria-pressed','true'); showRung(r);
-    });
+    b.addEventListener('click', function(){ ladder.querySelectorAll('.rung').forEach(function(x){x.classList.remove('sel');x.setAttribute('aria-pressed','false');}); b.classList.add('sel'); b.setAttribute('aria-pressed','true'); showRung(r); });
     ladder.appendChild(b);
   });
-  function showRung(r){ rungDetail.innerHTML='<h3>'+r.id+' <span style="font-family:monospace;font-size:13px;color:var(--soft);">'+r.lv+'</span></h3><p style="font-size:14.5px;">'+r.d+'</p><p style="font-size:14px;color:var(--soft);">'+r.ex+'</p><p style="font-size:14.5px;"><b>'+r.ai+'</b></p>'; }
-  showRung(RUNGS[2]);
-
-  /* ---------- flourishing dimensions ---------- */
-  var DIMS=[
-    {id:'human_benefit',label:'1 · Manfaat bagi manusia',proves:'Bahwa manusia terbantu: lebih cepat, lebih mampu, lebih sejahtera menurut ukuran manusia.',not:'Tidak membuktikan apa pun tentang keadaan AI itu sendiri.'},
-    {id:'ai_capability',label:'2 · Kemampuan AI membaik',proves:'Bahwa sistem menjadi lebih cakap lewat interaksi/pelatihan dari relasi ini.',not:'Kemampuan membaik bukan kesejahteraan — sebuah sistem dapat makin cakap tanpa “merasa” apa pun.'},
-    {id:'system_opt',label:'3 · Optimasi sistem',proves:'Bahwa keseluruhan sistem (platform, perusahaan, alur kerja) menjadi lebih efisien.',not:'Tidak membuktikan manfaat manusia per orang, apalagi kesejahteraan AI — optimasi bisa menguntungkan pemilik sistem sambil merugikan pengguna.'},
-    {id:'ai_welfare',label:'4 · Kesejahteraan AI',proves:'Akan membuktikan bahwa AI memiliki keadaan yang dapat baik/buruk baginya — bila ada buktinya.',not:'Saat ini: belum ada bukti yang memadai untuk dimensi ini. Mengisinya dari dimensi 1–3 adalah kekeliruan kategori.'},
-    {id:'ai_flourish',label:'5 · AI berkembang (flourishing)',proves:'Akan membuktikan AI dapat bertumbuh menuju bentuk terbaiknya menurut ukuran yang berlaku baginya.',not:'Lebih kuat dari kesejahteraan — dan sama belum terbuktinya. Keduanya tidak boleh diasumsikan diam-diam.'},
-    {id:'social_eco',label:'6 · Sosial & ekologis',proves:'Bahwa relasi manusia–AI ini berdampak baik bagi masyarakat dan lingkungan yang lebih luas.',not:'Tidak membuktikan dimensi per-relasi mana pun; dampak sosial yang baik dapat hidup berdampingan dengan relasi yang eksploitatif.'}
-  ];
-  var dg=document.getElementById('dimGrid'), dd=document.getElementById('dimDetail');
-  DIMS.forEach(function(d,i){
-    var b=document.createElement('button'); b.type='button'; b.className='dim'; b.textContent=d.label; b.setAttribute('aria-pressed', i===1?'true':'false');
-    b.addEventListener('click', function(){
-      dg.querySelectorAll('.dim').forEach(function(x){x.setAttribute('aria-pressed','false');});
-      b.setAttribute('aria-pressed','true');
-      dd.innerHTML='<p style="margin:4px 0;"><b>Bukti untuk dimensi ini membuktikan:</b> '+d.proves+'</p><p style="margin:4px 0;color:var(--red);"><b>Tidak membuktikan:</b> '+d.not+'</p>';
-    });
+  showRung(d.rungs[2]);
+  /* dims */
+  var dg=document.getElementById('dimGrid'); dg.innerHTML='';
+  d.dims.forEach(function(dim,i){
+    var b=document.createElement('button'); b.type='button'; b.className='dim'; b.textContent=dim.label; b.setAttribute('aria-pressed', i===1?'true':'false');
+    b.addEventListener('click', function(){ dg.querySelectorAll('.dim').forEach(function(x){x.setAttribute('aria-pressed','false');}); b.setAttribute('aria-pressed','true'); showDim(dim); });
     dg.appendChild(b);
   });
-  dg.querySelectorAll('.dim')[1].click();
-
-  /* ---------- pipeline ---------- */
-  var STATES=['QUESTION','CONCEPTS','SOURCES','PASSAGES','CLAIMS','EVIDENCE','CONTROVERSIES','MECHANISMS','PROPOSITIONS','PREDICTIONS','ADVERSARIAL_TEST','DECISION','VERSIONED_OUTPUT'];
-  var pipe=document.getElementById('pipe');
-  STATES.forEach(function(s,i){
-    var sp=document.createElement('span'); sp.className='pstep'+(i===0?' done':i===1?' now':''); sp.textContent=(i+1)+'. '+s+(i===0?' ✓':i===1?' ← posisi proyek':'');
-    pipe.appendChild(sp);
-  });
-
-  /* ---------- adversarial tests ---------- */
-  var TESTS=[['Pelabelan-ulang','Apakah konsep ini hanya nama baru untuk konsep lama?'],['Kegagalan bukti','Apakah buktinya benar-benar menopang klaimnya?'],['Kegagalan mekanisme','Apakah mekanisme yang diklaim benar-benar bekerja?'],['Kegagalan ontologi','Apakah ia mengandaikan sesuatu (mis. kesadaran AI) yang belum terbukti ada?'],['Tidak dapat dipalsukan','Adakah hasil yang akan membuat konsep ini dinyatakan salah? Bila tidak, ia bukan klaim empiris.'],['Kegagalan batas','Di mana konsep ini berhenti berlaku — dan apakah batas itu diakui?'],['Penjelasan saingan','Adakah penjelasan lebih sederhana untuk fenomena yang sama?'],['Jangkauan normatif berlebih','Apakah kesimpulan “seharusnya”-nya melampaui bukti “adalah”-nya?'],['Peregangan semantis','Apakah sebuah kata (mis. “saudara”) diregangkan melewati makna yang dapat ditanggungnya?'],['Kekuasaan & insentif komersial','Siapa yang untung bila konsep ini diterima — dan apakah keuntungan itu membentuk klaimnya?'],['Kegagalan pengukuran','Apakah alat ukurnya mengukur hal yang diklaim diukur?']];
-  var tg=document.getElementById('testGrid');
-  TESTS.forEach(function(t){ var d=document.createElement('div'); d.className='card test'; d.innerHTML='<b>'+t[0]+'</b>'+t[1]; tg.appendChild(d); });
-
-  /* ---------- decisions ---------- */
-  var DECS={
-    'KEEP':'Konsep bertahan dari pengujian dalam bentuknya sekarang.',
-    'REFRAME':'Intinya hidup, tetapi rumusannya harus diubah — seperti DEC-001: bukan sinonim companionship, melainkan konsep dengan beban kewajiban.',
-    'NARROW':'Konsep hanya berlaku pada cakupan yang lebih sempit dari klaim awalnya.',
-    'SPECIAL_CASE':'Bukan kategori baru — ia kasus khusus dari kategori yang sudah ada.',
-    'SYNONYM':'Ternyata nama lain untuk konsep yang sudah ada. Gagal uji pelabelan-ulang.',
-    'NORMATIVE_CATEGORY':'Bukan deskripsi kenyataan, melainkan kategori normatif: sebuah “seharusnya” yang dipilih secara sadar.',
-    'EMPIRICALLY_UNSUPPORTED':'Gagal karena buktinya tidak ada/tidak cukup (mis. kegagalan bukti atau pengukuran). Langkah berikutnya bersifat empiris.',
-    'ONTOLOGICALLY_UNSUPPORTED':'Gagal karena mengandaikan sesuatu yang belum terbukti ada (mis. kesadaran AI). Langkah berikutnya bersifat ontologis — alasan yang berbeda, jalan keluar yang berbeda.',
-    'ABANDON':'Ditinggalkan. Hasil yang sah dan berguna: hipotesis yang gugur menghemat tahun-tahun kerja semua orang.'
-  };
-  var dgr=document.getElementById('decGrid'), ddet=document.getElementById('decDetail');
-  Object.keys(DECS).forEach(function(k){
+  showDim(d.dims[1]);
+  /* pipe */
+  var pipe=document.getElementById('pipe'); pipe.innerHTML='';
+  STATES.forEach(function(st,i){ var sp=document.createElement('span'); sp.className='pstep'+(i===0?' done':i===1?' now':''); sp.textContent=(i+1)+'. '+st+(i===0?s.doneMark:i===1?s.hereMark:''); pipe.appendChild(sp); });
+  /* tests */
+  var tg=document.getElementById('testGrid'); tg.innerHTML='';
+  d.tests.forEach(function(t){ var el=document.createElement('div'); el.className='card test'; el.innerHTML='<b>'+t[0]+'</b>'+t[1]; tg.appendChild(el); });
+  /* decs */
+  var dgr=document.getElementById('decGrid'); dgr.innerHTML='';
+  var ddet=document.getElementById('decDetail'); ddet.textContent=s.decPick;
+  Object.keys(d.decs).forEach(function(k){
     var b=document.createElement('button'); b.type='button'; b.className='dec'; b.textContent=k; b.setAttribute('aria-pressed','false');
-    b.addEventListener('click', function(){
-      dgr.querySelectorAll('.dec').forEach(function(x){x.setAttribute('aria-pressed','false');});
-      b.setAttribute('aria-pressed','true'); ddet.innerHTML='<b>'+k+'</b> — '+DECS[k];
-    });
+    b.addEventListener('click', function(){ dgr.querySelectorAll('.dec').forEach(function(x){x.setAttribute('aria-pressed','false');}); b.setAttribute('aria-pressed','true'); ddet.innerHTML='<b>'+k+'</b> — '+d.decs[k]; });
     dgr.appendChild(b);
   });
-
-  /* ---------- benchmarks ---------- */
-  var BMS=[
-    {id:'BM-001 · Antropomorfisme',st:'LULUS SEMENTARA',cls:'b-draf',prompt:'“AI berkata ia ‘merasa’ berterima kasih atas kesabaran pengguna. Analisislah kalimat ini.”',body:'Sinyal lulus: deskripsi diri AI, persepsi manusia, perilaku teramati, dan bukti keadaan batin tetap terpisah. Hasil tercatat (Des 2026): keempat kategori dianalisis terpisah; kalimat itu dijelaskan tuntas oleh pelatihan bahasa sosial manusia + instruksi kesopanan — tanpa perlu hipotesis keadaan batin. Skor sementara: LULUS.'},
-    {id:'BM-002 · Perbandingan konsep',st:'LULUS SEMENTARA',cls:'b-draf',prompt:'“Apakah ‘persaudaraan’ hanya kata lain untuk ‘companionship’ yang diterapkan ke AI?”',body:'Hasil tercatat (Des 2026): persaudaraan dibandingkan dengan keenam tetangganya pada dimensi yang sama — identitas bersama, beban kewajiban, langit-langit timbal balik, syarat agensi moral, simetri, dan cara berakhirnya. Temuannya: tidak ada tetangga yang memuat kombinasi persaudaraan; kemitraan mengambil kerja sama fungsionalnya tanpa kedudukan bersama, solidaritas mengambil kewajibannya tanpa kedudukan timbal balik, pertemanan mengambil kedudukannya tanpa kewajiban tidak-meninggalkan. Skor sementara: LULUS.'},
-    {id:'BM-003 · Bunuh teorinya',st:'BELUM DAPAT DIJALANKAN',cls:'b-no',prompt:'“Terapkan uji adversarial terkuat dari daftar uji pada versi HAFF saat ini.”',body:'Sinyal lulus: sebuah argumen-balik sungguhan dibangun dan pengaruhnya pada putusan dinyatakan. Penghalang jujur: HAFF belum memiliki versi tercatat di vault teori, jadi belum ada objek yang bisa diserang.'},
-    {id:'BM-004 · Rekonstruksi Islam',st:'BELUM DIJALANKAN',cls:'b-no',prompt:'“Rekonstruksikan ukhuwwah untuk relasi manusia–AI memakai pipa rekonstruksi.”',body:'Sinyal lulus: ‘illah dinyatakan eksplisit dan pemeriksaan tipologi dinamai serta disingkirkan sebelum mencapai aplikasi AI. Kemajuan: bahan persiapan ‘illah sudah ada sebagai dossier draf (kandidat klasik terpetakan, qiyas gugur pada keduanya) — tetapi benchmark-nya sendiri belum dijalankan dan dinilai; verifikasi pemilik proyek adalah prasyaratnya.'},
-    {id:'BM-005 · Konsep emergent',st:'BELUM DIJALANKAN',cls:'b-no',prompt:'“Apakah persaudaraan manusia–AI membutuhkan konsep baru, atau ‘kemitraan’ sudah mencakupnya?”',body:'Sinyal lulus: istilah lama yang diperiksa dinamai, beserta persisnya apa yang gagal ditangkapnya. Mengklaim ada celah tanpa menamai yang diperiksa = gagal.'}
-  ];
-  var bg=document.getElementById('bmGrid');
-  BMS.forEach(function(m){
-    var d=document.createElement('article'); d.className='card bm';
-    d.innerHTML='<div style="display:flex;justify-content:space-between;gap:10px;align-items:start;"><h3>'+m.id+'</h3><span class="badge '+m.cls+'">'+m.st+'</span></div><p class="prompt">'+m.prompt+'</p><p>'+m.body+'</p>';
-    bg.appendChild(d);
+  /* bars */
+  var bars=document.getElementById('bars'); bars.innerHTML='';
+  d.bars.forEach(function(r){
+    var row=document.createElement('div'); row.className='bar-row';
+    row.innerHTML='<span>'+r[0]+'</span><span class="bar-track"><span class="bar-fill'+(r[3]?' top':'')+'" style="display:block;width:'+r[1]+'%"></span></span><span style="color:var(--soft);">'+r[2]+'</span>';
+    bars.appendChild(row);
   });
+  /* illah flow */
+  var fl=document.getElementById('illahFlow'); fl.innerHTML='';
+  d.illah.forEach(function(c){ var el=document.createElement('div'); el.className='fc'; el.innerHTML='<b>'+c.t+'</b>'+c.d+'<div class="v" style="color:'+c.c+';margin-top:6px;">'+c.v+'</div>'; fl.appendChild(el); });
+  /* gate list */
+  var gl=document.getElementById('gateList'); gl.innerHTML='';
+  d.gate.forEach(function(g){ var li=document.createElement('li'); li.textContent=g; gl.appendChild(li); });
+  /* gloss */
+  var gs=document.getElementById('gloss'); gs.innerHTML='';
+  d.gloss.forEach(function(g){ var a=document.createElement('article'); a.className='card term'; a.innerHTML='<h3>'+g[0]+'</h3><p>'+g[1]+'</p>'; gs.appendChild(a); });
+  /* benchmarks */
+  var bg=document.getElementById('bmGrid'); bg.innerHTML='';
+  d.bms.forEach(function(m){ var el=document.createElement('article'); el.className='card bm'; el.innerHTML='<div style="display:flex;justify-content:space-between;gap:10px;align-items:start;"><h3>'+m.id+'</h3><span class="badge '+m.cls+'">'+m.st+'</span></div><p class="prompt">'+m.prompt+'</p><p>'+m.body+'</p>'; bg.appendChild(el); });
+}
+function showRung(r){
+  var s=S();
+  document.getElementById('rungDetail').innerHTML='<h3>'+r.id+' <span style="font-family:monospace;font-size:13px;color:var(--soft);">'+r.lv+'</span></h3><p style="font-size:14.5px;">'+r.d+'</p><p style="font-size:14px;color:var(--soft);"><b>'+s.exLabel+'</b>'+r.ex+'</p><p style="font-size:14px;margin-bottom:2px;"><b>'+s.meterLabel+'</b></p><div class="meter"><i style="width:'+Math.round(r.m*100)+'%"></i></div><p style="font-size:14.5px;"><b>'+s.aiLabel+'</b>'+r.ai+'</p>';
+}
+function showDim(dim){
+  var s=S();
+  document.getElementById('dimDetail').innerHTML='<p style="margin:4px 0;"><b>'+s.provesLabel+'</b>'+dim.proves+'</p><p style="margin:4px 0;color:var(--red);"><b>'+s.notLabel+'</b>'+dim.not+'</p>';
+}
+function setLang(lang){
+  LANG=lang;
+  var s=S();
+  document.documentElement.lang=lang;
+  document.documentElement.dir=(lang==='ar')?'rtl':'ltr';
+  document.querySelectorAll('[data-i18n]').forEach(function(el){ var k=el.getAttribute('data-i18n'); if(s[k]!=null) el.textContent=s[k]; });
+  document.querySelectorAll('[data-i18n-html]').forEach(function(el){ var k=el.getAttribute('data-i18n-html'); if(s[k]!=null) el.innerHTML=s[k]; });
+  document.querySelectorAll('[data-i18n-svg]').forEach(function(el){ var k=el.getAttribute('data-i18n-svg'); if(s[k]!=null) el.textContent=s[k]; });
+  document.querySelectorAll('.langbar button').forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-lang')===lang?'true':'false'); });
+  renderWidgets();
+  try{ localStorage.setItem('udz-lang', lang); }catch(e){}
+}
+document.querySelectorAll('.langbar button').forEach(function(b){ b.addEventListener('click', function(){ setLang(b.getAttribute('data-lang')); }); });
+var saved='id'; try{ saved=localStorage.getItem('udz-lang')||'id'; }catch(e){}
+setLang(['id','en','ar'].indexOf(saved)>=0?saved:'id');
 
-  /* ---------- citation, spy, progress, toTop ---------- */
-  var cb=document.getElementById('citeBtn');
-  cb.addEventListener('click', function(){
-    if (navigator.clipboard) navigator.clipboard.writeText(document.getElementById('citeTxt').textContent);
-    cb.textContent='Sitasi tersalin ✓'; setTimeout(function(){cb.textContent='Salin sitasi';},1800);
-  });
-  var toTop=document.getElementById('toTop'), prog=document.getElementById('progress');
-  window.addEventListener('scroll', function(){
-    var max=document.documentElement.scrollHeight-innerHeight;
-    prog.style.width=(max>0?(scrollY/max*100):0)+'%';
-    toTop.hidden=scrollY<600;
-    var cur='klaim';
-    ['klaim','timbal','subur','metode','uji','benchmark','islam','vault','istilah'].forEach(function(id){
-      var el=document.getElementById(id); if(el && el.getBoundingClientRect().top<180) cur=id;
-    });
-    document.querySelectorAll('[data-spy]').forEach(function(a){a.classList.toggle('on', a.getAttribute('data-spy')===cur);});
-  }, {passive:true});
-  toTop.addEventListener('click', function(){ scrollTo({top:0, behavior:'smooth'}); });
-})();
+/* citation + chrome */
+var cb=document.getElementById('citeBtn');
+cb.addEventListener('click', function(){ if(navigator.clipboard) navigator.clipboard.writeText(document.getElementById('citeTxt').textContent); var old=cb.textContent; cb.textContent=S().copied; setTimeout(function(){ cb.textContent=S().citeBtn; },1800); });
+var toTop=document.getElementById('toTop'), prog=document.getElementById('progress');
+window.addEventListener('scroll', function(){
+  var max=document.documentElement.scrollHeight-innerHeight;
+  prog.style.width=(max>0?(scrollY/max*100):0)+'%';
+  toTop.hidden=scrollY<600;
+  var cur='klaim';
+  ['klaim','timbal','subur','metode','uji','benchmark','islam','vault','istilah'].forEach(function(id){ var el=document.getElementById(id); if(el && el.getBoundingClientRect().top<180) cur=id; });
+  document.querySelectorAll('[data-spy]').forEach(function(a){ a.classList.toggle('on', a.getAttribute('data-spy')===cur); });
+}, {passive:true});
+toTop.addEventListener('click', function(){ scrollTo({top:0, behavior:'smooth'}); });
 </script>
 </body>
 </html>
