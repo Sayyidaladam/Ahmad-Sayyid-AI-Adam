@@ -307,3 +307,13 @@ VER-013 through VER-015 came from applying `core/adversarial-development.md` to 
   - Lab: stage displays advance to stage 12 of 13 (DECISION) in all three languages and the static layer.
 - REASON: DECISION was the next canonical state; its decisions were recorded across VER-016..022 but not indexed as the state's record.
 - IMPLICATIONS: one canonical stage remains — VERSIONED_OUTPUT, whose outputs (HAFF v0.1 → v0.2, this changelog, the public lab) already exist and need only be recorded as such.
+
+## VER-035 — VERSIONED_OUTPUT: the pipeline completes for the recorded line
+- OLD_VERSION: 9.0 / NEW_VERSION: 9.0 (indexing only — no research outcome changes)
+- CHANGES:
+  - `vault/outputs.md` NEW: the versioned outputs indexed — OUT-001 HAFF THY-001 v0.1 → v0.2 (both versions preserved in theories.md); OUT-002 the vault itself, advanced QUESTION → VERSIONED_OUTPUT across VER-016..035; OUT-003 the public lab; OUT-004 the research documents (the verified 'illah dossier; the unrun P1/P2 study design). The file closes with what completion does and does not mean.
+  - `vault/manifest.yaml`: state advances DECISION -> VERSIONED_OUTPUT — all thirteen canonical states are now recorded for the active line, with the standing caveats (theory gate unpassed; P1/P2 untested; CTR-001/002/003 open; all benchmark results provisional).
+  - `vault/claim-graph.md`: OUT-001..004 added to the node registry.
+  - Lab: stage displays advance to stage 13 of 13 (VERSIONED_OUTPUT) in all three languages and the static layer; the dashboard text states explicitly that a complete pipeline is not finished research.
+- REASON: VERSIONED_OUTPUT was the final canonical state; its outputs already existed and are now recorded as such, completing the formalization run the owner authorized (VER-027..035).
+- IMPLICATIONS: no formalization work remains for the recorded material. What remains is empirical and editorial, not structural: running the P1/P2 study design, and the owner's print-edition page confirmation for the dossier.
