@@ -201,3 +201,14 @@ VER-013 through VER-015 came from applying `core/adversarial-development.md` to 
   - New explainer block at the end of lab Section 6 (trilingual ID/EN/AR): what HAFF is and is not (not the claim "AI is our brother"), constructs C1 (one-sided normative category) and C2 (reciprocity ceiling) in plain language, the duty-salience mechanism, propositions P1/P2 marked untested, the falsifier stated in advance, and the current status (v0.2 candidate framework, not a theory), cross-referencing the v0.1 → v0.2 diff in Section 9.
 - REASON: owner request (2026-12-03) to explain HAFF in the lab itself.
 - IMPLICATIONS: none for the research record; THY-001 v0.2 remains the authoritative statement of the framework.
+
+## VER-025 — Full claim graph formalized; state PASSAGES -> CLAIMS
+- OLD_VERSION: 9.0 / NEW_VERSION: 9.0 (research state only — no method change)
+- CHANGES:
+  - vault/claim-graph.md added: every recorded card as a node (CPT-001, H1, H2, CLM-001..004, THY-001, DEC-001..006, UNC-001..003, EVD-001, SRC-001..009, PSG-001..010, plus the extracted premise ASM-001), 36 edges in the schemas/claim.yaml vocabulary each with a stated basis, one candidate edge (DEC-006's instituted-framing refinement, not adopted), four explicit non-edges, the benchmark test table, the five core queries answered, a Mermaid diagram, and the gaps the formalization exposes.
+  - vault/evidence.md added: EVD-001 carded per schemas/evidence.yaml (it was cited by CPT-001, DEC-001 and DEC-002 without a card).
+  - Dated addenda (prior text preserved): UNC-001 — H3 has since been tested (DEC-002) and the 'illah question decided (DEC-004/DEC-006); its open remainder is carried by UNC-002/UNC-003. CPT-001 — its "H3 untested" line reflects its recording date.
+  - Manifest state PASSAGES -> CLAIMS (mode CLAIM): the CLAIMS-stage work named in VER-022's scope note is now done for all recorded material. Gaps remaining: H2 and the lens document UKHUWAH-DZAKAIYAH.md still lack vault cards; EVIDENCE-state work (per-passage evidence cards) is ahead.
+  - Lab state displays updated to CLAIMS (stage 5 of 13) in all three languages.
+- REASON: owner instruction (2026-12-03) to formalize the repo's full claim graph.
+- IMPLICATIONS: HAFF remains v0.2 with P1/P2 untested; the graph makes the project's load-bearing contradiction (CLM-002 vs the two-agent premise) and its thinnest-supported claim (CLM-002, one source line) explicit and queryable.
