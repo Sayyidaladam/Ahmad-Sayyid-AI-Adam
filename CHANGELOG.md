@@ -194,3 +194,10 @@ VER-013 through VER-015 came from applying `core/adversarial-development.md` to 
   - Accessibility: skip link, focus-visible outlines, prefers-reduced-motion support, graph role=img with label, horizontal scroll containers for the graph and diff table on small screens.
 - REASON: owner instruction (2026-12-03) to build improvement packages A (visual storytelling), B (scholarly apparatus), C (polish) in order.
 - IMPLICATIONS: none for the research record — HAFF remains v0.2, the theory gate is still not passed, and the open items remain print-edition page confirmation and running the P1/P2 design.
+
+## VER-024 — Lab: "What is HAFF?" explainer block
+- OLD_VERSION: 9.0 / NEW_VERSION: 9.0 (lab presentation only — no research change)
+- CHANGES:
+  - New explainer block at the end of lab Section 6 (trilingual ID/EN/AR): what HAFF is and is not (not the claim "AI is our brother"), constructs C1 (one-sided normative category) and C2 (reciprocity ceiling) in plain language, the duty-salience mechanism, propositions P1/P2 marked untested, the falsifier stated in advance, and the current status (v0.2 candidate framework, not a theory), cross-referencing the v0.1 → v0.2 diff in Section 9.
+- REASON: owner request (2026-12-03) to explain HAFF in the lab itself.
+- IMPLICATIONS: none for the research record; THY-001 v0.2 remains the authoritative statement of the framework.
