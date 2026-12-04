@@ -141,3 +141,12 @@ VER-013 through VER-015 came from applying `core/adversarial-development.md` to 
 - TRIGGERING_EVIDENCE: `vault/concepts.md`, `claims.md`, `theories.md`, `decisions.md`, `rejected-hypotheses.md`, `uncertainties.md` all read "No … recorded yet" at audit (2026-12-03).
 - IMPLICATIONS: DEC-001's REFRAME is now the project's recorded position — with its caveats attached. It is not a settled conclusion: H3 is untested and the 'illah/typology gates are unpassed.
 - UNRESOLVED_QUESTIONS: H3 (ontology-failure and non-falsifiability tests); whether HAFF can be stated in a form that reaches the Theory gate; BM-002–BM-005 unrun.
+
+## VER-018 — H3 tested and narrowed; BM-002 run; 'illah dossier drafted
+- OLD_VERSION: 9.0 / NEW_VERSION: 9.0 (research state only — no method change)
+- OLD: DEC-001's recorded next action (test H3) unrun; BM-002 unrun; the 'illah question (VER-005, UNC-001) had no preparatory material.
+- NEW: CLM-001..003 recorded in `vault/claims.md`; DEC-002 (NARROW) recorded — H3 survives only as a conditional about the moral-reciprocity sense, and DEC-001's reframe is narrowed to a one-sided, human-borne normative category pending routing; UNC-002 records the indirect-duty objection. BM-002 scored PROVISIONAL PASS in `benchmarks/results.md` (six neighbors, shared dimensions). `research/illah-ukhuwwah-dossier.md` drafted: Qur'anic/hadith field and classical paraphrases for stages 1–3, four candidate 'illahs — on the classical candidates (shared faith; shared human origin) qiyas to AI fails, which routes toward NORMATIVE_CATEGORY/SYNONYM rather than AI APPLICATION.
+- REASON: the project's own recorded next actions, executed in order.
+- TRIGGERING_EVIDENCE: DEC-001 "Next action" field; benchmarks/rubric.md BM-002 signal; core/islamic-reconstruction.md gate requirements.
+- IMPLICATIONS: the concept's center of gravity has moved — from "can AI be a brother?" to "what obligations do humans bear in AI relations, and may that ethic bear the name ukhuwah?" The dossier is DRAFT: every paraphrase in it awaits the owner's verification against editions before any citation.
+- UNRESOLVED_QUESTIONS: BM-005 (partnership vs. the narrowed concept); route (d) in the dossier (covenant/practice as an openly-labeled reconstruction) — attempt it, or accept NORMATIVE_CATEGORY as the terminus?
