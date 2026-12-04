@@ -212,3 +212,16 @@ VER-013 through VER-015 came from applying `core/adversarial-development.md` to 
   - Lab state displays updated to CLAIMS (stage 5 of 13) in all three languages.
 - REASON: owner instruction (2026-12-03) to formalize the repo's full claim graph.
 - IMPLICATIONS: HAFF remains v0.2 with P1/P2 untested; the graph makes the project's load-bearing contradiction (CLM-002 vs the two-agent premise) and its thinnest-supported claim (CLM-002, one source line) explicit and queryable.
+
+## VER-026 — Lab consistency audit: stale statements synchronized
+- OLD_VERSION: 9.0 / NEW_VERSION: 9.0 (lab presentation only — no research change)
+- CHANGES (full-lab audit, owner-requested; static HTML layer compared against the JS language data in all three languages):
+  - Benchmark counts synchronized to 5 of 5 run, all provisional: Section 6 intro (Indonesian JS string), hero chip (static), dashboard benchmark card (static).
+  - Research-stage statements synchronized to stage 5 (CLAIMS): Section 4 intro (Indonesian JS string still said stage 2), dashboard statics for the theory-gate and stage cards aligned with the JS texts.
+  - Gate A box: the 'illah dossier is no longer called a "draft" (verified online in VER-021) in all three languages and the static layer. (The BM-004 card's mention of the draft is a dated historical record and was left unchanged.)
+  - 'Illah candidate (d) card in all three languages updated from "open — owner's decision" to the DEC-006 outcome: fails as an 'illah for AI, succeeds as a form-genealogy for the normative category.
+  - Open-questions paragraph updated from UNC-001/002 to UNC-001/002/003 (UNC-003's instituted-bond question added), JS and static layers.
+  - Static fallback layer repaired: the "next steps" static was two versions old, and the DEC-003..005 / DEC-006 static paragraphs were empty; all statics now match the current Indonesian texts.
+  - A wrong direction reference ("DEC-006, below" — the paragraph sits above) removed in all three languages.
+- REASON: owner spotted the Section 6 "2 of 5" statement contradicting the BM-003..005 cards and asked for a whole-lab check.
+- IMPLICATIONS: none for the research record; the audit method (static-vs-JS comparison in all languages) is the check to repeat after future lab edits, since the lab stores every Indonesian string twice.
