@@ -165,3 +165,10 @@ VER-013 through VER-015 came from applying `core/adversarial-development.md` to 
 - REASON: owner instruction (2026-12-03) to make BM-003–005 runnable and run them.
 - IMPLICATIONS: under the rubric (4–5 PASS = framework holding), HAFF v0.2 is holding *as a candidate*. The theory gate is still NOT passed — its components are stated, not validated — and the framework's frontier is now empirical (P1/P2), plus the owner's dossier verification and the still-open route (d) decision.
 - UNRESOLVED_QUESTIONS: P1/P2 empirical testing (out of repo scope); dossier verification; route (d).
+
+## VER-021 — 'Illah dossier verification pass (online editions)
+- OLD_VERSION: 9.0 / NEW_VERSION: 9.0 (research state only — no method change)
+- OLD: `research/illah-ukhuwwah-dossier.md` entirely DRAFT: paraphrases unmarked, hadith without numbers, Razi line deliberately non-committal.
+- NEW: verification log appended to the dossier. VERIFIED: Qur'anic wordings for all six passages; hadith anchors with collection numbers (al-Bukhari 2442, 6011, 13; Muslim 2580, 2586, 45) via sunnah.com; Raghib's Mufradat entry 'akh (Dar al-Qalam ed., ed. Dawudi, p. 68) — paraphrase completed with mu'amalah; Tabari and Ibn Kathir on Q 49:10 (brotherhood fi al-din); Razi on Q 49:10 (Mafatih al-Ghayb, 28/107 in the Dorar-cited edition) — innama as restriction, Islam as al-jami'. No errors found in the draft's claims; BM-004's result gains an addendum noting the strengthened candidate 'illah (a). Still NOT checked: print-edition page numbers beyond Raghib/Razi; owner's scholarly sign-off remains his.
+- REASON: owner request (2026-12-03) for help verifying the dossier.
+- IMPLICATIONS: BM-004's provisional pass now rests on a verified source layer; the dossier's remaining draft status concerns citation form (print pages) and ownership, not accuracy of the checked content.
