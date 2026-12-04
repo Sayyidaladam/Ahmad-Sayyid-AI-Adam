@@ -3,5 +3,13 @@ version: 9.0
 focus: human-AI fraternity
 philosophical_horizon: Ukhuwah Dzakaiyah
 candidate_framework: HAFF
-state: QUESTION
-current_mode: null
+state: CONCEPTS
+current_mode: CONCEPT
+last_updated: 2026-12-03
+public_lab: https://sayyidaladam.github.io/Ahmad-Sayyid-AI-Adam/
+notes: >
+  State advanced QUESTION -> CONCEPTS on 2026-12-03: the worked example in
+  examples/example-research.md was recorded into the vault (CPT-001, DEC-001,
+  UNC-001, H1-as-stated in rejected-hypotheses) and BM-001 was run and scored
+  provisionally in benchmarks/results.md. H3 remains untested; HAFF has no
+  recorded version yet and does not pass the Theory gate.
