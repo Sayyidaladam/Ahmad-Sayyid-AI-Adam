@@ -1,5 +1,7 @@
 # Ahmad-Sayyid-AI-Adam
 
+[![Validate Project](https://github.com/Sayyidaladam/Ahmad-Sayyid-AI-Adam/actions/workflows/validate.yml/badge.svg)](https://github.com/Sayyidaladam/Ahmad-Sayyid-AI-Adam/actions/workflows/validate.yml)
+
 A research-development skill for developing, testing, and reconstructing the concept of fraternity between humans and artificial intelligence — **Ukhuwah Dzakaiyah** — without assuming the answer in advance.
 
 This is not a claim that human-AI fraternity exists, or that AI has consciousness or moral status. It's a disciplined method for finding out whether a rigorous version of that concept survives scrutiny.
