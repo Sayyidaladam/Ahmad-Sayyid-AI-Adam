@@ -298,3 +298,12 @@ VER-013 through VER-015 came from applying `core/adversarial-development.md` to 
   - Lab: stage displays advance to stage 11 of 13 (ADVERSARIAL_TEST) in all three languages and the static layer.
 - REASON: ADVERSARIAL_TEST was the next canonical state; its tests were run and recorded in benchmarks/results.md but not indexed as the state's record in the vault.
 - IMPLICATIONS: the suite's limits are now stated in the vault itself — provisional, self-assessed, and silent on the empirical propositions.
+
+## VER-034 — DECISION state: the six decisions indexed
+- OLD_VERSION: 9.0 / NEW_VERSION: 9.0 (indexing only — no decision changes)
+- CHANGES:
+  - `vault/decisions.md`: a decision index added at the head of the file — DEC-001..006 tabulated (REFRAME ×3, NARROW, NORMATIVE_CATEGORY, KEEP — four of the nine decision words), with the standing caveat that DEC-005 is conditional on the untested PRP-002 and the theory gate remains unpassed. The decision cards themselves are unchanged.
+  - `vault/manifest.yaml`: state advances ADVERSARIAL_TEST -> DECISION; VERSIONED_OUTPUT named as the final stage.
+  - Lab: stage displays advance to stage 12 of 13 (DECISION) in all three languages and the static layer.
+- REASON: DECISION was the next canonical state; its decisions were recorded across VER-016..022 but not indexed as the state's record.
+- IMPLICATIONS: one canonical stage remains — VERSIONED_OUTPUT, whose outputs (HAFF v0.1 → v0.2, this changelog, the public lab) already exist and need only be recorded as such.
