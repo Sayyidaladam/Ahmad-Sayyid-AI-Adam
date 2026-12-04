@@ -317,3 +317,13 @@ VER-013 through VER-015 came from applying `core/adversarial-development.md` to 
   - Lab: stage displays advance to stage 13 of 13 (VERSIONED_OUTPUT) in all three languages and the static layer; the dashboard text states explicitly that a complete pipeline is not finished research.
 - REASON: VERSIONED_OUTPUT was the final canonical state; its outputs already existed and are now recorded as such, completing the formalization run the owner authorized (VER-027..035).
 - IMPLICATIONS: no formalization work remains for the recorded material. What remains is empirical and editorial, not structural: running the P1/P2 study design, and the owner's print-edition page confirmation for the dossier.
+
+## VER-036 — Repo hygiene: README state, CI actions, and a repeatable lab-consistency check
+- OLD_VERSION: 9.0 / NEW_VERSION: 9.0 (maintenance only)
+- CHANGES:
+  - `README.md`: the Status line still said "state: CONCEPTS" — updated to VERSIONED_OUTPUT with the standing caveats (HAFF v0.2 candidate, theory gate unpassed, P1/P2 untested).
+  - `scripts/check_lab_consistency.py` NEW: the VER-026 audit turned into a repeatable check — manifest state vs the lab's hero chips (3 languages), citation box, vault-summary JSON state, static-vs-JS equality for the chip and dashboard stage card, and the 13-stage pipe's "now" index. Wired into CI as a step after the project validator.
+  - `.github/workflows/validate.yml`: actions bumped (checkout v4 -> v7, setup-python v5 -> v7), clearing the Node.js 20 deprecation warnings seen on recent runs.
+  - `vault/claim-graph.md`: dated note under the diagram recording that the post-VER-025 card groups (VER-027..035) are in the registry but not drawn, for legibility.
+- REASON: owner asked what else should be improved automatically; the README drift was the same failure family as the VER-026 lab audit, and the audit itself deserved to become a permanent check rather than a one-off.
+- IMPLICATIONS: future state changes that forget a lab surface will now fail CI instead of drifting silently.
