@@ -10,11 +10,13 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.x"
       - name: Install PyYAML (validator dependency, if needed)
         run: pip install pyyaml
       - name: Run project validator
         run: python scripts/validate_project.py
+      - name: Check lab consistency (manifest vs public lab)
+        run: python scripts/check_lab_consistency.py
