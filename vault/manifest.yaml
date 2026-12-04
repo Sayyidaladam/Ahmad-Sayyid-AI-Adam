@@ -3,11 +3,22 @@ version: 9.0
 focus: human-AI fraternity
 philosophical_horizon: Ukhuwah Dzakaiyah
 candidate_framework: HAFF
-state: DECISION
-current_mode: DECISION
+state: VERSIONED_OUTPUT
+current_mode: VERSIONED_OUTPUT
 last_updated: 2026-12-03
 public_lab: https://sayyidaladam.github.io/Ahmad-Sayyid-AI-Adam/
 notes: >
+  Update 2026-12-03 (VER-035): VERSIONED_OUTPUT — the recorded line has
+  now passed through all thirteen canonical states. vault/outputs.md
+  indexes the versioned outputs (OUT-001 HAFF v0.1 -> v0.2; OUT-002 the
+  vault itself, QUESTION -> VERSIONED_OUTPUT; OUT-003 the public lab;
+  OUT-004 the research documents) and records what completion does and
+  does not mean: the pipeline is complete for the recorded material;
+  the research is not finished — the theory gate is unpassed, P1/P2 are
+  untested, CTR-001/002/003 are open, and every benchmark result is
+  provisional. What remains is not formalization but the empirical test
+  (research/p1p2-study-design.md, unrun) and the owner's print-edition
+  page confirmation for the dossier.
   Update 2026-12-03 (VER-034): DECISION-state record completed —
   vault/decisions.md gains a decision index (six decisions, four of the
   nine decision words used: REFRAME x3, NARROW, NORMATIVE_CATEGORY,
