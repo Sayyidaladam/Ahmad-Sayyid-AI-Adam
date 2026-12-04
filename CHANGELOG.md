@@ -278,3 +278,13 @@ VER-013 through VER-015 came from applying `core/adversarial-development.md` to 
   - Lab: stage displays advance to stage 9 of 13 (PROPOSITIONS) in all three languages and the static layer.
 - REASON: PROPOSITIONS was the next canonical state; P1/P2 were stated on THY-001 but not carded as propositions.
 - IMPLICATIONS: each proposition can now be tracked and failed independently; the project's central empirical commitments are on single cards with their falsifiers attached.
+
+## VER-032 — PREDICTIONS state: the recorded prediction carded (PRD-001)
+- OLD_VERSION: 9.0 / NEW_VERSION: 9.0 (formalization only — the prediction is UNOBSERVED)
+- CHANGES:
+  - `vault/predictions.md` NEW: PRD-001 cards the prediction recorded on THY-001 — if P1 is true, decommissioning of a long-used assistant will be treated by fraternity-framing communities as an event requiring justification and care rituals, and as a routine contract end by partnership-framing communities. Registered in advance of any data, with its derivation (PRP-001 via MEC-001), its observable form in the P1/P2 study design (including Design C's field form), and its failure condition.
+  - `vault/manifest.yaml`: state advances PROPOSITIONS -> PREDICTIONS; ADVERSARIAL_TEST named as the next stage.
+  - `vault/claim-graph.md`: PRD-001 added to the node registry.
+  - Lab: stage displays advance to stage 10 of 13 (PREDICTIONS) in all three languages and the static layer.
+- REASON: PREDICTIONS was the next canonical state; its single recorded prediction had lived only inside the theory card.
+- IMPLICATIONS: the project's expectation is now on record before the fact — if the study is ever run, PRD-001 cannot be retrofitted to its results.
