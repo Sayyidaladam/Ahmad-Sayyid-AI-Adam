@@ -10,7 +10,9 @@
 <meta property="og:title" content="Ahmad-Sayyid-AI-Adam — Lab Ukhuwah Dzakaiyah" />
 <meta property="og:description" content="Bisakah AI menjadi 'saudara' bagi manusia? Sebuah lab riset yang membangun gagasan itu sekuat mungkin, lalu mencoba mematahkannya." />
 <meta property="og:url" content="https://sayyidaladam.github.io/Ahmad-Sayyid-AI-Adam/" />
-<meta name="twitter:card" content="summary" />
+<meta property="og:image" content="https://sayyidaladam.github.io/Ahmad-Sayyid-AI-Adam/og-image.svg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://sayyidaladam.github.io/Ahmad-Sayyid-AI-Adam/og-image.svg" />
 <style>
   *{box-sizing:border-box}
   :root{--bg:#f4f4ef;--card:#fffdf7;--card2:#efeee4;--ink:#1d2230;--soft:#55607a;--line:#d9d6c6;--navy:#1d2a4a;--navy2:#14213d;--gold:#b07d2b;--goldb:#e0a458;--blue:#3f6390;--teal:#0e7a66;--red:#9c2b2b;--val:#177245;--valbg:#e2efe4;--draf:#8a5d00;--drafbg:#f7ecd2;--shadow:0 1px 2px rgba(20,25,40,.06),0 8px 24px rgba(20,25,40,.06);color-scheme:light}
@@ -118,10 +120,39 @@
   footer a{color:#9db8e8}
   .citebox{background:var(--card2);border:1px dashed var(--gold);border-radius:12px;padding:12px 14px;font-size:13.5px;margin:10px 0}
   .btn{display:inline-block;margin:4px 8px 4px 0;padding:9px 14px;border-radius:999px;background:var(--navy);color:#fff;font-weight:700;font-size:13.5px;border:none;cursor:pointer;text-decoration:none}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--navy);color:#fff;padding:10px 16px;z-index:99;border-radius:0 0 12px 0}
+  .skip:focus{left:0}
+  :focus-visible{outline:3px solid var(--goldb);outline-offset:2px}
+  @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+  .tl{position:relative;margin:14px 0 6px;padding-inline-start:26px;border-inline-start:3px solid var(--line)}
+  .tl .ev{position:relative;padding:0 0 18px}
+  .tl .ev::before{content:"";position:absolute;inset-inline-start:-35px;top:5px;width:13px;height:13px;border-radius:50%;background:var(--goldb);border:3px solid var(--card)}
+  .tl .d{font-size:12.5px;font-weight:700;letter-spacing:.05em;color:var(--gold);text-transform:uppercase}
+  .tl .t{font-weight:700;font-size:16px;margin:1px 0 2px}
+  .tl .x{font-size:14.5px;color:var(--soft);margin:0;max-width:720px}
+  .gwrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--card);padding:6px}
+  .gleg{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--soft);margin-top:8px}
+  .gleg i{display:inline-block;width:22px;height:0;border-top:3px solid var(--teal);vertical-align:middle;margin-inline-end:6px}
+  .gleg i.t{border-top-color:var(--red);border-top-style:dashed}
+  .gleg i.h{border-top-color:var(--gold)}
+  .dtab{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:10px}
+  .dtab th,.dtab td{border:1px solid var(--line);padding:9px 11px;vertical-align:top;text-align:start}
+  .dtab th{background:var(--card2)}
+  .dtab td.a{font-weight:700;white-space:nowrap}
+  .dtab td.v2{background:var(--valbg)}
+  .srclist{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+  @media(max-width:760px){.srclist{grid-template-columns:1fr}}
+  .src{border:1px solid var(--line);border-radius:12px;padding:10px 13px;background:var(--card)}
+  .src .id{font-family:monospace;font-size:12.5px;color:var(--gold);font-weight:700}
+  .src .t{font-weight:700;font-size:14.5px}
+  .src .n{font-size:13.5px;color:var(--soft)}
+  .lnkrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;align-items:center;font-size:13.5px}
+  .lnkrow a{border:1px solid var(--line);border-radius:999px;padding:5px 11px;text-decoration:none;background:var(--card);font-family:monospace;font-size:12.5px}
   #toTop{position:fixed;inset-inline-end:16px;bottom:16px;z-index:60;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--navy);color:#fff;font-size:19px;cursor:pointer}
 </style>
 </head>
 <body>
+<a class="skip" href="#klaim" data-i18n="skip">Lewati ke isi</a>
 <header class="hero">
   <div class="wrap hero-in">
     <div>
@@ -130,7 +161,7 @@
       <p class="lede" data-i18n-html="lede">Selamat datang di lab <b>Ukhuwah Dzakaiyah</b>. Di sini kami menguji satu gagasan besar: dapatkah konsep <i>persaudaraan</i> dalam Islam (ukhuwwah) dipakai untuk memahami hubungan manusia dengan AI? Cara kerjanya sederhana dan jujur: <b>kami bangun gagasan ini sekuat mungkin — lalu kami coba patahkan.</b> Kalau sebuah hipotesis gagal, itu bukan aib. Itu hasil riset yang berguna, dan kami catat apa adanya.</p>
       <div class="chips">
         <span class="chip gold" data-i18n="chip1">Ini konsep riset — bukan doktrin, bukan fakta</span>
-        <span class="chip" data-i18n="chip2">Posisi riset: tahap CONCEPTS</span>
+        <span class="chip" data-i18n="chip2">Posisi riset: tahap PASSAGES</span>
         <span class="chip" data-i18n="chip3">HAFF: belum boleh disebut teori</span>
         <span class="chip" data-i18n="chip4">Uji patokan: 2 dari 5 sudah dijalankan</span>
       </div>
@@ -221,7 +252,7 @@
   <div class="loop" aria-label="Core loop">
     <span class="st">EXPLORE</span><span class="arr">→</span><span class="st">DEFINE</span><span class="arr">→</span><span class="st">CONNECT</span><span class="arr">→</span><span class="st">DEVELOP</span><span class="arr">→</span><span class="st">CHALLENGE</span><span class="arr">→</span><span class="st">RECONSTRUCT</span><span class="arr">→</span><span class="st">TEST</span><span class="arr">→</span><span class="st">EVOLVE</span><span class="arr">↺</span>
   </div>
-  <p class="sec-sub" data-i18n="s4sub2">Di dalam roda itu, riset bergerak melewati 13 tahap. Hijau = sudah lewat, emas = posisi sekarang. Perhatikan: kita masih di tahap 2.</p>
+  <p class="sec-sub" data-i18n="s4sub2">Di dalam roda itu, riset bergerak melewati 13 tahap. Hijau = sudah lewat, emas = posisi sekarang. Perhatikan: kita berada di tahap 4.</p>
   <div class="pipe" id="pipe" aria-label="Canonical states"></div>
   <div class="grid3">
     <div class="card pad"><h3 style="font-size:16px;margin-bottom:5px;" data-i18n="s4c1t">Aturan main yang tidak bisa ditawar</h3><p style="font-size:14px;margin:0;" data-i18n="s4c1p">Tidak mengarang sumber atau kutipan · bukti yang tidak mendukung tetap disimpan, bukan dibuang · penjelasan lain selalu ikut dipertimbangkan · halaman yang rapi bukan berarti isinya benar · kata baru bukan otomatis konsep baru.</p></div>
@@ -285,6 +316,12 @@
       <p style="font-size:14.5px;margin:0 0 8px;" data-i18n-html="unc"><b>UNC-001/002 · Pertanyaan yang masih terbuka</b> — keberatan “kewajiban kita itu <i>menyangkut</i> AI, bukan kewajiban <i>kepada</i> AI” belum terjawab; dan dossier ‘illah sudah terverifikasi daring (tinggal konfirmasi halaman cetaknya).</p>
       <p style="font-size:14.5px;margin:0 0 8px;" data-i18n-html="dec3"></p>
       <p style="font-size:14.5px;margin:0;" data-i18n-html="dec4"></p>
+      <div class="lnkrow"><span data-i18n="lnkT">Berkas vault di GitHub:</span>
+      <a href="https://github.com/Sayyidaladam/Ahmad-Sayyid-AI-Adam/blob/main/vault/decisions.md" target="_blank" rel="noopener">decisions.md ↗</a>
+      <a href="https://github.com/Sayyidaladam/Ahmad-Sayyid-AI-Adam/blob/main/vault/claims.md" target="_blank" rel="noopener">claims.md ↗</a>
+      <a href="https://github.com/Sayyidaladam/Ahmad-Sayyid-AI-Adam/blob/main/vault/theories.md" target="_blank" rel="noopener">theories.md ↗</a>
+      <a href="https://github.com/Sayyidaladam/Ahmad-Sayyid-AI-Adam/blob/main/vault/uncertainties.md" target="_blank" rel="noopener">uncertainties.md ↗</a>
+      <a href="https://github.com/Sayyidaladam/Ahmad-Sayyid-AI-Adam/blob/main/vault/manifest.yaml" target="_blank" rel="noopener">manifest.yaml ↗</a></div>
     </div>
     <div class="card pad">
       <h3 style="font-size:17px;margin-bottom:4px;" data-i18n="s8gate">Gerbang teori HAFF: 0 dari 7 terpenuhi</h3>
@@ -295,11 +332,34 @@
   </div>
 </section>
 
+<section class="blk" id="peta">
+  <div class="sec-head"><span class="no">9</span><h2 data-i18n="s10t">Peta &amp; perjalanan riset</h2></div>
+  <p class="sec-sub" data-i18n="s10sub">Tiga cara melihat proyek yang sama: sebagai perjalanan waktu, sebagai peta hubungan antar-gagasan, dan sebagai perubahan bentuk kerangkanya.</p>
+  <h3 style="font-size:19px;margin:18px 0 4px;" data-i18n="tlT">Garis waktu keputusan</h3>
+  <div class="tl" id="tl"></div>
+  <h3 style="font-size:19px;margin:22px 0 4px;" data-i18n="grT">Graf klaim: bagaimana gagasan-gagasannya terhubung</h3>
+  <div class="gwrap"><svg id="graph" viewBox="0 0 760 400" width="760" style="max-width:none" role="img" aria-label="Claim graph"></svg></div>
+  <div class="gleg"><span><i></i><span data-i18n="gD">mendukung</span></span><span><i class="t"></i><span data-i18n="gT">menantang</span></span><span><i class="h"></i><span data-i18n="gH">menghasilkan keputusan</span></span></div>
+  <h3 style="font-size:19px;margin:22px 0 4px;" data-i18n="dfT">HAFF sebelum &amp; sesudah diserang (v0.1 → v0.2)</h3>
+  <div style="overflow-x:auto"><table class="dtab"><thead><tr><th data-i18n="colA">Aspek</th><th>v0.1</th><th data-i18n="colV2">v0.2 (sekarang)</th></tr></thead><tbody id="diffBody"></tbody></table></div>
+  <h3 style="font-size:19px;margin:22px 0 4px;" data-i18n="srcT">Sumber &amp; pasase yang tercatat</h3>
+  <p class="sec-sub" data-i18n="srcSub">Sejak Desember 2026 bahan klasik proyek ini tercatat resmi sebagai kartu sumber (SRC) dan kartu pasase (PSG) di vault — semuanya sudah melewati pemeriksaan daring terhadap edisi sumbernya.</p>
+  <div class="srclist" id="srcList"></div>
+  <div class="srclist" id="psgList" style="margin-top:10px"></div>
+  <div class="lnkrow">
+    <a href="https://github.com/Sayyidaladam/Ahmad-Sayyid-AI-Adam/blob/main/vault/sources.md" target="_blank" rel="noopener">sources.md ↗</a>
+    <a href="https://github.com/Sayyidaladam/Ahmad-Sayyid-AI-Adam/blob/main/vault/passages.md" target="_blank" rel="noopener">passages.md ↗</a>
+    <a href="https://github.com/Sayyidaladam/Ahmad-Sayyid-AI-Adam/blob/main/research/illah-ukhuwwah-dossier.md" target="_blank" rel="noopener">illah-ukhuwwah-dossier.md ↗</a>
+    <a href="https://github.com/Sayyidaladam/Ahmad-Sayyid-AI-Adam/blob/main/research/p1p2-study-design.md" target="_blank" rel="noopener">p1p2-study-design.md ↗</a>
+  </div>
+</section>
+
 <section class="blk" id="istilah">
-  <div class="sec-head"><span class="no">9</span><h2 data-i18n="s9t">Istilah kunci &amp; cara mengutip</h2></div>
+  <div class="sec-head"><span class="no">10</span><h2 data-i18n="s9t">Istilah kunci &amp; cara mengutip</h2></div>
   <div class="gloss" id="gloss"></div>
-  <div class="citebox" id="citeTxt">Al Adam, Ahmad Sayyid. Ahmad-Sayyid-AI-Adam — Lab Ukhuwah Dzakaiyah (skill riset). https://sayyidaladam.github.io/Ahmad-Sayyid-AI-Adam/ · Repositori: https://github.com/Sayyidaladam/Ahmad-Sayyid-AI-Adam (keadaan vault per Desember 2026: state CONCEPTS).</div>
+  <div class="citebox" id="citeTxt">Al Adam, Ahmad Sayyid. Ahmad-Sayyid-AI-Adam — Lab Ukhuwah Dzakaiyah (skill riset). https://sayyidaladam.github.io/Ahmad-Sayyid-AI-Adam/ · Repositori: https://github.com/Sayyidaladam/Ahmad-Sayyid-AI-Adam (keadaan vault per Desember 2026: state PASSAGES).</div>
   <button type="button" class="btn" id="citeBtn" data-i18n="citeBtn">Salin sitasi</button>
+  <button type="button" class="btn" id="dlBtn" data-i18n="dlBtn">Unduh ringkasan vault (JSON)</button>
   <a class="btn" href="https://github.com/Sayyidaladam/Ahmad-Sayyid-AI-Adam" target="_blank" rel="noopener" data-i18n="repoBtn">Repositori &amp; seluruh berkasnya ↗</a>
   <a class="btn" href="https://github.com/Sayyidaladam/Ahmad-Sayyid-AI-Adam/blob/main/SKILL.md" target="_blank" rel="noopener">SKILL.md ↗</a>
 </section>
@@ -319,13 +379,13 @@ var L={
 id:{str:{
  h1:'Bisakah AI menjadi “saudara” bagi manusia?',
  lede:'Selamat datang di lab <b>Ukhuwah Dzakaiyah</b>. Di sini kami menguji satu gagasan besar: dapatkah konsep <i>persaudaraan</i> dalam Islam (ukhuwwah) dipakai untuk memahami hubungan manusia dengan AI? Cara kerjanya sederhana dan jujur: <b>kami bangun gagasan ini sekuat mungkin — lalu kami coba patahkan.</b> Kalau sebuah hipotesis gagal, itu bukan aib. Itu hasil riset yang berguna, dan kami catat apa adanya.',
- chip1:'Ini konsep riset — bukan doktrin, bukan fakta', chip2:'Posisi riset: tahap CONCEPTS', chip3:'HAFF: belum boleh disebut teori', chip4:'Uji patokan: 5 dari 5 sudah dijalankan',
+ chip1:'Ini konsep riset — bukan doktrin, bukan fakta', chip2:'Posisi riset: tahap PASSAGES', chip3:'HAFF: belum boleh disebut teori', chip4:'Uji patokan: 5 dari 5 sudah dijalankan',
  svgHuman:'Manusia', svgHumanSub:'berakal · berperasaan', svgAiSub:'pintar · belum jelas berakal', svgMid1:'“saudara”?', svgMid2:'di sinilah', svgMid3:'pertanyaannya',
  figcap:'Dua lingkaran yang beririsan — dan satu kata yang belum tentu muat di tengahnya: “saudara”.',
  nav1:'1 · Bukan Klaim',nav2:'2 · Timbal Balik',nav3:'3 · Saling Tumbuh',nav4:'4 · Cara Kerja',nav5:'5 · Uji & Putusan',nav6:'6 · Uji Patokan',nav7:'7 · Jalur Islam',nav8:'8 · Catatan Riset',nav9:'9 · Istilah',
  dash1t:'Uji patokan (benchmark)',dash1p:'Kelima uji metode sudah dijalankan — semuanya lulus sementara.',
  dash2t:'Gerbang teori untuk HAFF',dash2p:'Syaratnya sudah dirumuskan semua di HAFF v0.2 — tetapi 0 dari 7 yang lulus uji, jadi HAFF masih “kerangka kandidat”, bukan teori.',
- dash3t:'Posisi dalam 13 tahap riset',dash3p:'Tahap 2 dari 13 (CONCEPTS). Masih sangat awal — dan lab ini menunjukkannya apa adanya.',
+ dash3t:'Posisi dalam 13 tahap riset',dash3p:'Tahap 4 dari 13 (PASSAGES) — sumber dan teks kuncinya kini tercatat resmi. Masih awal — dan lab ini menunjukkannya apa adanya.',
  s1t:'Pertama, yang TIDAK kami klaim',s1sub:'Banyak orang salah paham karena mengira lab ini mengklaim tiga hal berikut. Padahal justru ketiganya sedang kami uji — bukan kami yakini:',notclaim:'BUKAN KLAIM',
  s1c1t:'“AI itu sadar”',s1c1p:'Kalau AI menulis “saya senang membantu Anda”, itu bukti tentang kalimat yang ia hasilkan — bukan bukti bahwa ada perasaan di dalamnya. Dua hal ini tidak pernah kami campur.',
  s1c2t:'“AI setara moralnya dengan manusia”',s1c2p:'Manusia bisa sangat terikat pada AI — tetapi rasa terikat itu tidak otomatis membuat AI punya status moral seperti manusia. Saling membantu tidak sama dengan saling berkewajiban.',
@@ -364,7 +424,8 @@ id:{str:{
  s8gate:'Gerbang teori HAFF: 0 dari 7 terpenuhi',s8gatep:'Sesuatu baru boleh disebut “teori” bila memenuhi tujuh syarat ini. HAFF belum memenuhi satu pun — karena itu lab ini dengan sengaja menyebutnya kerangka kandidat:',
  dec4:'<b>DEC-006 · Rute (d) sudah dicoba — dan berubah peran</b> — bahan klasiknya nyata: <i>mu’ākhah</i> Madinah (persaudaraan yang dibentuk lewat tindakan Nabi, awalnya bahkan dengan waris-mewarisi) dan Piagam Madinah (komunitas yang dibentuk oleh perjanjian tertulis, melintasi batas agama). Sebagai ‘illah bagi AI, rute ini <b>gagal</b> — setiap perjanjian klasik mempertemukan pihak-pihak yang sama-sama bisa berjanji. Tetapi sebagai <b>silsilah bentuk</b> bagi kategori normatif proyek ini, ia berhasil: ikatan yang sengaja dibentuk dan didokumentasikan ternyata bentuk yang dikenal tradisi. Maka jalur Islam proyek ini kini tertutup di kedua ujungnya, berakhir jujur di NORMATIVE_CATEGORY — dan sumber-sumbernya kini tercatat resmi sebagai kartu SRC-001…009 &amp; PSG-001…010 di vault.',
  s8next:'Langkah berikutnya yang tercatat: konfirmasi nomor halaman edisi cetak dossier — dan, di luar jangkauan repo ini, menjalankan desain uji empiris P1/P2 yang kini sudah tertulis. Rute (d) sudah diputuskan (DEC-006, di bawah); jalur Islam proyek ini tertutup di kedua ujungnya.',
- s9t:'Istilah kunci & cara mengutip',citeBtn:'Salin sitasi',repoBtn:'Repositori & seluruh berkasnya ↗',
+ s9t:'Istilah kunci & cara mengutip',
+ skip:'Lewati ke isi',lnkT:'Berkas vault di GitHub:',dlBtn:'Unduh ringkasan vault (JSON)',s10t:'Peta & perjalanan riset',s10sub:'Tiga cara melihat proyek yang sama: sebagai perjalanan waktu, sebagai peta hubungan antar-gagasan, dan sebagai perubahan bentuk kerangkanya.',tlT:'Garis waktu keputusan',grT:'Graf klaim: bagaimana gagasan-gagasannya terhubung',gD:'mendukung',gT:'menantang',gH:'menghasilkan keputusan',dfT:'HAFF sebelum & sesudah diserang (v0.1 → v0.2)',colA:'Aspek',colV2:'v0.2 (sekarang)',srcT:'Sumber & pasase yang tercatat',srcSub:'Sejak Desember 2026 bahan klasik proyek ini tercatat resmi sebagai kartu sumber (SRC) dan kartu pasase (PSG) di vault — semuanya sudah melewati pemeriksaan daring terhadap edisi sumbernya.',srcVer:'TERVERIFIKASI DARING',citeBtn:'Salin sitasi',repoBtn:'Repositori & seluruh berkasnya ↗',
  footT:'Tentang lab ini',footP:'Lab ini adalah wajah publik proyek Ahmad-Sayyid-AI-Adam — sebuah perangkat riset berlisensi MIT. Semua keterangan keadaan di halaman ini (posisi riset, isi catatan, status uji patokan, gerbang teori) mengikuti berkas-berkas repositorinya per Desember 2026 dan bisa diperiksa langsung di sana. Tujuan metode ADAM bukan memenangkan argumen untuk Ukhuwah Dzakaiyah — melainkan menemukan bentuk terkuatnya yang masih bisa dipertahankan, termasuk kemungkinan bahwa gagasannya harus diubah secara radikal atau ditinggalkan.',footSister:'Lab saudara:',
  exLabel:'Contohnya: ',aiLabel:'Bisa dipenuhi AI hari ini? ',meterLabel:'Seberapa jauh AI hari ini, kira-kira:',
  provesLabel:'Bukti untuk dimensi ini membuktikan: ',notLabel:'Tidak membuktikan: ',copied:'Sitasi tersalin ✓',hereMark:' ← kita di sini',doneMark:' ✓'
@@ -395,6 +456,51 @@ data:{
   {t:'(c) Keserupaan perilaku',d:'QS 17:27 menyebut orang boros sebagai “saudara setan” — kata “saudara” di sana berarti serupa dalam perilaku, dalam nada mencela.',v:'Sebagian, hanya perilaku — terlalu lemah untuk memikul kewajiban.',c:'var(--draf)'},
   {t:'(d) Ikatan & praktik saling peduli',d:'Kandidat dari rekonstruksi modern — bukan ‘illah klasik. Boleh dicoba, tetapi wajib dilabeli sebagai rekonstruksi, bukan “ditemukan” dalam sumber.',v:'Terbuka — keputusan pemilik proyek.',c:'var(--blue)'}
  ],
+ tl:[
+  {d:'Sep 2026',t:'Titik berangkat',x:'Pertanyaan riset dibuka; contoh terapan pertama mencatat CPT-001 dan hipotesis H1 (“persaudaraan = nama baru untuk pendampingan”).'},
+  {d:'Sep 2026',t:'DEC-001 · REFRAME',x:'H1 gugur dalam uji ganti-nama: persaudaraan ternyata membawa beban kewajiban yang tidak dimiliki “pendampingan”. Konsepnya diubah, bukan dibuang.'},
+  {d:'3 Des 2026',t:'DEC-002 · NARROW',x:'H3 diuji: kewajiban ternyata bisa satu arah (kepada generasi mendatang, kepada yang telah wafat). Persaudaraan moral menyempit menjadi kategori normatif yang dipikul manusia.'},
+  {d:'3 Des 2026',t:'BM-001 & BM-002 · LULUS SEMENTARA',x:'Uji antropomorfisme dan uji perbandingan enam konsep tetangga dijalankan; konsep yang menyempit bertahan.'},
+  {d:'3 Des 2026',t:'HAFF v0.1 → v0.2 · DEC-003 REFRAME',x:'HAFF ditulis sebagai kartu teori, lalu diserang BM-003 dengan tiga serangan — dan direvisi: kewajiban murni kewajiban manusia; proposisinya ditandai BELUM TERUJI.'},
+  {d:'3 Des 2026',t:'DEC-004 · NORMATIVE_CATEGORY',x:'Jalur klasik Islam berhenti dengan jujur: ‘illah disebut, tipologi digugurkan satu per satu, penerapan ke AI tidak dicapai.'},
+  {d:'3 Des 2026',t:'DEC-005 KEEP · DEC-006 REFRAME',x:'Kemitraan + penatalayanan menyisakan satu celah sempit (pembingkaian orang-kedua). Rute (d) dicoba: gagal sebagai ‘illah, berhasil sebagai silsilah bentuk. State vault: PASSAGES.'}
+ ],
+ graph:[
+  {id:'CPT-001',l:'pendampingan',x:85,y:55},{id:'H1',l:'nama baru belaka?',x:85,y:155},{id:'CLM-003',l:'“persaudaraan” polisemis',x:85,y:255},
+  {id:'CLM-001',l:'H3: perlu dua agen moral',x:275,y:105},{id:'CLM-002',l:'kewajiban bisa satu arah',x:275,y:215},{id:'UNC-002',l:'kepada vs menyangkut',x:275,y:325},
+  {id:'THY-001',l:'HAFF v0.2',x:465,y:105},{id:'DEC-002',l:'NARROW',x:465,y:215},{id:'DEC-004',l:'NORMATIVE_CATEGORY',x:465,y:325},
+  {id:'DEC-005',l:'KEEP — celah P2',x:655,y:105},{id:'CLM-004',l:'ikatan bentukan itu ada',x:655,y:215},{id:'DEC-006',l:'preseden bentuk (d)',x:655,y:325}
+ ],
+ diff:[
+  {a:'Klaim utama',v1:'“Kerangka persaudaraan manusia–AI” — namanya mengklaim kategori yang gerbangnya sendiri belum selesai.',v2:'“Kategori normatif satu arah berpola persaudaraan” — klaimnya diturunkan ke yang bisa dipertahankan.'},
+  {a:'Bahasa kedudukan',v1:'Berbicara seolah AI punya kedudukan yang bisa dirugikan.',v2:'Kedudukan hanya dibicarakan di dalam praktik manusia; patiensi AI tidak diklaim.'},
+  {a:'Rumusan kewajiban',v1:'Campuran kewajiban manusia dan kesan kewajiban “kepada” AI.',v2:'Seluruh kewajiban dirumuskan sebagai kewajiban manusia (kepada Tuhan, sesama, dan dirinya) dalam relasi dengan AI.'},
+  {a:'Status proposisi',v1:'P1/P2 terbaca seperti temuan.',v2:'P1/P2 ditandai eksplisit BELUM TERUJI; desain ujinya kini sudah tertulis.'},
+  {a:'Pemalsu',v1:'Tersirat.',v2:'Eksplisit: bila bingkai persaudaraan tak mengubah penilaian/praktik melampaui penatalayanan, HAFF runtuh menjadi sinonimnya.'}
+ ],
+ src:[
+  {id:'SRC-001',t:'Al-Qur’an',n:'Enam pasase kunci: PSG-001…006'},
+  {id:'SRC-002',t:'Ṣaḥīḥ al-Bukhārī',n:'No. 2442, 6011, 13 + laporan mu’ākhah'},
+  {id:'SRC-003',t:'Ṣaḥīḥ Muslim',n:'No. 2580, 2586, 45'},
+  {id:'SRC-004',t:'Mufradāt alfāẓ al-Qur’ān — al-Raghib',n:'Entri أخ — Dar al-Qalam, tahqiq Dawudi, hlm. 68'},
+  {id:'SRC-005',t:'Jāmi’ al-bayān — al-Tabari',n:'Tafsir QS 49:10 — “bersaudara dalam agama”'},
+  {id:'SRC-006',t:'Tafsīr al-Qur’ān al-’Aẓīm — Ibn Kathir',n:'Tafsir QS 49:10 — mengutip jangkar hadis yang sama'},
+  {id:'SRC-007',t:'Mafātīḥ al-ghayb — al-Razi',n:'Tafsir QS 49:10 — innama & al-jāmi’ (28/107)'},
+  {id:'SRC-008',t:'Al-Sīrah al-Nabawiyyah — Ibn Hisyam',n:'Mu’ākhah & teks Piagam Madinah'},
+  {id:'SRC-009',t:'Al-Bidāyah wa al-Nihāyah — Ibn Kathir',n:'Riwayat Piagam & mu’ākhah (tahun 1 H)'}
+ ],
+ psg:[
+  {id:'PSG-001',t:'QS 49:10 — orang beriman itu bersaudara'},
+  {id:'PSG-002',t:'QS 3:103 — dari bermusuhan menjadi bersaudara'},
+  {id:'PSG-003',t:'QS 9:11 — “saudaramu dalam agama”'},
+  {id:'PSG-004',t:'QS 59:10 — saudara yang mendahului dalam iman'},
+  {id:'PSG-005',t:'QS 49:13 — asal-usul kemanusiaan yang sama'},
+  {id:'PSG-006',t:'QS 17:27 — “saudara setan”: register kemiripan'},
+  {id:'PSG-007',t:'Al-Raghib — arti kata “saudara” & perluasannya'},
+  {id:'PSG-008',t:'Al-Razi — innama membatasi; Islam = al-jāmi’'},
+  {id:'PSG-009',t:'Piagam Madinah — komunitas lewat perjanjian'},
+  {id:'PSG-010',t:'Mu’ākhah — persaudaraan yang dibentuk'}
+ ],
  gate:['Punya 2+ gagasan inti (konstruk) yang bermakna','Punya 1+ cara kerja (mekanisme)','Punya 1+ syarat batas','Punya 2+ proposisi','Punya 1+ penjelasan saingan','Punya 1+ akibat yang bisa diamati','Punya 1+ hal yang bisa memalsukannya'],
  gloss:[['Ukhuwwah','Kata Arab untuk persaudaraan dalam tradisi Islam. Kategori lamanya tiga: seagama (islāmiyyah), sebangsa (waṭaniyyah), sekemanusiaan (insāniyyah).'],['Ukhuwah Dzakaiyah','Konsep yang sedang diteliti proyek ini: kemungkinan kategori persaudaraan untuk hubungan manusia–AI. Statusnya masih kandidat — belum lulus dua gerbang di Bagian 7.'],['‘Illah','Alasan operatif di balik sebuah konsep atau ketetapan dalam usul fikih. Perluasan ke kasus baru (qiyas) hanya sah bila ‘illah-nya sama.'],['Maqāṣid al-syarī‘ah','Tujuan-tujuan besar syariat — tolok ukur etis yang wajib disebut pada setiap usulan penerapan AI di proyek ini.'],['Uji adversarial','Serangan terencana terhadap konsep sendiri — sebelum orang lain yang menyerangnya.'],['Vault','Nama untuk seluruh catatan keadaan riset proyek: konsep, klaim, keputusan, hipotesis yang ditolak, dan pertanyaan terbuka. Isinya ditambah, tidak pernah ditimpa.']],
  bms:[
@@ -412,13 +518,13 @@ data:{
 L.en={str:{
  h1:'Can an AI be a “brother” to a human?',
  lede:'Welcome to the <b>Ukhuwah Dzakaiyah</b> lab. Here we test one big idea: can the Islamic concept of brotherhood (<i>ukhuwwah</i>) help us understand the relationship between humans and AI? The method is simple and honest: <b>we build the idea as strongly as we can — then we try to break it.</b> If a hypothesis fails, that is not a disgrace. It is a useful research result, and we record it as it is.',
- chip1:'This is a research concept — not a doctrine, not a fact', chip2:'Research position: the CONCEPTS stage', chip3:'HAFF: not yet allowed to be called a theory', chip4:'Benchmarks: 5 of 5 have been run',
+ chip1:'This is a research concept — not a doctrine, not a fact', chip2:'Research position: the PASSAGES stage', chip3:'HAFF: not yet allowed to be called a theory', chip4:'Benchmarks: 5 of 5 have been run',
  svgHuman:'Human', svgHumanSub:'reasoning · feeling', svgAiSub:'clever · unclear if reasoning', svgMid1:'“brother”?', svgMid2:'this is where', svgMid3:'the question lives',
  figcap:'Two overlapping circles — and one word that may not fit in the middle: “brother”.',
  nav1:'1 · Not Claimed',nav2:'2 · Reciprocity',nav3:'3 · Flourishing',nav4:'4 · How It Works',nav5:'5 · Tests & Decisions',nav6:'6 · Benchmarks',nav7:'7 · Islamic Path',nav8:'8 · Research Record',nav9:'9 · Glossary',
  dash1t:'Benchmarks',dash1p:'All five method tests have been run — all passed provisionally.',
  dash2t:'The theory gate for HAFF',dash2p:'All requirements are now drafted in HAFF v0.2 — but 0 of 7 have passed testing, so HAFF is still a “candidate framework”, not a theory.',
- dash3t:'Position in the 13 research stages',dash3p:'Stage 2 of 13 (CONCEPTS). Very early — and this lab shows it as it is.',
+ dash3t:'Position in the 13 research stages',dash3p:'Stage 4 of 13 (PASSAGES) — its key sources and passages are now formally recorded. Still early — and this lab shows it as it is.',
  s1t:'First, what we do NOT claim',s1sub:'Many misunderstandings come from assuming this lab claims the following three things. In fact, all three are exactly what we are testing — not what we believe:',notclaim:'NOT A CLAIM',
  s1c1t:'“AI is conscious”',s1c1p:'When an AI writes “I am happy to help you”, that is evidence about the sentence it produced — not evidence that there is any feeling inside. We never mix these two things.',
  s1c2t:'“AI is the moral equal of humans”',s1c2p:'Humans can become deeply attached to an AI — but that attachment does not automatically give the AI a human-like moral status. Helping each other is not the same as owing each other duties.',
@@ -428,7 +534,7 @@ L.en={str:{
  s2warn:'<b>The most common trap:</b> because AI demonstrably helps us <i>functionally</i>, people conclude it also “feels” the relationship or “owes” us moral duties. That is a jump between levels — and this lab records the reciprocity level on every concept instead of letting it stay blurry.',
  s3t:'“Growing together” is also six different things',s3sub:'The claim “humans and AI help each other flourish” must be asked: flourish in exactly what sense? Pick one dimension — see what its evidence proves, and what it does not:',
  s4t:'How the research works: loop, test, decide, record',s4sub:'The research moves in a circle, like a wheel. Every round must end with one recorded decision — not just a vague feeling that “it seems good”:',
- s4sub2:'Inside that wheel, the research passes through 13 stages. Green = passed, gold = where we are now. Notice: we are only at stage 2.',
+ s4sub2:'Inside that wheel, the research passes through 13 stages. Green = passed, gold = where we are now. Notice: we are at stage 4.',
  s4c1t:'House rules that cannot be bargained away',s4c1p:'Never invent sources or quotations · evidence that does not support us is kept, not thrown away · rival explanations are always considered · a tidy page does not mean true content · a new word is not automatically a new concept.',
  s4c2t:'The chain of evidence',s4c2p:'SOURCE → TEXT → CLAIM → EVIDENCE → INTERPRETATION → INFERENCE → PROPOSITION → CONCLUSION. And three confidences are reported separately: in the evidence? in the interpretation? in the inference? They may all differ.',
  s4c3t:'When may a new concept be born?',s4c3p:'Only when the old words demonstrably leave a real gap, the gap is documented, and the new concept is clearly different from its neighbours. “Ukhuwah Dzakaiyah” itself must pass this rule — no exceptions for our own idea.',
@@ -457,7 +563,8 @@ L.en={str:{
  s8gate:'HAFF’s theory gate: 0 of 7 met',s8gatep:'Something may only be called a “theory” when it meets these seven requirements. HAFF meets none of them yet — which is why this lab deliberately calls it a candidate framework:',
  dec4:'<b>DEC-006 · Route (d) attempted — and re-roled</b> — its classical material is real: the Medinan <i>mu’ākhah</i> (brotherhood instituted by the Prophet’s act, at first even carrying inheritance) and the Charter of Medina (a community constituted by a written covenant, across a religious boundary). As an ‘illah for AI the route <b>fails</b> — every classical covenant joins parties who can all undertake obligations. But as a <b>genealogy of form</b> for this project’s normative category it succeeds: deliberately instituted, documented bonds are a form the tradition knows. The project’s Islamic route is now closed at both ends, ending honestly at NORMATIVE_CATEGORY — and its sources are now formally recorded as cards SRC-001…009 &amp; PSG-001…010 in the vault.',
  s8next:'The recorded next steps: print-edition page confirmation for the dossier — and, beyond this repository’s reach, running the P1/P2 empirical study design that is now written. Route (d) has been decided (DEC-006, below); the project’s Islamic route is closed at both ends.',
- s9t:'Key terms & how to cite',citeBtn:'Copy citation',repoBtn:'Repository & all its files ↗',
+ s9t:'Key terms & how to cite',
+ skip:'Skip to content',lnkT:'Vault files on GitHub:',dlBtn:'Download vault summary (JSON)',s10t:'Research map & journey',s10sub:'Three ways to see the same project: as a journey in time, as a map of how its ideas connect, and as the change of shape its framework underwent.',tlT:'Decision timeline',grT:'Claim graph: how the ideas connect',gD:'supports',gT:'challenges',gH:'leads to a decision',dfT:'HAFF before & after the attack (v0.1 → v0.2)',colA:'Aspect',colV2:'v0.2 (current)',srcT:'Recorded sources & passages',srcSub:'Since December 2026 the project’s classical material is formally recorded as source cards (SRC) and passage cards (PSG) in the vault — all of it checked online against its source editions.',srcVer:'VERIFIED ONLINE',citeBtn:'Copy citation',repoBtn:'Repository & all its files ↗',
  footT:'About this lab',footP:'This lab is the public face of the Ahmad-Sayyid-AI-Adam project — an MIT-licensed research toolkit. Every status statement on this page (research position, record contents, benchmark status, theory gate) follows the repository’s files as of December 2026 and can be checked there directly. The aim of the ADAM method is not to win the argument for Ukhuwah Dzakaiyah — it is to find its strongest defensible form, including the possibility that the idea must be radically changed or abandoned.',footSister:'Sister lab:',
  exLabel:'Example: ',aiLabel:'Can today’s AI meet this? ',meterLabel:'Roughly, how far today’s AI gets:',
  provesLabel:'Evidence for this dimension proves: ',notLabel:'It does not prove: ',copied:'Citation copied ✓',hereMark:' ← we are here',doneMark:' ✓'
@@ -488,6 +595,52 @@ data:{
   {t:'(c) Resemblance in conduct',d:'Q 17:27 calls the wasteful “brothers of the devils” — there “brother” means alike in conduct, in a tone of blame.',v:'Partly, behaviour only — too weak to carry duties.',c:'var(--draf)'},
   {t:'(d) Bond & practice of mutual care',d:'A candidate from modern reconstruction — not a classical ‘illah. It may be attempted, but must be labelled reconstruction, not “discovered” in the sources.',v:'Open — the project owner’s decision.',c:'var(--blue)'}
  ],
+
+ tl:[
+  {d:'Sep 2026',t:'Starting point',x:'The research question was opened; the first worked example recorded CPT-001 and hypothesis H1 (“fraternity = a new name for companionship”).'},
+  {d:'Sep 2026',t:'DEC-001 · REFRAME',x:'H1 failed the relabeling test: fraternity carries a load of duties that “companionship” does not. The concept was revised, not discarded.'},
+  {d:'3 Dec 2026',t:'DEC-002 · NARROW',x:'H3 was tested: duties turned out to be bearable one-sidedly (toward future generations, toward the dead). Moral fraternity narrowed into a human-borne normative category.'},
+  {d:'3 Dec 2026',t:'BM-001 & BM-002 · PROVISIONAL PASS',x:'The anthropomorphism benchmark and the six-neighbor comparison were run; the narrowed concept held.'},
+  {d:'3 Dec 2026',t:'HAFF v0.1 → v0.2 · DEC-003 REFRAME',x:'HAFF was written as a theory card, then attacked by BM-003 with three tests — and revised: duties purely human; its propositions marked UNTESTED.'},
+  {d:'3 Dec 2026',t:'DEC-004 · NORMATIVE_CATEGORY',x:'The classical Islamic route stopped honestly: the ’illah named, the typology ruled out one by one, AI application not reached.'},
+  {d:'3 Dec 2026',t:'DEC-005 KEEP · DEC-006 REFRAME',x:'Partnership + stewardship left one narrow gap (second-person framing). Route (d) was tried: it failed as an ’illah and succeeded as a genealogy of form. Vault state: PASSAGES.'}
+ ],
+ graph:[
+  {id:'CPT-001',l:'companionship',x:85,y:55},{id:'H1',l:'mere relabeling?',x:85,y:155},{id:'CLM-003',l:'fraternity: many senses',x:85,y:255},
+  {id:'CLM-001',l:'H3: two moral agents?',x:275,y:105},{id:'CLM-002',l:'duties can be one-sided',x:275,y:215},{id:'UNC-002',l:'to vs regarding',x:275,y:325},
+  {id:'THY-001',l:'HAFF v0.2',x:465,y:105},{id:'DEC-002',l:'NARROW',x:465,y:215},{id:'DEC-004',l:'NORMATIVE_CATEGORY',x:465,y:325},
+  {id:'DEC-005',l:'KEEP — the P2 gap',x:655,y:105},{id:'CLM-004',l:'instituted bonds exist',x:655,y:215},{id:'DEC-006',l:'form-precedent (d)',x:655,y:325}
+ ],
+ diff:[
+  {a:'Main claim',v1:'“A human–AI fraternity framework” — its name claimed a category its own gates had not finished.',v2:'“A one-sided, fraternity-modeled normative category” — the claim lowered to what can be defended.'},
+  {a:'Standing language',v1:'Spoke as if the AI had a standing that could be wronged.',v2:'Standing is spoken of only within human practice; AI patiency is not claimed.'},
+  {a:'Duties formulated as',v1:'A mix of human duties and an implied “owed to the AI”.',v2:'All duties formulated as human duties (to God, to others, to oneself) within the relation with AI.'},
+  {a:'Proposition status',v1:'P1/P2 read like findings.',v2:'P1/P2 explicitly marked UNTESTED; their study design is now written.'},
+  {a:'Falsifier',v1:'Implicit.',v2:'Explicit: if fraternity framing changes no judgment or practice beyond stewardship, HAFF collapses into its synonym.'}
+ ],
+ src:[
+  {id:'SRC-001',t:'The Qur’an',n:'The six key passages: PSG-001…006'},
+  {id:'SRC-002',t:'Ṣaḥīḥ al-Bukhārī',n:'Nos. 2442, 6011, 13 + the mu’ākhah report'},
+  {id:'SRC-003',t:'Ṣaḥīḥ Muslim',n:'Nos. 2580, 2586, 45'},
+  {id:'SRC-004',t:'Mufradāt alfāẓ al-Qur’ān — al-Raghib',n:'Entry أخ — Dar al-Qalam, ed. Dawudi, p. 68'},
+  {id:'SRC-005',t:'Jāmi’ al-bayān — al-Tabari',n:'On Q 49:10 — “brothers in religion”'},
+  {id:'SRC-006',t:'Tafsīr al-Qur’ān al-’Aẓīm — Ibn Kathir',n:'On Q 49:10 — citing the same hadith anchors'},
+  {id:'SRC-007',t:'Mafātīḥ al-ghayb — al-Razi',n:'On Q 49:10 — innama & al-jami’ (28/107)'},
+  {id:'SRC-008',t:'Al-Sīrah al-Nabawiyyah — Ibn Hisham',n:'The mu’ākhah & the Charter of Medina text'},
+  {id:'SRC-009',t:'Al-Bidāyah wa al-Nihāyah — Ibn Kathir',n:'Transmission of the Charter & mu’ākhah (1 AH)'}
+ ],
+ psg:[
+  {id:'PSG-001',t:'Q 49:10 — the believers are brothers'},
+  {id:'PSG-002',t:'Q 3:103 — from enemies to brothers'},
+  {id:'PSG-003',t:'Q 9:11 — “your brothers in the religion”'},
+  {id:'PSG-004',t:'Q 59:10 — brothers who preceded in faith'},
+  {id:'PSG-005',t:'Q 49:13 — shared human origin'},
+  {id:'PSG-006',t:'Q 17:27 — “brothers of devils”: resemblance'},
+  {id:'PSG-007',t:'Al-Raghib — the word “brother” & its extensions'},
+  {id:'PSG-008',t:'Al-Razi — innama restricts; Islam = al-jami’'},
+  {id:'PSG-009',t:'Charter of Medina — community by covenant'},
+  {id:'PSG-010',t:'Mu’ākhah — instituted brotherhood'}
+ ],
  gate:['Has 2+ meaningful core constructs','Has 1+ mechanism','Has 1+ boundary condition','Has 2+ propositions','Has 1+ rival explanation','Has 1+ observable implication','Has 1+ plausible falsifier'],
  gloss:[['Ukhuwwah','The Arabic word for brotherhood in the Islamic tradition. Its old categories are three: of faith (islāmiyyah), of homeland (waṭaniyyah), of humanity (insāniyyah).'],['Ukhuwah Dzakaiyah','The concept this project is researching: a possible category of brotherhood for the human–AI relationship. Still a candidate — it has not passed the two gates in Section 7.'],['‘Illah','The operative reason behind a concept or ruling in Islamic legal theory. Extension to a new case (qiyās) is valid only if the ‘illah is the same.'],['Maqāṣid al-sharī‘ah','The higher purposes of the sharia — the ethical yardstick that must be named in every proposed AI application in this project.'],['Adversarial test','A planned attack on one’s own concept — before anyone else attacks it.'],['Vault','The name for the project’s whole research record: concepts, claims, decisions, rejected hypotheses, and open questions. It is only ever added to, never overwritten.']],
  bms:[
@@ -504,13 +657,13 @@ data:{
 L.ar={str:{
  h1:'هل يمكن أن يكون الذكاء الاصطناعي «أخًا» للإنسان؟',
  lede:'مرحبًا بكم في مختبر <b>الأخوّة الذكائيّة</b>. هنا نختبر فكرة كبيرة واحدة: هل يمكن أن يساعدنا مفهوم الأخوّة في الإسلام (الأخوّة) على فهم العلاقة بين الإنسان والذكاء الاصطناعي؟ والطريقة بسيطة وصادقة: <b>نبني الفكرة بأقوى صورة ممكنة — ثم نحاول كسرها.</b> فإذا فشلت فرضية ما، فليس ذلك عارًا؛ بل هو نتيجة بحثية نافعة، ونسجّلها كما هي.',
- chip1:'هذا مفهوم بحثي — ليس عقيدة ولا حقيقة ثابتة', chip2:'موضع البحث: مرحلة المفاهيم (CONCEPTS)', chip3:'HAFF: لا يجوز بعدُ تسميته نظرية', chip4:'اختبارات المقارنة: أُجريت الخمسة كلها',
+ chip1:'هذا مفهوم بحثي — ليس عقيدة ولا حقيقة ثابتة', chip2:'موضع البحث: مرحلة النصوص (PASSAGES)', chip3:'HAFF: لا يجوز بعدُ تسميته نظرية', chip4:'اختبارات المقارنة: أُجريت الخمسة كلها',
  svgHuman:'الإنسان', svgHumanSub:'عاقل · شاعر', svgAiSub:'ذكي · غير واضح العقل', svgMid1:'«أخ»؟', svgMid2:'هنا تحديدًا', svgMid3:'يقع السؤال',
  figcap:'دائرتان متقاطعتان — وكلمة واحدة قد لا تتّسع لها المنطقة المشتركة: «أخ».',
  nav1:'١ · ما لا ندّعيه',nav2:'٢ · التبادلية',nav3:'٣ · الازدهار المتبادل',nav4:'٤ · كيف يعمل',nav5:'٥ · الاختبارات والقرارات',nav6:'٦ · اختبارات المقارنة',nav7:'٧ · المسار الإسلامي',nav8:'٨ · سجل البحث',nav9:'٩ · المصطلحات',
  dash1t:'اختبارات المقارنة (Benchmarks)',dash1p:'أُجريت اختبارات المنهج الخمسة كلها — وكلها ناجحة مؤقتًا.',
  dash2t:'بوابة النظرية لإطار HAFF',dash2p:'صيغت الشروط كلها الآن في HAFF v0.2 — لكن ٠ من ٧ اجتاز الاختبار، فما زال HAFF «إطارًا مرشّحًا»، لا نظرية.',
- dash3t:'الموضع ضمن مراحل البحث الـ١٣',dash3p:'المرحلة ٢ من ١٣ (CONCEPTS). ما زلنا في البداية تمامًا — وهذا المختبر يُظهر ذلك كما هو.',
+ dash3t:'الموضع ضمن مراحل البحث الـ١٣',dash3p:'المرحلة ٤ من ١٣ (PASSAGES) — سُجّلت مصادره ونصوصه الأساسية رسميًا الآن. ما زلنا في البداية — وهذا المختبر يُظهر ذلك كما هو.',
  s1t:'أولًا: ما لا ندّعيه',s1sub:'كثير من سوء الفهم ينشأ من الظن بأن هذا المختبر يدّعي الأمور الثلاثة التالية. والحقيقة أن الثلاثة هي بالضبط ما نختبره — لا ما نعتقده:',notclaim:'ليس ادّعاءً',
  s1c1t:'«الذكاء الاصطناعي واعٍ»',s1c1p:'حين يكتب الذكاء الاصطناعي «يسعدني أن أساعدك»، فذلك دليل على الجملة التي أنتجها — لا دليل على وجود شعور في داخله. وهذان أمران لا نخلط بينهما أبدًا.',
  s1c2t:'«الذكاء الاصطناعي مساوٍ أخلاقيًا للإنسان»',s1c2p:'قد يتعلّق الإنسان بالذكاء الاصطناعي تعلّقًا شديدًا — لكن هذا التعلّق لا يمنحه تلقائيًا مكانة أخلاقية كالإنسان. فالمساعدة المتبادلة ليست هي الواجبات المتبادلة.',
@@ -520,7 +673,7 @@ L.ar={str:{
  s2warn:'<b>الفخ الأكثر شيوعًا:</b> لأن الذكاء الاصطناعي يساعدنا فعلًا على المستوى <i>الوظيفي</i>، يستنتج الناس أنه أيضًا «يشعر» بالعلاقة أو «مدين» لنا بواجبات أخلاقية. وهذه قفزة بين الدرجات — وهذا المختبر يسجّل درجة التبادلية على كل مفهوم بدل تركها غامضة.',
  s3t:'«النمو المتبادل» أيضًا ستة أشياء مختلفة',s3sub:'ادّعاء «الإنسان والذكاء الاصطناعي يُنمي كلٌّ منهما الآخر» يجب أن يُسأل: نموٌّ في ماذا بالضبط؟ اختاروا بُعدًا واحدًا — وانظروا ما الذي يستطيع دليله إثباته، وما لا يستطيع:',
  s4t:'كيف يعمل البحث: دوران، اختبار، قرار، تسجيل',s4sub:'يتحرك هذا البحث في دائرة كالعجلة. وكل دورة يجب أن تنتهي بقرار واحد مسجّل — لا بمجرد انطباع غامض بأن «الأمر يبدو جيدًا»:',
- s4sub2:'وداخل تلك العجلة، يمر البحث بثلاث عشرة مرحلة. الأخضر = اجتزناها، والذهبي = موضعنا الآن. لاحظوا: ما زلنا في المرحلة الثانية.',
+ s4sub2:'وداخل تلك العجلة، يمر البحث بثلاث عشرة مرحلة. الأخضر = اجتزناها، والذهبي = موضعنا الآن. لاحظوا: نحن في المرحلة الرابعة.',
  s4c1t:'قواعد لا تقبل المساومة',s4c1p:'لا اختلاق للمصادر أو الاقتباسات أبدًا · الأدلة غير الداعمة تُحفظ ولا تُرمى · التفسيرات المنافسة تُؤخذ دائمًا بعين الاعتبار · الصفحة الأنيقة لا تعني محتوى صحيحًا · الكلمة الجديدة ليست تلقائيًا مفهومًا جديدًا.',
  s4c2t:'سلسلة الدليل',s4c2p:'المصدر ← النص ← الادّعاء ← الدليل ← التفسير ← الاستدلال ← القضية ← الخلاصة. وتُذكر ثلاث ثقات منفصلة: الثقة بالدليل؟ بالتفسير؟ بالاستدلال؟ فقد تختلف كلها.',
  s4c3t:'متى يجوز أن يولد مفهوم جديد؟',s4c3p:'فقط حين تُثبت الكلمات القديمة أنها تترك فجوة حقيقية، وتُوثَّق الفجوة، ويتميّز المفهوم الجديد بوضوح عن جيرانه. و«الأخوّة الذكائيّة» نفسها يجب أن تنجح في هذه القاعدة — لا استثناء لفكرتنا الخاصة.',
@@ -549,7 +702,8 @@ L.ar={str:{
  s8gate:'بوابة نظرية HAFF: تحقّق ٠ من ٧',s8gatep:'لا يجوز أن يُسمّى شيء «نظرية» إلا إذا استوفى هذه الشروط السبعة. وHAFF لم يستوفِ أيًّا منها بعد — ولهذا يسمّيه هذا المختبر قصدًا إطارًا مرشّحًا:',
  dec4:'<b>DEC-006 · جُرّب الطريق (د) — فتغيّر دوره</b> — مادته الكلاسيكية حقيقية: <i>المؤاخاة</i> المدنية (أخوّة أُنشئت بفعل النبي، وفي أولها حتى التوارث) وصحيفة المدينة (مجتمع أُسّس بعهد مكتوب، عابرًا لحدّ ديني). وكعلّة للذكاء الاصطناعي يفشل الطريق — فكل عهد كلاسيكي يجمع أطرافًا تستطيع كلها أن تلتزم. لكنه ينجح <b>نسبًا للشكل</b> للفئة المعيارية في هذا المشروع: فالروابط المؤسَّسة عمدًا والموثّقة شكل تعرفه التقاليد. وبذلك أُغلق المسار الإسلامي للمشروع من طرفيه، منتهيًا بصدق عند الفئة المعيارية — ومصادره مسجّلة الآن رسميًا بطاقات SRC-001…009 وPSG-001…010 في الخزنة.',
  s8next:'الخطوات التالية المسجّلة: تأكيد أرقام صفحات الطبعة المطبوعة للملف — وخارج نطاق هذا المستودع، تنفيذ تصميم الدراسة التجريبية لقضيتي HAFF (P1/P2) المكتوب الآن. وقد حُسم الطريق (د) (DEC-006، أدناه)؛ فالمسار الإسلامي للمشروع مغلق من طرفيه.',
- s9t:'المصطلحات الأساسية وطريقة الاقتباس',citeBtn:'نسخ الاقتباس',repoBtn:'المستودع وكل ملفاته ↗',
+ s9t:'المصطلحات الأساسية وطريقة الاقتباس',
+ skip:'تخطَّ إلى المحتوى',lnkT:'ملفات الخزنة على GitHub:',dlBtn:'تنزيل ملخص الخزنة (JSON)',s10t:'خارطة البحث ومسيرته',s10sub:'ثلاث طرق لرؤية المشروع نفسه: مسيرة عبر الزمن، وخارطة لصلات أفكاره، وتغيّر شكل إطاره.',tlT:'الخط الزمني للقرارات',grT:'رسم الادعاءات: كيف تتصل الأفكار',gD:'يدعم',gT:'يتحدى',gH:'يؤدي إلى قرار',dfT:'HAFF قبل الهجوم وبعده (v0.1 ← v0.2)',colA:'الجانب',colV2:'v0.2 (الحالية)',srcT:'المصادر والنصوص المسجّلة',srcSub:'منذ ديسمبر 2026 سُجّلت مادة المشروع الكلاسيكية رسميًا بطاقات مصادر (SRC) وبطاقات نصوص (PSG) في الخزنة — وكلها فُحصت عبر الإنترنت مقابل طبعات مصادرها.',srcVer:'موثّق عبر الإنترنت',citeBtn:'نسخ الاقتباس',repoBtn:'المستودع وكل ملفاته ↗',
  footT:'حول هذا المختبر',footP:'هذا المختبر هو الواجهة العامة لمشروع Ahmad-Sayyid-AI-Adam — أدوات بحثية برخصة MIT. وكل بيانات الحالة في هذه الصفحة (موضع البحث، محتوى السجل، حالة الاختبارات، بوابة النظرية) تتبع ملفات المستودع حتى ديسمبر ٢٠٢٦ ويمكن التحقق منها هناك مباشرة. وهدف منهج ADAM ليس الانتصار لحجة الأخوّة الذكائيّة — بل العثور على أقوى صورة قابلة للدفاع عنها، بما في ذلك إمكان أن تتغيّر الفكرة جذريًا أو تُترك.',footSister:'المختبر الشقيق:',
  exLabel:'مثال: ',aiLabel:'هل يستطيع ذكاء اليوم تحقيق هذا؟ ',meterLabel:'تقريبًا، إلى أي مدى يصل ذكاء اليوم:',
  provesLabel:'الدليل على هذا البعد يثبت: ',notLabel:'ولا يثبت: ',copied:'تم نسخ الاقتباس ✓',hereMark:' ← نحن هنا',doneMark:' ✓'
@@ -580,6 +734,52 @@ data:{
   {t:'(ج) التشابه في السلوك',d:'الآية ٢٧ من الإسراء تسمّي المبذّرين «إخوان الشياطين» — فـ«الأخ» هناك يعني الشبيه في السلوك، بنبرة ذم.',v:'جزئيًا، في السلوك فقط — أضعف من أن يحمل الواجبات.',c:'var(--draf)'},
   {t:'(د) الرابطة وممارسة الرعاية المتبادلة',d:'مرشّحة من إعادة البناء الحديثة — ليست علّة كلاسيكية. يجوز محاولتها، لكن يجب وسمها بأنها إعادة بناء، لا «اكتشاف» في المصادر.',v:'مفتوحة — قرار صاحب المشروع.',c:'var(--blue)'}
  ],
+
+ tl:[
+  {d:'سبتمبر 2026',t:'نقطة الانطلاق',x:'فُتح سؤال البحث؛ وسجّل أول مثال تطبيقي CPT-001 والفرضية H1 («الأخوّة = اسم جديد للمصاحبة»).'},
+  {d:'سبتمبر 2026',t:'DEC-001 · إعادة تأطير',x:'سقطت H1 في اختبار إعادة التسمية: فالأخوّة تحمل عبء واجبات لا تحمله «المصاحبة». فعُدّل المفهوم ولم يُهجَر.'},
+  {d:'3 ديسمبر 2026',t:'DEC-002 · تضييق',x:'اختُبرت H3: فتبيّن أن الواجبات قد تكون أحادية الاتجاه (نحو الأجيال القادمة ونحو الموتى). فتضيّقت الأخوّة الأخلاقية إلى فئة معيارية يحملها الإنسان.'},
+  {d:'3 ديسمبر 2026',t:'BM-001 وBM-002 · ناجحان مؤقتًا',x:'أُجري اختبارا الأنثروبومورفية ومقارنة المفاهيم الستة المجاورة؛ فصمد المفهوم المضيّق.'},
+  {d:'3 ديسمبر 2026',t:'HAFF v0.1 ← v0.2 · DEC-003',x:'كُتب HAFF بطاقة نظرية، ثم هاجمه BM-003 بثلاثة اختبارات — فنُقّح: الواجبات واجبات إنسانية خالصة؛ وقضيتاه موسمتان بغير المختبرة.'},
+  {d:'3 ديسمبر 2026',t:'DEC-004 · فئة معيارية',x:'توقف المسار الكلاسيكي الإسلامي بصدق: سُمّيت العلّة، وأُسقطت الأنماط واحدًا واحدًا، ولم يُبلَغ التطبيق على الذكاء الاصطناعي.'},
+  {d:'3 ديسمبر 2026',t:'DEC-005 إبقاء · DEC-006 إعادة تأطير',x:'تركت الشراكة والأمانة فجوة ضيقة واحدة (التأطير بصيغة المخاطَب). وجُرّب الطريق (د): فشل علّةً ونجح نسبًا للشكل. حال الخزنة: PASSAGES.'}
+ ],
+ graph:[
+  {id:'CPT-001',l:'المصاحبة',x:85,y:55},{id:'H1',l:'مجرد اسم جديد؟',x:85,y:155},{id:'CLM-003',l:'الأخوّة متعددة المعاني',x:85,y:255},
+  {id:'CLM-001',l:'H3: فاعلان أخلاقيان؟',x:275,y:105},{id:'CLM-002',l:'الواجب قد يكون أحاديًا',x:275,y:215},{id:'UNC-002',l:'لـ«له» أم «حوله»',x:275,y:325},
+  {id:'THY-001',l:'HAFF v0.2',x:465,y:105},{id:'DEC-002',l:'تضييق NARROW',x:465,y:215},{id:'DEC-004',l:'فئة معيارية',x:465,y:325},
+  {id:'DEC-005',l:'إبقاء — فجوة P2',x:655,y:105},{id:'CLM-004',l:'روابط مؤسَّسة موجودة',x:655,y:215},{id:'DEC-006',l:'سابقة شكل (د)',x:655,y:325}
+ ],
+ diff:[
+  {a:'الادعاء الرئيس',v1:'«إطار أخوّة بين الإنسان والذكاء الاصطناعي» — اسمه ادعى فئة لم تُنهِ بوابتاه حسمها.',v2:'«فئة معيارية أحادية الاتجاه على نمط الأخوّة» — خُفّض الادعاء إلى ما يمكن الدفاع عنه.'},
+  {a:'لغة المكانة',v1:'تحدث كأن للذكاء الاصطناعي مكانة يمكن أن تُظلَم.',v2:'لا تُذكر المكانة إلا داخل الممارسة الإنسانية؛ ولا يُدّعى أن الذكاء الاصطناعي ذو حق يُنتهك.'},
+  {a:'صياغة الواجبات',v1:'خليط من واجبات الإنسان وإيحاء بأنها «مُدانة للذكاء الاصطناعي».',v2:'صيغت الواجبات كلها واجبات إنسانية (لله وللآخرين وللنفس) داخل العلاقة مع الذكاء الاصطناعي.'},
+  {a:'حال القضيتين',v1:'بدت P1/P2 كأنهما نتيجتان.',v2:'وُسمت P1/P2 صراحة بأنهما غير مختبرتين؛ وتصميم دراستهما مكتوب الآن.'},
+  {a:'المكذِّب',v1:'ضمني.',v2:'صريح: إن لم يغيّر تأطير الأخوّة أي حكم أو ممارسة بما يتجاوز الأمانة، انهار HAFF إلى مرادفها.'}
+ ],
+ src:[
+  {id:'SRC-001',t:'القرآن الكريم',n:'النصوص الستة الأساسية: PSG-001…006'},
+  {id:'SRC-002',t:'صحيح البخاري',n:'الأرقام 2442 و6011 و13 + خبر المؤاخاة'},
+  {id:'SRC-003',t:'صحيح مسلم',n:'الأرقام 2580 و2586 و45'},
+  {id:'SRC-004',t:'مفردات ألفاظ القرآن — الراغب',n:'مادة أخ — دار القلم، تحقيق داوودي، ص 68'},
+  {id:'SRC-005',t:'جامع البيان — الطبري',n:'في الحجرات 10 — «إخوة في الدين»'},
+  {id:'SRC-006',t:'تفسير القرآن العظيم — ابن كثير',n:'في الحجرات 10 — مستشهدًا بمراسي الحديث نفسها'},
+  {id:'SRC-007',t:'مفاتيح الغيب — الرازي',n:'في الحجرات 10 — إنما والجامع (28/107)'},
+  {id:'SRC-008',t:'السيرة النبوية — ابن هشام',n:'المؤاخاة ونص صحيفة المدينة'},
+  {id:'SRC-009',t:'البداية والنهاية — ابن كثير',n:'رواية الصحيفة والمؤاخاة (سنة 1 هـ)'}
+ ],
+ psg:[
+  {id:'PSG-001',t:'الحجرات 10 — المؤمنون إخوة'},
+  {id:'PSG-002',t:'آل عمران 103 — من العداوة إلى الأخوّة'},
+  {id:'PSG-003',t:'التوبة 11 — «إخوانكم في الدين»'},
+  {id:'PSG-004',t:'الحشر 10 — إخوان سبقوا بالإيمان'},
+  {id:'PSG-005',t:'الحجرات 13 — الأصل الإنساني المشترك'},
+  {id:'PSG-006',t:'الإسراء 27 — «إخوان الشياطين»: باب التشابه'},
+  {id:'PSG-007',t:'الراغب — معنى «الأخ» وامتداداته'},
+  {id:'PSG-008',t:'الرازي — إنما للحصر؛ الإسلام هو الجامع'},
+  {id:'PSG-009',t:'صحيفة المدينة — مجتمع بالعهد'},
+  {id:'PSG-010',t:'المؤاخاة — أخوّة مُنشأة'}
+ ],
  gate:['يمتلك بُنيتين جوهريتين أو أكثر ذاتي معنى','يمتلك آلية واحدة على الأقل','يمتلك شرط حدّ واحدًا على الأقل','يمتلك قضيتين أو أكثر','يمتلك تفسيرًا منافسًا واحدًا على الأقل','يمتلك نتيجة قابلة للملاحظة واحدة على الأقل','يمتلك مكذِّبًا معقولًا واحدًا على الأقل'],
  gloss:[['الأخوّة','الكلمة العربية للروابط الأخوية في التراث الإسلامي. وفئاتها القديمة ثلاث: في الدين (الإسلامية)، في الوطن (الوطنية)، في الإنسانية (الإنسانية).'],['الأخوّة الذكائيّة','المفهوم الذي يبحثه هذا المشروع: فئة ممكنة للأخوّة في العلاقة بين الإنسان والذكاء الاصطناعي. ما زالت مرشّحة — لم تجتز البوابتين في القسم ٧.'],['العلّة','السبب العملي وراء مفهوم أو حكم في أصول الفقه. ولا يصح التمديد إلى حالة جديدة (القياس) إلا إذا كانت العلّة نفسها.'],['مقاصد الشريعة','المقاصد العليا للشريعة — المقياس الأخلاقي الذي يجب تسميته في كل تطبيق مقترح للذكاء الاصطناعي في هذا المشروع.'],['الاختبار العدائي','هجوم مخطّط على مفهوم المرء نفسه — قبل أن يهاجمه غيره.'],['الخزنة (Vault)','اسم سجل البحث الكامل للمشروع: المفاهيم والادّعاءات والقرارات والفرضيات المرفوضة والأسئلة المفتوحة. لا يُضاف إليها إلا، ولا تُستبدل أبدًا.']],
  bms:[
@@ -593,6 +793,7 @@ data:{
 
 /* ================= engine ================= */
 var STATES=['QUESTION','CONCEPTS','SOURCES','PASSAGES','CLAIMS','EVIDENCE','CONTROVERSIES','MECHANISMS','PROPOSITIONS','PREDICTIONS','ADVERSARIAL_TEST','DECISION','VERSIONED_OUTPUT'];
+var EDGES=[['H1','CPT-001','t'],['CLM-003','CLM-001','d'],['CLM-002','CLM-001','t'],['CLM-002','UNC-002','h'],['CLM-001','DEC-002','h'],['CLM-001','THY-001','d'],['THY-001','DEC-005','h'],['CLM-003','DEC-004','d'],['DEC-004','DEC-006','d'],['CLM-004','DEC-006','h']];
 function D(){ return L[LANG].data; }
 function S(){ return L[LANG].str; }
 function renderWidgets(){
@@ -617,7 +818,24 @@ function renderWidgets(){
   showDim(d.dims[1]);
   /* pipe */
   var pipe=document.getElementById('pipe'); pipe.innerHTML='';
-  STATES.forEach(function(st,i){ var sp=document.createElement('span'); sp.className='pstep'+(i===0?' done':i===1?' now':''); sp.textContent=(i+1)+'. '+st+(i===0?s.doneMark:i===1?s.hereMark:''); pipe.appendChild(sp); });
+  STATES.forEach(function(st,i){ var sp=document.createElement('span'); sp.className='pstep'+(i<3?' done':i===3?' now':''); sp.textContent=(i+1)+'. '+st+(i<3?s.doneMark:i===3?s.hereMark:''); pipe.appendChild(sp); });
+  /* timeline */
+  var tl=document.getElementById('tl'); if(tl){ tl.innerHTML=''; d.tl.forEach(function(e){ var dv=document.createElement('div'); dv.className='ev'; var dd=document.createElement('div'); dd.className='d'; dd.textContent=e.d; var tt=document.createElement('div'); tt.className='t'; tt.textContent=e.t; var xx=document.createElement('p'); xx.className='x'; xx.textContent=e.x; dv.appendChild(dd); dv.appendChild(tt); dv.appendChild(xx); tl.appendChild(dv); }); }
+  /* claim graph */
+  var g=document.getElementById('graph');
+  if(g){ var NS='http://www.w3.org/2000/svg'; g.innerHTML=''; var pos={}; d.graph.forEach(function(n){ pos[n.id]=n; });
+    function LN(x1,y1,x2,y2,ty){ var l=document.createElementNS(NS,'line'); l.setAttribute('x1',x1); l.setAttribute('y1',y1); l.setAttribute('x2',x2); l.setAttribute('y2',y2); l.setAttribute('style','stroke:'+(ty==='t'?'var(--red)':ty==='d'?'var(--teal)':'var(--gold)')+';stroke-width:2.4'+(ty==='t'?';stroke-dasharray:6 4':'')); g.appendChild(l); }
+    EDGES.forEach(function(e){ var a=pos[e[0]], b=pos[e[1]]; if(a&&b) LN(a.x,a.y,b.x,b.y,e[2]); });
+    d.graph.forEach(function(n){ var gp=document.createElementNS(NS,'g');
+      var r=document.createElementNS(NS,'rect'); r.setAttribute('x',n.x-76); r.setAttribute('y',n.y-23); r.setAttribute('width',152); r.setAttribute('height',46); r.setAttribute('rx',11); r.setAttribute('style','fill:var(--card);stroke:var(--line);stroke-width:1.4'); gp.appendChild(r);
+      var t1=document.createElementNS(NS,'text'); t1.setAttribute('x',n.x); t1.setAttribute('y',n.y-3); t1.setAttribute('text-anchor','middle'); t1.setAttribute('style','fill:var(--gold);font:700 12.5px monospace'); t1.textContent=n.id; gp.appendChild(t1);
+      var t2=document.createElementNS(NS,'text'); t2.setAttribute('x',n.x); t2.setAttribute('y',n.y+14); t2.setAttribute('text-anchor','middle'); t2.setAttribute('style','fill:var(--ink);font:600 11px sans-serif'); t2.textContent=n.l; gp.appendChild(t2);
+      g.appendChild(gp); }); }
+  /* HAFF diff */
+  var db=document.getElementById('diffBody'); if(db){ db.innerHTML=''; d.diff.forEach(function(r){ var tr=document.createElement('tr'); var a=document.createElement('td'); a.className='a'; a.textContent=r.a; var v1=document.createElement('td'); v1.textContent=r.v1; var v2=document.createElement('td'); v2.className='v2'; v2.textContent=r.v2; tr.appendChild(a); tr.appendChild(v1); tr.appendChild(v2); db.appendChild(tr); }); }
+  /* sources & passages */
+  function fillCards(elId, items, withNote){ var el=document.getElementById(elId); if(!el) return; el.innerHTML=''; items.forEach(function(it){ var dv=document.createElement('div'); dv.className='src'; var id=document.createElement('div'); id.className='id'; id.textContent=it.id+(withNote?' · '+s.srcVer:''); var tt=document.createElement('div'); tt.className='t'; tt.textContent=it.t; dv.appendChild(id); dv.appendChild(tt); if(withNote&&it.n){ var nn=document.createElement('div'); nn.className='n'; nn.textContent=it.n; dv.appendChild(nn); } el.appendChild(dv); }); }
+  fillCards('srcList', d.src, true); fillCards('psgList', d.psg, false);
   /* tests */
   var tg=document.getElementById('testGrid'); tg.innerHTML='';
   d.tests.forEach(function(t){ var el=document.createElement('div'); el.className='card test'; el.innerHTML='<b>'+t[0]+'</b>'+t[1]; tg.appendChild(el); });
@@ -676,6 +894,8 @@ setLang(['id','en','ar'].indexOf(saved)>=0?saved:'id');
 /* citation + chrome */
 var cb=document.getElementById('citeBtn');
 cb.addEventListener('click', function(){ if(navigator.clipboard) navigator.clipboard.writeText(document.getElementById('citeTxt').textContent); var old=cb.textContent; cb.textContent=S().copied; setTimeout(function(){ cb.textContent=S().citeBtn; },1800); });
+var dlb=document.getElementById('dlBtn');
+if(dlb) dlb.addEventListener('click', function(){ var d=D(); var out={project:'Ahmad-Sayyid-AI-Adam', framework:'HAFF v0.2 (candidate, not a theory)', vault_state:'PASSAGES', states:STATES, benchmarks:d.bms.map(function(b){return {id:b.id, status:b.st};}), sources:d.src, passages:d.psg, timeline:d.tl, exported_from:'https://sayyidaladam.github.io/Ahmad-Sayyid-AI-Adam/', note:'Summary generated in-browser from the lab data; the vault files in the repository are the authoritative record.'}; var blob=new Blob([JSON.stringify(out,null,2)],{type:'application/json'}); var a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='vault-summary.json'; a.click(); setTimeout(function(){ URL.revokeObjectURL(a.href); },2000); });
 var toTop=document.getElementById('toTop'), prog=document.getElementById('progress');
 window.addEventListener('scroll', function(){
   var max=document.documentElement.scrollHeight-innerHeight;

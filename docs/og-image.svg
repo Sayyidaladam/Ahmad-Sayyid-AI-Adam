@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#14213d"/>
+  <circle cx="430" cy="250" r="150" fill="none" stroke="#e0a458" stroke-width="16"/>
+  <circle cx="640" cy="250" r="150" fill="none" stroke="#5b84b8" stroke-width="16"/>
+  <text x="600" y="490" text-anchor="middle" font-family="Georgia,serif" font-size="54" fill="#f2ead8">Bisakah AI menjadi “saudara”?</text>
+  <text x="600" y="545" text-anchor="middle" font-family="monospace" font-size="26" letter-spacing="3" fill="#e0a458">AHMAD-SAYYID-AI-ADAM · LAB UKHUWAH DZAKAIYAH</text>
+</svg>
