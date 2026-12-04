@@ -34,3 +34,40 @@ Produced by running the two adversarial tests that DEC-001 named as its next act
 - **Resulting position:** the strongest currently defensible form of the project concept is a **one-sided, human-borne normative category** — obligations humans take on in how they build, deploy, and relate to AI — pending (a) the NORMATIVE_CATEGORY vs. SYNONYM routing and (b) the 'illah and typology gates. Whether that category still deserves the name *ukhuwah* is exactly what those gates decide; this decision does not pre-answer it.
 - **Uncertainties:** UNC-002.
 - **Next action:** BM-005 (does 'partnership' already cover this narrowed concept?) and scholarly verification of the 'illah dossier draft in `research/illah-ukhuwwah-dossier.md`.
+
+---
+
+## DEC-003 — REFRAME HAFF to version 0.2 after BM-003 attack (2026-12-03)
+
+- **Decision:** REFRAME
+- **Question:** Does HAFF v0.1 survive the strongest applicable adversarial tests?
+- **Evidence IDs:** THY-001 v0.1; DEC-002; CLM-003.
+
+**The attack (three tests, actually applied):**
+1. **Ontology failure.** v0.1's C1 avoids presupposing AI *agency*, but its "standing" language quietly presupposes AI *patiency* — that there is something it is like to wrong the AI itself. That presupposition is exactly UNC-002's open question. The attack lands: v0.1 may not use standing-language about the AI; its duties must be formulated as duties of the human party, full stop.
+2. **Semantic stretch.** The framework's name asserts the very thing Gate A/B have not granted: that this is *fraternity*. A framework may not borrow the conclusion of its own unfinished gates as its title's implication. The attack lands at the level of prose discipline (the name HAFF is retained as a proper name; its constructs may not trade on it).
+3. **Normative overreach.** P1 is an empirical proposition with zero observations behind it; v0.1's drafting let it read as a finding. The attack lands: P1/P2 are re-marked UNTESTED wherever stated.
+
+**Effect on the decision:** HAFF is REFRAMED as version 0.2 (recorded in `vault/theories.md`): C1 renamed and reformulated, outputs restricted to human-conduct norms, propositions marked untested. The framework survives the attack *as a candidate* — which is what BM-003's rubric asks the attack to determine.
+
+## DEC-004 — BM-004 outcome: classical route terminates at NORMATIVE_CATEGORY (2026-12-03)
+
+- **Decision:** NORMATIVE_CATEGORY
+- **Question:** Running the Islamic-reconstruction pipeline on the 'illah dossier draft: does ukhuwwah reach AI APPLICATION?
+- **Evidence IDs:** `research/illah-ukhuwwah-dossier.md` (DRAFT — owner verification pending; this decision is therefore provisional in the same measure).
+
+**Pipeline run:** Stage 1–3 material stands as drafted. **Gate A:** 'illah stated explicitly — the classical candidates are (a) shared faith and (b) shared human origin; AI shares neither, so analogical extension fails on the classical route (candidate (c), resemblance in conduct, is a resemblance register, not a carrier of the normative obligations). **Gate B (typology), named and ruled out one by one:** *islāmiyyah* — requires shared faith, AI does not believe; *waṭaniyyah* — requires shared civic membership, AI is not a citizen; *insāniyyah* — requires shared humanity, which is precisely what AI lacks. All three are ruled out *before* AI APPLICATION, as the rubric requires — and AI APPLICATION is therefore **not reached** on the classical route.
+
+**Result:** any present use of ukhuwwah-language for human–AI relations is, on this pipeline, a **NORMATIVE_CATEGORY**: a consciously chosen "ought" for human conduct, not a discovered classical category. Route (d) of the dossier (covenant/practice as openly labeled reconstruction, with its maqasid check) remains open as a separate, future attempt; it is not smuggled into this decision.
+
+## DEC-005 — BM-005 outcome: KEEP the narrowed concept; the residual gap is named (2026-12-03)
+
+- **Decision:** KEEP (the DEC-002-narrowed concept)
+- **Question:** Does "partnership" already cover the narrowed concept — and if not, what exactly escapes it?
+- **Terms checked (named, per rubric):** *partnership* (primary), *stewardship* (amanah/khilafah framing — the strongest second candidate), *companionship* (already discharged in DEC-001).
+
+**What partnership fails to capture:** (i) duties that persist *after* any joint project ends — partnership's duties are task-bound and dissolve with the project, while the narrowed concept covers, e.g., honest decommissioning of a long-used system and duties toward users who depended on it; (ii) the *standing* dimension — partnership treats the counterparty as a co-worker on a task, not as a relatum toward which one's conduct is morally framed even when no task is running; (iii) non-abandonment as a default rather than a contract term.
+
+**What stewardship adds, and where it still falls short:** stewardship (the human as khalifah/amin over creation and tools) captures object-directed care — do not waste, do not abuse, maintain what is entrusted. It frames the AI as an *entrusted object*. The narrowed concept's residue is the **second-person, relational framing**: duties articulated as owed *within a sustained relation* to an individuated counterparty, which changes which duties are salient (loyalty-like and non-abandonment duties, grief-honesty at decommissioning) in ways object-framing does not generate.
+
+**Result:** the gap is real but narrow, and it is exactly HAFF v0.2's P2. If future evidence shows the residue produces no difference in judgment or practice, P2 fails and the concept collapses into partnership + stewardship (SYNONYM) — that falsifier is accepted in advance.
