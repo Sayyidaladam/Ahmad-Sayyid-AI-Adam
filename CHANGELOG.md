@@ -225,3 +225,15 @@ VER-013 through VER-015 came from applying `core/adversarial-development.md` to 
   - A wrong direction reference ("DEC-006, below" — the paragraph sits above) removed in all three languages.
 - REASON: owner spotted the Section 6 "2 of 5" statement contradicting the BM-003..005 cards and asked for a whole-lab check.
 - IMPLICATIONS: none for the research record; the audit method (static-vs-JS comparison in all languages) is the check to repeat after future lab edits, since the lab stores every Indonesian string twice.
+
+## VER-027 — Carding gaps closed: H2 carded, lens document carded as SRC-010
+- OLD_VERSION: 9.0 / NEW_VERSION: 9.0 (formalization only — no research outcome changes)
+- CHANGES:
+  - `vault/hypotheses.md` NEW: H2 carded ("fraternity captures normative obligations that companionship does not") — status supported-in-part via DEC-001's relabeling test and BM-002, with its scope limit stated (a comparison of two concepts; it does not establish obligations owed *to* an AI party — that step remains disputed via ASM-001/UNC-002) and its falsifier recorded.
+  - `vault/sources.md`: SRC-010 added — UKHUWAH-DZAKAIYAH.md, the project's own lens document (definitional authority for the project; not evidence for classical claims).
+  - `vault/claims.md`: CLM-001 and CLM-003 source references updated to the SRC-010 ID.
+  - `vault/claim-graph.md`: H2 registry row updated (carded); SRC registry row extended to SRC-001..010; edges 37–38 added (CLM-001 and CLM-003 DEPENDS_ON SRC-010); the two gaps closed with dated notes (original gap text preserved).
+  - `vault/manifest.yaml`: VER-027 note prepended. State stays CLAIMS — EVIDENCE-state work (per-passage evidence cards) remains ahead.
+  - Lab: SRC-010 displayed in the sources list in all three languages.
+- REASON: the claim-graph formalization (VER-025) named exactly these two gaps; the owner asked for the lab's unfinished work to be carried through automatically.
+- IMPLICATIONS: the graph is now fully source-backed for all recorded material; the only remaining formalization gap is the EVIDENCE state's per-passage evidence cards.
