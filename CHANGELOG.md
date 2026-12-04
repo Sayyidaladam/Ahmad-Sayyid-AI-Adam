@@ -182,3 +182,15 @@ VER-013 through VER-015 came from applying `core/adversarial-development.md` to 
   - research/p1p2-study-design.md added: a runnable, pre-registrable design for P1/P2 — 4-arm vignette experiment (verbal fraternity / instituted fraternity per DEC-006 / partnership / tool control) plus a stewardship control guarding DEC-003's falsifier, a behavioral allocation proxy, power sketch, ethics and limits. DESIGN ONLY — not run.
 - REASON: owner instruction (2026-12-03) to execute steps 1–3 in order: route (d), source formalization, empirical design.
 - IMPLICATIONS: the project's open items narrow to execution and ownership: print-edition page confirmation, and actually running the P1/P2 design (outside this repo). HAFF remains v0.2, a candidate framework; the theory gate is still not passed.
+
+## VER-023 — Lab: research map, sources section, social card, accessibility
+- OLD_VERSION: 9.0 / NEW_VERSION: 9.0 (lab presentation only — no research change)
+- CHANGES:
+  - New lab section 9 "Peta & perjalanan riset" (trilingual ID/EN/AR): decision timeline (Sep 2026 → DEC-006), interactive claim graph (12 nodes; supports / challenges / leads-to-decision edges), HAFF v0.1 → v0.2 diff table (5 aspects).
+  - Sources & passages displayed in the lab (SRC-001..009, PSG-001..010, verified-online badge) with deep links to the vault files on GitHub (decisions, claims, theories, uncertainties, manifest, sources, passages, the 'illah dossier, the P1/P2 study design).
+  - Vault summary (JSON) download generated in-browser from the lab's own data; citation box state corrected to PASSAGES.
+  - State displays corrected CONCEPTS -> PASSAGES (hero chip, dashboard "stage 4 of 13", the 13-stage pipe now marks PASSAGES as current).
+  - Social sharing: docs/og-image.svg added; og:image + Twitter large-card meta.
+  - Accessibility: skip link, focus-visible outlines, prefers-reduced-motion support, graph role=img with label, horizontal scroll containers for the graph and diff table on small screens.
+- REASON: owner instruction (2026-12-03) to build improvement packages A (visual storytelling), B (scholarly apparatus), C (polish) in order.
+- IMPLICATIONS: none for the research record — HAFF remains v0.2, the theory gate is still not passed, and the open items remain print-edition page confirmation and running the P1/P2 design.
