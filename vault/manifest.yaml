@@ -3,11 +3,20 @@ version: 9.0
 focus: human-AI fraternity
 philosophical_horizon: Ukhuwah Dzakaiyah
 candidate_framework: HAFF
-state: PREDICTIONS
-current_mode: PREDICTION
+state: ADVERSARIAL_TEST
+current_mode: ADVERSARIAL_TEST
 last_updated: 2026-12-03
 public_lab: https://sayyidaladam.github.io/Ahmad-Sayyid-AI-Adam/
 notes: >
+  Update 2026-12-03 (VER-033): ADVERSARIAL_TEST-state work is indexed —
+  vault/adversarial-tests.md records the six adversarial tests run to
+  date (AT-001 the relabeling test against H1; AT-002..006 = BM-001..005,
+  all PROVISIONAL PASS, single self-assessed runs), what each attacked,
+  and what each changed (DEC-001, DEC-003, DEC-004, DEC-005). The file
+  also states what has NOT been adversarially tested: the empirical
+  content of P1/P2, an adjudication of CTR-001/002, and independent
+  replication. State advances PREDICTIONS -> ADVERSARIAL_TEST. Next
+  canonical stage: DECISION (DEC-001..006 are the recorded material).
   Update 2026-12-03 (VER-032): PREDICTIONS-state work is done —
   vault/predictions.md cards THY-001's recorded prediction as PRD-001
   (decommissioning of a long-used assistant treated as a care event by

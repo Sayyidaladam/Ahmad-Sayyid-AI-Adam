@@ -26,6 +26,7 @@ The project's claim graph, formalized over **all** cards recorded in the vault t
 | UNC-001 | uncertainty | can AI meet the "mutual" half of an obligation-bearing relation? | open, partially superseded (see addendum) | vault/uncertainties.md |
 | UNC-002 | uncertainty | duties *to* vs *regarding* a non-agent; the name "ukhuwah" | open | vault/uncertainties.md |
 | UNC-003 | uncertainty | instituted bonds whose object cannot be a party; instituted vs verbal framing | open | vault/uncertainties.md |
+| AT-001..006 | adversarial tests | relabeling test (H1) + BM-001..005 suite | all run; all provisional | vault/adversarial-tests.md; benchmarks/results.md |
 | PRD-001 | prediction | decommissioning treated as a care event (fraternity framing) vs routine contract end (partnership framing) | registered in advance; UNOBSERVED | vault/predictions.md |
 | PRP-001..002 | propositions | P1: fraternity framing strengthens duty-of-care practice; P2: HAFF's residue beyond partnership+stewardship is standing/non-abandonment | both UNTESTED; PRP-002 load-bearing | vault/propositions.md |
 | MEC-001 | mechanism | relational framing -> duty salience (HAFF's mechanism; governor: reciprocity ceiling) | stated, untested | vault/mechanisms.md |
