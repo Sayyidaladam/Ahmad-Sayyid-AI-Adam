@@ -3,11 +3,20 @@ version: 9.0
 focus: human-AI fraternity
 philosophical_horizon: Ukhuwah Dzakaiyah
 candidate_framework: HAFF
-state: ADVERSARIAL_TEST
-current_mode: ADVERSARIAL_TEST
+state: DECISION
+current_mode: DECISION
 last_updated: 2026-12-03
 public_lab: https://sayyidaladam.github.io/Ahmad-Sayyid-AI-Adam/
 notes: >
+  Update 2026-12-03 (VER-034): DECISION-state record completed —
+  vault/decisions.md gains a decision index (six decisions, four of the
+  nine decision words used: REFRAME x3, NARROW, NORMATIVE_CATEGORY,
+  KEEP), with the standing caveat that DEC-005 is conditional on the
+  untested PRP-002 and the theory gate remains unpassed. The decisions
+  themselves were recorded across VER-016..022. State advances
+  ADVERSARIAL_TEST -> DECISION. Final canonical stage: VERSIONED_OUTPUT
+  (HAFF v0.1 -> v0.2, this changelog, and the public lab are the
+  versioned outputs of the recorded line).
   Update 2026-12-03 (VER-033): ADVERSARIAL_TEST-state work is indexed —
   vault/adversarial-tests.md records the six adversarial tests run to
   date (AT-001 the relabeling test against H1; AT-002..006 = BM-001..005,

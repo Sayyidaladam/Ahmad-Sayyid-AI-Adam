@@ -4,6 +4,21 @@ Append filled `templates/decision-card.md` entries here, matching `schemas/decis
 
 ---
 
+## Decision index (DECISION state, VER-034)
+
+Six decisions are recorded in this file, all dated 2026-12-03, using four of the nine decision words in `schemas/claim.yaml`:
+
+| ID | Word | Object |
+|---|---|---|
+| DEC-001 | REFRAME | H1 fails the relabeling test; the fraternity/companionship distinction survives |
+| DEC-002 | NARROW | H3 survives only as a conditional about the moral-reciprocity sense |
+| DEC-003 | REFRAME | HAFF v0.1 rewritten as v0.2 after BM-003 |
+| DEC-004 | NORMATIVE_CATEGORY | the classical Islamic route's terminus; AI APPLICATION not reached |
+| DEC-005 | KEEP | the narrowed concept kept, conditional on PRP-002 |
+| DEC-006 | REFRAME | route (d) reclassified from candidate 'illah to form-precedent |
+
+No decision in this file is a claim that the research is settled: DEC-005 is explicitly conditional on an untested proposition, and the theory gate remains unpassed (see THY-001 v0.2).
+
 ## DEC-001 — REFRAME (worked example, 2026-12-03)
 
 - **Decision:** REFRAME
