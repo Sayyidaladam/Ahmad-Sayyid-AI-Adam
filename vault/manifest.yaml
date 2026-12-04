@@ -3,11 +3,20 @@ version: 9.0
 focus: human-AI fraternity
 philosophical_horizon: Ukhuwah Dzakaiyah
 candidate_framework: HAFF
-state: CONCEPTS
-current_mode: CONCEPT
+state: PASSAGES
+current_mode: PASSAGE
 last_updated: 2026-12-03
 public_lab: https://sayyidaladam.github.io/Ahmad-Sayyid-AI-Adam/
 notes: >
+  Update 2026-12-03 (VER-022): route (d) attempted and decided (DEC-006,
+  REFRAME to form-precedent); source and passage cards formalized for the
+  active research line (SRC-001..009 in vault/sources.md, PSG-001..010 in
+  vault/passages.md, all from the verified dossier material), so the state
+  advances CONCEPTS -> PASSAGES for that line. Scope note: the cards cover
+  the Islamic-reconstruction line that produced CLM-001..004 and
+  DEC-002..006; other lines' sources are not yet carded, and CLAIMS-state
+  work (a full claim graph) remains ahead. P1/P2 study design recorded in
+  research/p1p2-study-design.md (design only, not run).
   State advanced QUESTION -> CONCEPTS on 2026-12-03: the worked example in
   examples/example-research.md was recorded into the vault (CPT-001, DEC-001,
   UNC-001, H1-as-stated in rejected-hypotheses) and BM-001 was run and scored

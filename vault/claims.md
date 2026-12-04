@@ -22,3 +22,10 @@ Append filled `templates/claim-card.md` entries here, matching `schemas/claim.ya
 - **Text:** The project's own lens document records at least six uses of fraternity — metaphor, social role, normative relationship, functional relationship, moral relationship, metaphysical claim — so any blanket claim about "fraternity" must name which sense it governs.
 - **Status:** supported (internal document check, `UKHUWAH-DZAKAIYAH.md`, "Meanings of fraternity").
 - **Relations:** QUALIFIES CLM-001 and DEC-001.
+
+## CLM-004 — The tradition contains instituted bonds with fraternity-grade obligations (supported, textual)
+
+- **Text:** Classical Islam knows bonds carrying fraternity-grade obligations that are constituted by a deliberate act or a written covenant rather than by birth or shared faith alone: the mu'akhah between Muhajirun and Ansar (instituted by the Prophet; mutual support, initially inheritance) and the Sahifah of Medina (a covenant community "one ummah to the exclusion of others", with Jewish clans "a community with the believers" while keeping their religion).
+- **Status:** supported — texts checked online 2026-12-03 (Ibn Hisham's Sirah transmission; al-Bukhari from Ibn 'Abbas on the mu'akhah inheritance and its abrogation; Ibn Kathir, al-Bidayah, for the Sahifah).
+- **Source IDs:** SRC-008 (Ibn Hisham, Sirah); SRC-002 (al-Bukhari); PSG-009, PSG-010.
+- **Relations:** SUPPORTS DEC-006's form-precedent reclassification; does NOT support AI APPLICATION (both precedents join agent parties — see UNC-003).

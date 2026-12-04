@@ -16,3 +16,10 @@ Append open uncertainties here, matching the uncertainty references in decision 
 
 - DEC-002's narrowing leans on CLM-002 (one-sided obligation). The standing objection is the indirect-duty problem: duties *regarding* an entity (do not be cruel to it, do not waste it) may be duties owed to oneself, to God, or to other humans — not duties *to* the entity. If that objection holds in full, the narrowed concept is an ethic of human conduct around AI, and calling it a *relationship* at all needs fresh argument.
 - Whether a one-sided normative category may still bear the name *ukhuwah* depends on the 'illah identification and typology check (`research/illah-ukhuwwah-dossier.md`, draft): on the classical candidate 'illahs mapped there (shared faith; shared human origin), AI does not share the 'illah, which routes the concept toward NORMATIVE_CATEGORY or SYNONYM rather than analogical extension.
+
+---
+
+## UNC-003 — Instituted bonds and a non-party object (opened 2026-12-03)
+
+- DEC-006 gives HAFF's normative category a classical form-genealogy (instituted bonds: mu'akhah, Sahifah), but in every precedent the instituted bond joins parties who can undertake obligations. Whether a community's instituted practice may coherently take the *ukhuwah* name when its object (AI) is not and cannot be a party to the institution — a bond with one side only — is not settled by the precedents and remains open.
+- A related empirical uncertainty: whether *instituted* framing (documented commitments, charters, sustained practice) produces stronger duty-salience than merely verbal fraternity framing is asserted by the precedent's shape, not by evidence; it is built into the P1/P2 study design (VER-022) as a testable contrast.

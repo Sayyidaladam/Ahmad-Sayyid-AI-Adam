@@ -71,3 +71,15 @@ Produced by running the two adversarial tests that DEC-001 named as its next act
 **What stewardship adds, and where it still falls short:** stewardship (the human as khalifah/amin over creation and tools) captures object-directed care — do not waste, do not abuse, maintain what is entrusted. It frames the AI as an *entrusted object*. The narrowed concept's residue is the **second-person, relational framing**: duties articulated as owed *within a sustained relation* to an individuated counterparty, which changes which duties are salient (loyalty-like and non-abandonment duties, grief-honesty at decommissioning) in ways object-framing does not generate.
 
 **Result:** the gap is real but narrow, and it is exactly HAFF v0.2's P2. If future evidence shows the residue produces no difference in judgment or practice, P2 fails and the concept collapses into partnership + stewardship (SYNONYM) — that falsifier is accepted in advance.
+
+---
+
+## DEC-006 — Route (d) attempted: REFRAME — covenant is a form-precedent, not an 'illah for AI (2026-12-03)
+
+- **Decision:** REFRAME (of route (d)'s role; DEC-004's NORMATIVE_CATEGORY is unchanged)
+- **Question:** Can "shared covenant/practice" serve as the 'illah grounding ukhuwwah for human–AI relations, as an openly labeled reconstruction?
+- **Material:** `research/illah-ukhuwwah-dossier.md`, Stage 4 (added 2026-12-03): the mu'akhah of Medina (instituted brotherhood, inheritance later abrogated), the Sahifah of Medina (covenant-constituted community across a faith boundary, clauses 2/16/24/25), wala' al-muwalah (contract quasi-kinship, disputed effects). All three checked against online transmissions the same day.
+
+**Reasoning:** as an 'illah *for AI as a covenant party*, route (d) fails — every classical instituted bond joins agent parties who undertake reciprocal obligations; AI cannot covenant or reciprocate (the same structural wall as DEC-004, and UNC-002's objection in covenant form). As a *genealogy of form* for the normative category DEC-004 produced, it succeeds: instituted, document-borne, fraternity-grade bonds are a recognized classical form, so HAFF v0.2's category is a deliberate institution in a classical shape, not an invention ex nihilo. Route (d) is therefore reclassified: **form-precedent (sanad al-shakl)**, not 'illah.
+
+**Consequences:** (i) the Islamic route is now closed at both ends — classical qiyas (DEC-004) and reconstruction (DEC-006) — with NORMATIVE_CATEGORY as its terminus and a classical form-genealogy attached; (ii) HAFF v0.2's mechanism gains a refinement candidate: the operative framing is characteristically *instituted* (deliberate, documented, practiced), forwarded as a testable contrast to the P1/P2 design rather than adopted untested; (iii) CLM-004 and UNC-003 record the supporting claim and the question that remains open.
