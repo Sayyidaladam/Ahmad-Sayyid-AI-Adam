@@ -258,3 +258,13 @@ VER-013 through VER-015 came from applying `core/adversarial-development.md` to 
   - Lab: stage displays advance to stage 7 of 13 (CONTROVERSIES) in all three languages and the static layer (hero chip, dashboard card, Section 4 intro, 13-stage pipe, citation box, vault-summary JSON state).
 - REASON: CONTROVERSIES was the next canonical state; its material (UNC-001..003, ASM-001, CLM-001 vs CLM-002) was already recorded but not yet carded as controversies.
 - IMPLICATIONS: none for the disputes themselves — CTR-001/002/003 remain open, and HAFF's v0.2 formulation remains the project's way of advancing without needing them settled.
+
+## VER-030 — MECHANISMS state: HAFF's mechanism carded (MEC-001)
+- OLD_VERSION: 9.0 / NEW_VERSION: 9.0 (formalization only — the mechanism is stated, not tested)
+- CHANGES:
+  - `vault/mechanisms.md` NEW: MEC-001 cards the mechanism recorded on THY-001 — relational framing → duty salience — with its three components (framing act, salience shift, conduct output), its governor (the reciprocity ceiling, C2), its boundary (sustained individuated relations only; human-side effects only), the DEC-006 instituted-framing refinement recorded as a candidate and explicitly NOT adopted untested, the competing mechanism (ordinary anthropomorphism + general tech ethics), and what would support or break it (the P1/P2 design's arms and falsifier).
+  - `vault/manifest.yaml`: state advances CONTROVERSIES -> MECHANISMS, with a note naming PROPOSITIONS as the next stage.
+  - `vault/claim-graph.md`: MEC-001 added to the node registry.
+  - Lab: stage displays advance to stage 8 of 13 (MECHANISMS) in all three languages and the static layer.
+- REASON: MECHANISMS was the next canonical state; its material was already stated on the THY-001 card but not carded as a mechanism.
+- IMPLICATIONS: the causal claim at HAFF's center is now a separately inspectable card; its status remains "stated, untested", and P1 remains the proposition that carries it.
