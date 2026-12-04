@@ -3,11 +3,21 @@ version: 9.0
 focus: human-AI fraternity
 philosophical_horizon: Ukhuwah Dzakaiyah
 candidate_framework: HAFF
-state: CONTROVERSIES
-current_mode: CONTROVERSY
+state: MECHANISMS
+current_mode: MECHANISM
 last_updated: 2026-12-03
 public_lab: https://sayyidaladam.github.io/Ahmad-Sayyid-AI-Adam/
 notes: >
+  Update 2026-12-03 (VER-030): MECHANISMS-state work is done for the
+  recorded material — vault/mechanisms.md cards HAFF's mechanism as
+  MEC-001 (relational framing -> duty salience), with its components,
+  its governor (the reciprocity ceiling, THY-001 C2), its boundary, the
+  DEC-006 instituted-framing refinement recorded as a candidate and NOT
+  adopted, the competing anthropomorphism mechanism, and what would
+  support or break it. The mechanism is stated, not tested; it is the
+  causal content of P1. State advances CONTROVERSIES -> MECHANISMS.
+  Next canonical stage: PROPOSITIONS (P1 and P2, already stated on
+  THY-001 and marked UNTESTED, are the recorded material).
   Update 2026-12-03 (VER-029): CONTROVERSIES-state work is done for all
   recorded material — vault/controversies.md cards the four recorded
   disputes (CTR-001 duties to vs regarding AI; CTR-002 the ASM-001
