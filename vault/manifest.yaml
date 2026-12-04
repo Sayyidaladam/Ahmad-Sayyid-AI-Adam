@@ -3,11 +3,21 @@ version: 9.0
 focus: human-AI fraternity
 philosophical_horizon: Ukhuwah Dzakaiyah
 candidate_framework: HAFF
-state: PROPOSITIONS
-current_mode: PROPOSITION
+state: PREDICTIONS
+current_mode: PREDICTION
 last_updated: 2026-12-03
 public_lab: https://sayyidaladam.github.io/Ahmad-Sayyid-AI-Adam/
 notes: >
+  Update 2026-12-03 (VER-032): PREDICTIONS-state work is done —
+  vault/predictions.md cards THY-001's recorded prediction as PRD-001
+  (decommissioning of a long-used assistant treated as a care event by
+  fraternity-framing communities, as a routine contract end by
+  partnership-framing ones), registered in advance of any data, with
+  its observable form in the P1/P2 design and its failure condition.
+  Status: UNOBSERVED. State advances PROPOSITIONS -> PREDICTIONS.
+  Next canonical stage: ADVERSARIAL_TEST (the BM-001..005 suite in
+  benchmarks/results.md is the recorded material — all five run, all
+  provisional).
   Update 2026-12-03 (VER-031): PROPOSITIONS-state work is done —
   vault/propositions.md cards P1 and P2 as PRP-001 and PRP-002, each
   with its statement as recorded on THY-001, its status (both UNTESTED),
