@@ -49,3 +49,9 @@ Source cards for the project's active research line (the Islamic reconstruction 
 
 - **Passage used:** transmission of the Sahifah and the mu'akhah chapter (vol. 3, events of 1 AH).
 - **Access/verification:** checked 2026-12-03 (Wikisource, al-Sa'adah ed.).
+
+## SRC-010 — UKHUWAH-DZAKAIYAH.md (the project's own research-lens document)
+
+- **What it is:** the project's founding lens document (repo root): the central question, the dimensions to investigate, the six recorded meanings of fraternity, and the Islamic-discipline requirements (typology check and 'illah identification before any new category is proposed).
+- **Used for:** CLM-001 (Source IDs — the six meanings), CLM-003 (the six-meanings check itself is an internal document check against this file).
+- **Access/verification:** repo root, versioned in git; carded 2026-12-03 (VER-027). Internal project document — its authority is definitional for the project, not evidentiary for classical claims.

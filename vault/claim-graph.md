@@ -10,7 +10,7 @@ The project's claim graph, formalized over **all** cards recorded in the vault t
 |---|---|---|---|---|
 | CPT-001 | concept | companionship: sustained mutual presence/support, no required normative obligation | candidate | vault/concepts.md |
 | H1 | hypothesis | fraternity is merely companionship relabeled | **rejected** (relabeling test) | vault/rejected-hypotheses.md |
-| H2 | hypothesis | fraternity captures normative obligations companionship does not | supported-in-part via DEC-001; **not separately carded** (gap) | examples/example-research.md |
+| H2 | hypothesis | fraternity captures normative obligations companionship does not | supported-in-part via DEC-001; carded VER-027 | vault/hypotheses.md |
 | ASM-001 | premise (extracted) | obligation-bearing relations require two moral agents | disputed (by CLM-002) | extracted from CLM-001, vault/claims.md |
 | CLM-001 | claim | H3: fraternity requires mutual moral agency, so it cannot currently apply to AI | contested — narrowed by DEC-002 | vault/claims.md |
 | CLM-002 | claim | obligation can be one-sided (future generations, the dead, animals) | candidate; objected to in UNC-002 | vault/claims.md |
@@ -27,7 +27,7 @@ The project's claim graph, formalized over **all** cards recorded in the vault t
 | UNC-002 | uncertainty | duties *to* vs *regarding* a non-agent; the name "ukhuwah" | open | vault/uncertainties.md |
 | UNC-003 | uncertainty | instituted bonds whose object cannot be a party; instituted vs verbal framing | open | vault/uncertainties.md |
 | EVD-001 | evidence | users report companionship-like value from AI interaction (self-report) | carded in VER-025 | vault/evidence.md |
-| SRC-001..009 | sources | Qur'an; Bukhari; Muslim; Raghib; Tabari; Ibn Kathir (Tafsir); Razi; Ibn Hisham; Ibn Kathir (al-Bidayah) | verified online 2026-12-03 | vault/sources.md |
+| SRC-001..010 | sources | Qur'an; Bukhari; Muslim; Raghib; Tabari; Ibn Kathir (Tafsir); Razi; Ibn Hisham; Ibn Kathir (al-Bidayah); the project's lens document | SRC-001..009 verified online 2026-12-03; SRC-010 internal | vault/sources.md |
 | PSG-001..010 | passages | Q 49:10; 3:103; 9:11; 59:10; 49:13; 17:27; Raghib on أخ; Razi on 49:10; Sahifah; mu'akhah | verified online 2026-12-03 | vault/passages.md |
 
 ## Edges
@@ -70,6 +70,8 @@ The project's claim graph, formalized over **all** cards recorded in the vault t
 | 34 | PSG-008 | DEPENDS_ON | SRC-007 | passages.md |
 | 35 | PSG-009 | DEPENDS_ON | SRC-008, SRC-009 | passages.md |
 | 36 | PSG-010 | DEPENDS_ON | SRC-008, SRC-002 | passages.md |
+| 37 | CLM-001 | DEPENDS_ON | SRC-010 | claims.md, CLM-001 Source IDs |
+| 38 | CLM-003 | DEPENDS_ON | SRC-010 | claims.md, CLM-003 Status (internal document check) |
 
 **Candidate edge (recorded, not adopted):** DEC-006 → REFINES → THY-001's mechanism ("the operative framing is characteristically *instituted*") — forwarded by DEC-006 as a testable contrast inside the P1/P2 design, explicitly *not* adopted untested; it enters the graph as an edge only if the study or a later decision adopts it.
 
@@ -105,7 +107,9 @@ All benchmark scores remain **provisional** (single, self-assessed runs — `ben
 ## Gaps this formalization exposes
 
 - **H2 has no vault card.** It lives only in `examples/example-research.md`, yet CPT-001's objection and DEC-001's outcome both turn on it. A hypothesis card is owed.
+  - *Closed 2026-12-03 (VER-027): H2 is carded in `vault/hypotheses.md`, with its scope limit stated (concept comparison only; the AI-directed extension remains disputed via ASM-001/UNC-002).*
 - **UKHUWAH-DZAKAIYAH.md is an uncarded source** for CLM-001 and CLM-003 (the project's own lens document). An SRC card is owed if the graph is to be fully source-backed.
+  - *Closed 2026-12-03 (VER-027): carded as SRC-010 in `vault/sources.md`; edges 37–38 record the grounding; CLM-001/CLM-003 source references updated to the SRC-010 ID.*
 - **EVD-001 was uncarded until this version** — now recorded in `vault/evidence.md` per `schemas/evidence.yaml`.
 - **EVIDENCE-state work remains ahead:** passage→claim grounding is recorded here as DEPENDS_ON edges, but per-passage evidence cards (with the three confidence levels separated) have not been written; that is the next state's work, not this one's.
 - Two stale lines were corrected by dated addenda in this version (prior text preserved, per `core/versioning.md`): CPT-001's "H3 untested" and UNC-001's "H3 is untested" — H3 was tested in DEC-002, and the 'illah question was decided in DEC-004/DEC-006.

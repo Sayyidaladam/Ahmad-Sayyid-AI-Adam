@@ -8,7 +8,7 @@ Append filled `templates/claim-card.md` entries here, matching `schemas/claim.ya
 
 - **Text:** Fraternity requires mutual moral agency, and therefore cannot currently apply to AI.
 - **Status:** contested — tested 2026-12-03, survives only in narrowed conditional form (see DEC-002).
-- **Source IDs:** UKHUWAH-DZAKAIYAH.md (six meanings of fraternity); CPT-001 (fraternity's normative load vs. companionship).
+- **Source IDs:** SRC-010 (UKHUWAH-DZAKAIYAH.md — six meanings of fraternity); CPT-001 (fraternity's normative load vs. companionship).
 - **Relations:** DEPENDS_ON the premise that obligation-bearing relations require two moral agents; CHALLENGED by CLM-002.
 
 ## CLM-002 — Obligation can be one-sided (candidate)
@@ -20,7 +20,7 @@ Append filled `templates/claim-card.md` entries here, matching `schemas/claim.ya
 ## CLM-003 — "Fraternity" in this project is polysemous (supported, internal)
 
 - **Text:** The project's own lens document records at least six uses of fraternity — metaphor, social role, normative relationship, functional relationship, moral relationship, metaphysical claim — so any blanket claim about "fraternity" must name which sense it governs.
-- **Status:** supported (internal document check, `UKHUWAH-DZAKAIYAH.md`, "Meanings of fraternity").
+- **Status:** supported (internal document check, SRC-010 `UKHUWAH-DZAKAIYAH.md`, "Meanings of fraternity").
 - **Relations:** QUALIFIES CLM-001 and DEC-001.
 
 ## CLM-004 — The tradition contains instituted bonds with fraternity-grade obligations (supported, textual)

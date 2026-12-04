@@ -8,6 +8,12 @@ current_mode: CLAIM
 last_updated: 2026-12-03
 public_lab: https://sayyidaladam.github.io/Ahmad-Sayyid-AI-Adam/
 notes: >
+  Update 2026-12-03 (VER-027): the two carding gaps named in VER-025 are
+  closed — H2 is carded in vault/hypotheses.md (supported-in-part, scope
+  limit stated) and the lens document is carded as SRC-010 in
+  vault/sources.md; the claim graph gains edges 37-38 (CLM-001 and
+  CLM-003 DEPENDS_ON SRC-010) and dated gap closures. State stays CLAIMS;
+  EVIDENCE-state work remains ahead.
   Update 2026-12-03 (VER-025): the full claim graph is formalized in
   vault/claim-graph.md — every recorded card (CPT-001, H1, CLM-001..004,
   THY-001, DEC-001..006, UNC-001..003, EVD-001, SRC-001..009, PSG-001..010)
