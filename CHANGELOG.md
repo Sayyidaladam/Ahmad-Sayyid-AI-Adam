@@ -248,3 +248,13 @@ VER-013 through VER-015 came from applying `core/adversarial-development.md` to 
   - Lab accuracy fix carried along: SRC-010 (the project's internal lens document) no longer wears the "TERVERIFIKASI DARING / verified online" badge — it carries a "DOKUMEN INTERNAL / INTERNAL DOCUMENT" label instead, and the sources subtitle in all three languages now distinguishes the online-checked classical sources from the one internal card.
 - REASON: EVIDENCE was the next canonical state named by the VER-025/027 notes; the owner asked for the lab's unfinished work to be carried through automatically.
 - IMPLICATIONS: passage→claim grounding is now backed by explicit evidence cards; nothing about the research outcomes changes — HAFF remains a v0.2 candidate with P1/P2 untested, and the low inference levels are the formal record of why.
+
+## VER-029 — CONTROVERSIES state: the live disputes carded (CTR-001..004)
+- OLD_VERSION: 9.0 / NEW_VERSION: 9.0 (formalization only — no dispute is resolved by being carded)
+- CHANGES:
+  - `vault/controversies.md` NEW: four controversy cards built entirely from already-recorded material — CTR-001 duties *to* vs *regarding* AI (the Kantian indirect-duty objection vs CLM-002); CTR-002 the ASM-001 premise (obligation-bearing relations and two moral agents); CTR-003 whether an instituted bond may bear the ukhuwwah name when its object cannot be a party (UNC-003); CTR-004 the "mutual half" question (UNC-001), recorded as **dissolved by DEC-002's narrowing, not resolved**. Each card states both sides, the current status, and what would settle it.
+  - `vault/manifest.yaml`: state advances EVIDENCE -> CONTROVERSIES, with a note naming MECHANISMS as the next stage.
+  - `vault/claim-graph.md`: CTR-001..004 added to the node registry.
+  - Lab: stage displays advance to stage 7 of 13 (CONTROVERSIES) in all three languages and the static layer (hero chip, dashboard card, Section 4 intro, 13-stage pipe, citation box, vault-summary JSON state).
+- REASON: CONTROVERSIES was the next canonical state; its material (UNC-001..003, ASM-001, CLM-001 vs CLM-002) was already recorded but not yet carded as controversies.
+- IMPLICATIONS: none for the disputes themselves — CTR-001/002/003 remain open, and HAFF's v0.2 formulation remains the project's way of advancing without needing them settled.
