@@ -21,7 +21,10 @@ jobs:
       - name: Extract skill package
         run: |
           set -e
-          test -f "Ahmad-Sayyid-AI-Adam.zip"
+          if [ ! -f "Ahmad-Sayyid-AI-Adam.zip" ]; then
+            echo "No Ahmad-Sayyid-AI-Adam.zip in this push — nothing to extract, skipping."
+            exit 0
+          fi
 
           rm -rf .skill-extract
           mkdir .skill-extract
