@@ -337,3 +337,10 @@ VER-013 through VER-015 came from applying `core/adversarial-development.md` to 
 - IMPLICATIONS: HAFF remains a candidate framework, the theory gate remains unpassed, and P1/P2 remain untested. Framing efficacy can no longer be read as proof of normative validity or AI status.
 - UNRESOLVED_QUESTIONS: CTR-001, CTR-002, CTR-003, and UNC-004, including naming, maqasid in both directions, commercial capture, and independent review.
 - CHANGES: audit report added; DEC-007 recorded; HAFF v0.3 appended; CPT-002 and CPT-003 carded; UNC-004 opened; P1/P2 design amendment added; ID schema aligned with vault usage; manifest current_mode corrected to DEVELOPMENT; validator expanded.
+
+## VER-038 — Public lab synchronized to HAFF v0.3 with three-track explorer
+- OLD_VERSION: HAFF 0.3 / NEW_VERSION: HAFF 0.3 (presentation only)
+- CHANGES: `docs/index.html` current-state surfaces updated from HAFF v0.2 to v0.3 in Indonesian, English, and Arabic; DEC-007 added to the research record and decision timeline; an interactive explorer added for the normative, empirical, and genealogical tracks, each showing its core question, current status, falsifier, and what it does not prove. Historical v0.1 to v0.2 records remain unchanged.
+- REASON: the public lab lagged the vault after DEC-007 and still presented standing as the current residue.
+- IMPLICATIONS: no research claim changed. HAFF remains a candidate framework, the theory gate remains unpassed, and P1/P2 remain untested.
+- UNRESOLVED_QUESTIONS: CTR-001, CTR-002, CTR-003, and UNC-004 remain open.
