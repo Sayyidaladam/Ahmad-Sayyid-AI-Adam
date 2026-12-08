@@ -1,17 +1,19 @@
 ids:
   source: SRC
-  passage: PASS
+  passage: PSG
   claim: CLM
   evidence: EVD
   interpretation: INT
   inference: INF
   concept: CPT
-  mechanism: MECH
-  proposition: PROP
-  prediction: PRED
+  mechanism: MEC
+  proposition: PRP
+  prediction: PRD
   theory: THY
   decision: DEC
-  test: ST
+  test: AT
   uncertainty: UNC
   benchmark: BM
+  controversy: CTR
+  output: OUT
   version_change: VER

@@ -15,6 +15,8 @@ It does not assume that AI is human, conscious, sentient, morally equivalent to 
 
 A failed hypothesis is a useful research result.
 
+Separate normative claims about human obligations, empirical claims about framing effects, and genealogical claims about Islamic precedent. Success or failure in one track does not prove another track. Do not use standing language about AI unless it is explicitly defined as procedural standing in human governance, because DEC-003 forbids language that presupposes AI patiency.
+
 ## Conceptual stack
 - **Ukhuwah Dzakaiyah**: philosophical/ethical vision concerning fraternity between humans and AI.
 - **Human-AI Fraternity**: the general research problem.

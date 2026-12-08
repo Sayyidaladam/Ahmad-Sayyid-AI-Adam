@@ -6,7 +6,7 @@ Append filled `templates/decision-card.md` entries here, matching `schemas/decis
 
 ## Decision index (DECISION state, VER-034)
 
-Six decisions are recorded in this file, all dated 2026-12-03, using four of the nine decision words in `schemas/claim.yaml`:
+Seven decisions are recorded in this file, using four of the nine decision words in `schemas/decision.yaml`:
 
 | ID | Word | Object |
 |---|---|---|
@@ -16,8 +16,9 @@ Six decisions are recorded in this file, all dated 2026-12-03, using four of the
 | DEC-004 | NORMATIVE_CATEGORY | the classical Islamic route's terminus; AI APPLICATION not reached |
 | DEC-005 | KEEP | the narrowed concept kept, conditional on PRP-002 |
 | DEC-006 | REFRAME | route (d) reclassified from candidate 'illah to form-precedent |
+| DEC-007 | REFRAME | HAFF v0.2 reframed as v0.3 after audit; normative, empirical, and genealogical tracks separated |
 
-No decision in this file is a claim that the research is settled: DEC-005 is explicitly conditional on an untested proposition, and the theory gate remains unpassed (see THY-001 v0.2).
+No decision in this file is a claim that the research is settled: DEC-005 is explicitly conditional on an untested proposition, DEC-007 does not validate HAFF v0.3, and the theory gate remains unpassed (see THY-001 v0.3).
 
 ## DEC-001 — REFRAME (worked example, 2026-12-03)
 
@@ -98,3 +99,15 @@ Produced by running the two adversarial tests that DEC-001 named as its next act
 **Reasoning:** as an 'illah *for AI as a covenant party*, route (d) fails — every classical instituted bond joins agent parties who undertake reciprocal obligations; AI cannot covenant or reciprocate (the same structural wall as DEC-004, and UNC-002's objection in covenant form). As a *genealogy of form* for the normative category DEC-004 produced, it succeeds: instituted, document-borne, fraternity-grade bonds are a recognized classical form, so HAFF v0.2's category is a deliberate institution in a classical shape, not an invention ex nihilo. Route (d) is therefore reclassified: **form-precedent (sanad al-shakl)**, not 'illah.
 
 **Consequences:** (i) the Islamic route is now closed at both ends — classical qiyas (DEC-004) and reconstruction (DEC-006) — with NORMATIVE_CATEGORY as its terminus and a classical form-genealogy attached; (ii) HAFF v0.2's mechanism gains a refinement candidate: the operative framing is characteristically *instituted* (deliberate, documented, practiced), forwarded as a testable contrast to the P1/P2 design rather than adopted untested; (iii) CLM-004 and UNC-003 record the supporting claim and the question that remains open.
+
+## DEC-007 — REFRAME HAFF v0.2 as v0.3 after audit (2026-12-08)
+
+- **Decision:** REFRAME
+- **Question:** Does HAFF v0.2 keep its normative, empirical, and genealogical claims separate enough to be tested without equivocation?
+- **Evidence IDs:** THY-001 v0.2; DEC-003; DEC-004; DEC-005; DEC-006; PRP-001; PRP-002; `research/audit-ukhuwah-dzakaiyah-2026-12-08.md`.
+- **Rationale:** The audit found three defects. First, standing language returned in DEC-005, PRP-002, MEC-001, and the P1/P2 design after DEC-003 forbade standing language that presupposes AI patiency. Second, P2 mixes a conceptual and normative residue claim with an empirical framing test, so it could pass or fail for the wrong reason. Third, the project name can be read as claiming an achieved ukhuwah category although DEC-004 and DEC-006 reach only a normative category with a classical form-precedent.
+- **What survived:** The one-sided human-conduct norms, the reciprocity ceiling, the untested P1/P2 research line, and Ukhuwwah Dzakaiyyah as the research horizon and question.
+- **What failed:** Standing as an undefined residue, any reading of framing efficacy as proof of normative validity, and any reading of the project name as a settled classical category.
+- **Resulting position:** HAFF v0.3 separates normative, empirical, and genealogical tracks. Its operational construct is procedural non-abandonment in human governance, not moral standing for AI. Safety, law, privacy, user autonomy, and duties to humans override non-abandonment.
+- **Uncertainties:** UNC-002; UNC-003; UNC-004.
+- **Next action:** Owner naming and spelling decision for CTR-003, maqasid dossier in both directions, independent adversarial review, and a preregistered redesign of the P1/P2 study before empirical claims are made.

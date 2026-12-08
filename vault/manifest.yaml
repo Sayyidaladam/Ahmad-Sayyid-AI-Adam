@@ -4,10 +4,18 @@ focus: human-AI fraternity
 philosophical_horizon: Ukhuwah Dzakaiyah
 candidate_framework: HAFF
 state: VERSIONED_OUTPUT
-current_mode: VERSIONED_OUTPUT
-last_updated: 2026-12-03
+current_mode: DEVELOPMENT
+last_updated: 2026-12-08
 public_lab: https://sayyidaladam.github.io/Ahmad-Sayyid-AI-Adam/
 notes: >
+  Update 2026-12-08 (VER-037): DEC-007 REFRAME — HAFF v0.2 reframed as
+  v0.3 after audit. Normative, empirical, and genealogical tracks are
+  separated; standing is replaced by procedural non-abandonment in human
+  governance; CPT-002 and CPT-003 card the new constructs; UNC-004 records
+  naming, maqasid, and commercial-capture uncertainties. HAFF v0.3 remains
+  a candidate framework, the theory gate remains unpassed, and P1/P2 remain
+  untested. State remains VERSIONED_OUTPUT for the recorded line, while
+  current_mode is DEVELOPMENT for the next work.
   Update 2026-12-03 (VER-035): VERSIONED_OUTPUT — the recorded line has
   now passed through all thirteen canonical states. vault/outputs.md
   indexes the versioned outputs (OUT-001 HAFF v0.1 -> v0.2; OUT-002 the

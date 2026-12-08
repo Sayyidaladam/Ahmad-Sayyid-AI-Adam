@@ -23,6 +23,15 @@ REQUIRED_FILES = [
     "vault/manifest.yaml", "vault/README.md", "vault/concepts.md",
     "vault/claims.md", "vault/theories.md", "vault/decisions.md",
     "vault/rejected-hypotheses.md", "vault/uncertainties.md",
+    "vault/sources.md", "vault/passages.md", "vault/evidence.md",
+    "vault/controversies.md", "vault/mechanisms.md",
+    "vault/propositions.md", "vault/predictions.md",
+    "vault/adversarial-tests.md", "vault/outputs.md",
+    "vault/claim-graph.md", "vault/hypotheses.md",
+    "research/illah-ukhuwwah-dossier.md",
+    "research/p1p2-study-design.md",
+    "research/audit-ukhuwah-dzakaiyah-2026-12-08.md",
+    "benchmarks/results.md", "scripts/check_lab_consistency.py",
     "examples/example-research.md",
     "benchmarks/README.md", "benchmarks/benchmark-suite.yaml", "benchmarks/rubric.md",
 ]
@@ -79,8 +88,43 @@ def check_decision_vocabulary():
     return ok
 
 
+def check_manifest_mode():
+    """current_mode must be a mode in schemas/taxonomies.yaml, not a state."""
+    import re
+    manifest = (ROOT / "vault" / "manifest.yaml").read_text()
+    match = re.search(r"^current_mode:\s*(\S+)\s*$", manifest, flags=re.M)
+    allowed = {
+        "CONCEPT", "RESEARCH", "THEORY", "ADVERSARIAL",
+        "ISLAMIC_RECONSTRUCTION", "DEVELOPMENT",
+    }
+    if not match or match.group(1) not in allowed:
+        print("INVALID current_mode in vault/manifest.yaml")
+        return False
+    return True
+
+
+def check_id_prefixes():
+    """ID prefixes in schemas/ids.yaml must match the vault's actual usage."""
+    text = (ROOT / "schemas" / "ids.yaml").read_text()
+    expected = {
+        "passage": "PSG", "mechanism": "MEC", "proposition": "PRP",
+        "prediction": "PRD", "test": "AT", "controversy": "CTR",
+        "output": "OUT",
+    }
+    ok = True
+    for key, prefix in expected.items():
+        if f"{key}: {prefix}" not in text:
+            print(f"ID PREFIX drift in schemas/ids.yaml: {key} should be {prefix}")
+            ok = False
+    return ok
+
+
 if __name__ == "__main__":
-    results = [check_files_exist(), check_yaml_syntax(), check_decision_vocabulary()]
+    results = [
+        check_files_exist(), check_yaml_syntax(),
+        check_decision_vocabulary(), check_manifest_mode(),
+        check_id_prefixes(),
+    ]
     if not all(results):
         sys.exit(1)
     print("Project structure, YAML syntax, and decision vocabulary: OK")

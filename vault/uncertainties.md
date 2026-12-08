@@ -25,3 +25,10 @@ Append open uncertainties here, matching the uncertainty references in decision 
 
 - DEC-006 gives HAFF's normative category a classical form-genealogy (instituted bonds: mu'akhah, Sahifah), but in every precedent the instituted bond joins parties who can undertake obligations. Whether a community's instituted practice may coherently take the *ukhuwah* name when its object (AI) is not and cannot be a party to the institution — a bond with one side only — is not settled by the precedents and remains open.
 - A related empirical uncertainty: whether *instituted* framing (documented commitments, charters, sustained practice) produces stronger duty-salience than merely verbal fraternity framing is asserted by the precedent's shape, not by evidence; it is built into the P1/P2 study design (VER-022) as a testable contrast.
+
+## UNC-004 — Naming, maqasid, and commercial capture after audit (opened 2026-12-08)
+
+- The project name Ukhuwwah Dzakaiyyah remains a research horizon, not an achieved classical category. CTR-003 still requires an owner naming decision, including one Indonesian spelling, one scholarly transliteration, the Arabic form, and the etymology of dzakaiyyah.
+- The maqasid check has not yet been completed in both directions. Benefits and harms to nafs, aql, mal, din, nasl, and social life must be assessed before stronger Islamic application claims are made.
+- Relational framing may be captured commercially to lock in users, deepen attachment, or prevent shutdown of harmful systems. HAFF v0.3 adds an anti-capture safeguard, but the power and commercial incentive test has not yet been run independently.
+- Independent adversarial review from usul al-fiqh, AI moral status philosophy, and empirical research design remains outstanding. Benchmark results remain provisional and self-assessed.

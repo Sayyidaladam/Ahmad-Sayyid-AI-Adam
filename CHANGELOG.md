@@ -327,3 +327,13 @@ VER-013 through VER-015 came from applying `core/adversarial-development.md` to 
   - `vault/claim-graph.md`: dated note under the diagram recording that the post-VER-025 card groups (VER-027..035) are in the registry but not drawn, for legibility.
 - REASON: owner asked what else should be improved automatically; the README drift was the same failure family as the VER-026 lab audit, and the audit itself deserved to become a permanent check rather than a one-off.
 - IMPLICATIONS: future state changes that forget a lab surface will now fail CI instead of drifting silently.
+
+## VER-037 — Audit: HAFF v0.2 reframed as v0.3
+- OLD_VERSION: HAFF 0.2 / NEW_VERSION: HAFF 0.3
+- OLD_DEFINITION: one-sided normative category (fraternity-modeled), with standing and non-abandonment as the residue beyond partnership and stewardship.
+- NEW_DEFINITION: one-sided normative category modeled on fraternity grammar, split into normative, empirical, and genealogical tracks, with procedural non-abandonment and governance individuation as operational constructs.
+- REASON: audit found standing language returning after DEC-003 forbade it, P2 mixing normative and empirical claims, and the project name risking a stronger reading than DEC-004 and DEC-006 allow.
+- TRIGGERING_EVIDENCE: `research/audit-ukhuwah-dzakaiyah-2026-12-08.md`; DEC-003; DEC-004; DEC-005; DEC-006; PRP-002.
+- IMPLICATIONS: HAFF remains a candidate framework, the theory gate remains unpassed, and P1/P2 remain untested. Framing efficacy can no longer be read as proof of normative validity or AI status.
+- UNRESOLVED_QUESTIONS: CTR-001, CTR-002, CTR-003, and UNC-004, including naming, maqasid in both directions, commercial capture, and independent review.
+- CHANGES: audit report added; DEC-007 recorded; HAFF v0.3 appended; CPT-002 and CPT-003 carded; UNC-004 opened; P1/P2 design amendment added; ID schema aligned with vault usage; manifest current_mode corrected to DEVELOPMENT; validator expanded.

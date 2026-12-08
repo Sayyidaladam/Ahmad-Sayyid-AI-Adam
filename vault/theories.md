@@ -56,3 +56,36 @@ Append filled `templates/theory-card.md` entries here, matching `schemas/theory.
 **Adversarial findings:** BM-003 counter-arguments recorded in DEC-003; BM-004 outcome (DEC-004) fixes the framework's Islamic-side status as NORMATIVE_CATEGORY unless route (d) of the 'illah dossier is later attempted as labeled reconstruction; BM-005 (DEC-005) names the residual gap the framework exists to cover.
 
 **Decision:** KEEP as a candidate framework at version 0.2. Theory gate: components are now all *stated* in a recorded version, but none is yet *validated* — the gate is therefore still NOT passed, and HAFF may not be called a theory.
+
+## THY-001 — HAFF, version 0.3 (2026-12-08, current; supersedes 0.2)
+
+- **ID:** THY-001
+- **Name:** HAFF — Human-AI Fraternity Framework
+- **Version:** 0.3
+
+**Definition:** A one-sided normative category modeled on fraternity grammar and instituted by humans to govern human and institutional conduct in sustained relations with individuated AI systems. It does not state that AI is a sibling, person, moral agent, or recipient of duties in the classical sense.
+
+**Three tracks, assessed separately:**
+
+1. **Normative track:** whether procedural non-abandonment and protection of dependent users add obligations not fully captured by partnership and stewardship.
+2. **Empirical track:** whether fraternity or instituted framing changes human judgment and practice. P1 and the empirical residue claim remain UNTESTED.
+3. **Genealogical track:** whether instituted bonds have an honest classical form-precedent. DEC-004 and DEC-006 limit this to form-precedent, not a shared 'illah.
+
+**Constructs:**
+
+- C1 · *Procedural non-abandonment* — ending a sustained AI relation requires adequate notice, honest explanation, migration or export where lawful, safe archive or deletion, and protection of dependent users. It is not a duty to maintain a system forever.
+- C2 · *Governance individuation* — a relation counts as individuated through continuity of context and memory, stable role, accountability record, real user dependence, and the cost of replacing its history. This is a governance criterion, not a claim of consciousness.
+- C3 · *Reciprocity ceiling* — an epistemic rule that claims may not rise above the reciprocity level their evidence supports. The moral level remains closed to current AI by default.
+- C4 · *Anti-capture safeguard* — relational norms may not be used to lock in users, prevent shutdown of harmful systems, or shift human and institutional duties onto AI.
+
+**Mechanism:** As MEC-001, but explicitly empirical and untested. Framing efficacy would support only the empirical track, never AI status or normative validity by itself.
+
+**Boundary:** Sustained relations with real history or dependence only. Safety, law, privacy, user autonomy, and duties to humans override non-abandonment. No rights, legal standing, or moral status for AI are claimed.
+
+**Propositions:** P1 and P2 remain UNTESTED. P2 is split into a normative residue claim, assessed conceptually, and an empirical residue claim, assessed by the redesigned study. Failure of the empirical claim does not by itself falsify the normative claim, and empirical success does not by itself prove it.
+
+**Rival explanation:** Ordinary anthropomorphism, kinship priming, moral identity, attachment, sunk cost, demand characteristics, and general technology ethics.
+
+**Falsifier:** For the normative track, a worked reduction showing partnership, stewardship, consumer protection, and professional duties already generate every HAFF duty without residue. For the empirical track, the preregistered comparison specified in the P1/P2 design amendment.
+
+**Decision:** REFRAME from v0.2 by DEC-007. Theory gate remains NOT passed. HAFF v0.3 is a candidate framework, not a theory.

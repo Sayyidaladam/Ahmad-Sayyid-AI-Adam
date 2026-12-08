@@ -49,3 +49,16 @@ Semi-structured interviews (n ≈ 12–15) with long-term users facing a real de
 - P1 supported → THY-001's mechanism gains its first empirical support; theory-gate requirement "propositions tested" partially met.
 - P2 supported → DEC-005's KEEP is vindicated with evidence; P2 fails → DEC-005 is revisited and SYNONYM recorded.
 - Institution contrast (arm 2 vs 1) supported → DEC-006's refinement is adopted into HAFF v0.3; unsupported → the refinement is dropped as decoration.
+
+## Audit amendment (2026-12-08, DEC-007)
+
+Before preregistration, revise the design as follows. These are requirements for the next version, not results.
+
+1. Put stewardship in the same randomization as fraternity, partnership, and tool framing. The P2 comparison must not depend on a later follow-up sample.
+2. Cross framing with institution factorially, so a written charter is not confounded with fraternity language.
+3. Match vignettes for length, emotional intensity, and explicit obligation language as closely as the manipulation allows, and report manipulation checks.
+4. Separate normative judgment, behavioral intention, and behavior. Framing efficacy supports only the empirical track of HAFF v0.3.
+5. Separate duty items by bearer, object, and beneficiary, especially duties to dependent users, duties regarding the system, and duties to third parties.
+6. Prespecify one primary contrast for P1 and one for the empirical residue claim, with multiplicity control for secondary outcomes.
+7. Measure harms and displacement, including willingness to overpay, refusal to shut down a harmful system, and diversion of resources from humans.
+8. Recompute sample size after the primary contrasts and arms are fixed, and obtain independent design review before recruitment.
