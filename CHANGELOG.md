@@ -344,3 +344,10 @@ VER-013 through VER-015 came from applying `core/adversarial-development.md` to 
 - REASON: the public lab lagged the vault after DEC-007 and still presented standing as the current residue.
 - IMPLICATIONS: no research claim changed. HAFF remains a candidate framework, the theory gate remains unpassed, and P1/P2 remain untested.
 - UNRESOLVED_QUESTIONS: CTR-001, CTR-002, CTR-003, and UNC-004 remain open.
+
+## VER-039 — Two-way maqasid dossier, obligation map, and public simulation
+- OLD_VERSION: HAFF 0.3 / NEW_VERSION: HAFF 0.3 (draft research and presentation)
+- CHANGES: `research/maqasid-dua-arah-dan-peta-kewajiban.md` added as a draft two-way maqasid matrix for nafs, aql, mal, din, nasl, and social life, with an obligation map naming bearer, object, beneficiary, proposed basis, enforcement mechanism, and overriding exceptions. `docs/index.html` gained a trilingual decommissioning-framing simulation and a two-way maqasid card matrix.
+- REASON: UNC-004 required the maqasid check in both directions and a clearer account of who bears each proposed duty.
+- IMPLICATIONS: no research claim was strengthened. The dossier is not a fatwa or classical determination; HAFF remains a candidate, P1/P2 remain untested, and UNC-004 remains open pending independent review and owner decisions.
+- UNRESOLVED_QUESTIONS: CTR-001, CTR-002, CTR-003, and UNC-004 remain open.

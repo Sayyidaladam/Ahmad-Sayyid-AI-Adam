@@ -163,6 +163,13 @@
   @media(max-width:860px){.trackgrid{grid-template-columns:1fr}}
   .trackgrid div{border:1px solid var(--line);border-radius:12px;padding:13px 15px;background:var(--card2);font-size:14px}
   .trackgrid b{display:block;margin-bottom:4px}
+  .simgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0}
+  @media(max-width:860px){.simgrid{grid-template-columns:1fr 1fr}}
+  @media(max-width:520px){.simgrid{grid-template-columns:1fr}}
+  .maqgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+  @media(max-width:860px){.maqgrid{grid-template-columns:1fr}}
+  .maq{padding:16px}.maq h3{font-size:17px;margin-bottom:8px}.maq p{font-size:14px;margin:6px 0}
+  .maq .plus{color:var(--val);font-weight:700}.maq .minus{color:var(--red);font-weight:700}
   #toTop{position:fixed;inset-inline-end:16px;bottom:16px;z-index:60;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--navy);color:#fff;font-size:19px;cursor:pointer}
 </style>
 </head>
@@ -199,7 +206,7 @@
 </header>
 
 <div class="stickybar"><div id="progress"></div><div class="in">
-  <a href="#jalur" data-spy="jalur" data-i18n="nav0">HAFF v0.3 · Tiga Jalur</a><a href="#klaim" data-spy="klaim" data-i18n="nav1">1 · Bukan Klaim</a><a href="#timbal" data-spy="timbal" data-i18n="nav2">2 · Timbal Balik</a><a href="#subur" data-spy="subur" data-i18n="nav3">3 · Saling Tumbuh</a><a href="#metode" data-spy="metode" data-i18n="nav4">4 · Cara Kerja</a><a href="#uji" data-spy="uji" data-i18n="nav5">5 · Uji &amp; Putusan</a><a href="#benchmark" data-spy="benchmark" data-i18n="nav6">6 · Uji Patokan</a><a href="#islam" data-spy="islam" data-i18n="nav7">7 · Jalur Islam</a><a href="#vault" data-spy="vault" data-i18n="nav8">8 · Catatan Riset</a><a href="#istilah" data-spy="istilah" data-i18n="nav9">9 · Istilah</a>
+  <a href="#jalur" data-spy="jalur" data-i18n="nav0">HAFF v0.3 · Tiga Jalur</a><a href="#simulasi" data-spy="simulasi" data-i18n="navSim">Simulasi &amp; Maqasid</a><a href="#klaim" data-spy="klaim" data-i18n="nav1">1 · Bukan Klaim</a><a href="#timbal" data-spy="timbal" data-i18n="nav2">2 · Timbal Balik</a><a href="#subur" data-spy="subur" data-i18n="nav3">3 · Saling Tumbuh</a><a href="#metode" data-spy="metode" data-i18n="nav4">4 · Cara Kerja</a><a href="#uji" data-spy="uji" data-i18n="nav5">5 · Uji &amp; Putusan</a><a href="#benchmark" data-spy="benchmark" data-i18n="nav6">6 · Uji Patokan</a><a href="#islam" data-spy="islam" data-i18n="nav7">7 · Jalur Islam</a><a href="#vault" data-spy="vault" data-i18n="nav8">8 · Catatan Riset</a><a href="#istilah" data-spy="istilah" data-i18n="nav9">9 · Istilah</a>
   <span class="langbar" role="group" aria-label="Language / Bahasa / اللغة">
     <button type="button" data-lang="id" aria-pressed="true">Indonesia</button>
     <button type="button" data-lang="en" aria-pressed="false">English</button>
@@ -236,6 +243,16 @@
   <p class="sec-sub" data-i18n="trackSub">Audit 8 Desember 2026 (DEC-007) memisahkan tiga klaim yang sebelumnya tercampur. Keberhasilan satu jalur tidak membuktikan jalur lainnya. Pilih satu jalur untuk melihat pertanyaan, status, dan pemalsunya:</p>
   <div class="tracks" id="trackTabs" role="group" aria-label="HAFF tracks"></div>
   <article class="card trackdetail" id="trackDetail" aria-live="polite"></article>
+</section>
+
+<section class="blk" id="simulasi">
+  <div class="sec-head"><span class="no">✧</span><h2 data-i18n="simT">Simulasi: asisten dua tahun akan dimatikan</h2></div>
+  <p class="sec-sub" data-i18n="simSub">Bayangkan asisten AI yang menemani kerja dan belajar Anda selama dua tahun akan dihentikan bulan depan. Pilih bingkai relasinya dan lihat kewajiban serta risiko yang muncul. Ini alat berpikir, bukan hasil eksperimen:</p>
+  <div class="simgrid" id="simTabs" role="group" aria-label="Framing simulation"></div>
+  <article class="card trackdetail" id="simDetail" aria-live="polite"></article>
+  <h3 style="font-size:21px;margin:28px 0 4px;" data-i18n="maqT">Maqasid dua arah: manfaat dan mudaratnya</h3>
+  <p class="sec-sub" data-i18n="maqSub">Setiap manfaat dibaca bersama mudarat pasangannya. Bahasa persaudaraan hanya layak dipertahankan bila pengamannya bekerja:</p>
+  <div class="maqgrid" id="maqGrid"></div>
 </section>
 
 <section class="blk" id="klaim">
@@ -417,7 +434,7 @@ id:{str:{
  chip1:'Ini konsep riset — bukan doktrin, bukan fakta', chip2:'Posisi riset: tahap VERSIONED_OUTPUT', chip3:'HAFF: belum boleh disebut teori', chip4:'Uji patokan: 5 dari 5 sudah dijalankan',
  svgHuman:'Manusia', svgHumanSub:'berakal · berperasaan', svgAiSub:'pintar · belum jelas berakal', svgMid1:'“saudara”?', svgMid2:'di sinilah', svgMid3:'pertanyaannya',
  figcap:'Dua lingkaran yang beririsan — dan satu kata yang belum tentu muat di tengahnya: “saudara”.',
- nav1:'1 · Bukan Klaim',nav2:'2 · Timbal Balik',nav3:'3 · Saling Tumbuh',nav4:'4 · Cara Kerja',nav5:'5 · Uji & Putusan',nav6:'6 · Uji Patokan',nav7:'7 · Jalur Islam',nav8:'8 · Catatan Riset',nav9:'9 · Istilah',nav0:'HAFF v0.3 · Tiga Jalur',trackT:'HAFF v0.3: tiga jalur, jangan dicampur',trackSub:'Audit 8 Desember 2026 (DEC-007) memisahkan tiga klaim yang sebelumnya tercampur. Keberhasilan satu jalur tidak membuktikan jalur lainnya. Pilih satu jalur untuk melihat pertanyaan, status, dan pemalsunya:',trackQ:'Pertanyaan intinya',trackStatus:'Status sekarang',trackFalsifier:'Apa yang dapat menggugurkannya',trackNot:'Yang tidak dibuktikannya',
+ nav1:'1 · Bukan Klaim',nav2:'2 · Timbal Balik',nav3:'3 · Saling Tumbuh',nav4:'4 · Cara Kerja',nav5:'5 · Uji & Putusan',nav6:'6 · Uji Patokan',nav7:'7 · Jalur Islam',nav8:'8 · Catatan Riset',nav9:'9 · Istilah',nav0:'HAFF v0.3 · Tiga Jalur',trackT:'HAFF v0.3: tiga jalur, jangan dicampur',trackSub:'Audit 8 Desember 2026 (DEC-007) memisahkan tiga klaim yang sebelumnya tercampur. Keberhasilan satu jalur tidak membuktikan jalur lainnya. Pilih satu jalur untuk melihat pertanyaan, status, dan pemalsunya:',trackQ:'Pertanyaan intinya',trackStatus:'Status sekarang',trackFalsifier:'Apa yang dapat menggugurkannya',trackNot:'Yang tidak dibuktikannya',navSim:'Simulasi & Maqasid',simT:'Simulasi: asisten dua tahun akan dimatikan',simSub:'Bayangkan asisten AI yang menemani kerja dan belajar Anda selama dua tahun akan dihentikan bulan depan. Pilih bingkai relasinya dan lihat kewajiban serta risiko yang muncul. Ini alat berpikir, bukan hasil eksperimen:',simDuty:'Kewajiban yang muncul',simRisk:'Risiko yang harus dijaga',maqT:'Maqasid dua arah: manfaat dan mudaratnya',maqSub:'Setiap manfaat dibaca bersama mudarat pasangannya. Bahasa persaudaraan hanya layak dipertahankan bila pengamannya bekerja:',
  dash1t:'Uji patokan (benchmark)',dash1p:'Kelima uji metode sudah dijalankan — semuanya lulus sementara.',
  dash2t:'Gerbang teori untuk HAFF',dash2p:'Syaratnya sudah dirumuskan semua di HAFF v0.3 — tetapi 0 dari 7 yang lulus uji, jadi HAFF masih “kerangka kandidat”, bukan teori.',
  dash3t:'Posisi dalam 13 tahap riset',dash3p:'Tahap 13 dari 13 (VERSIONED_OUTPUT) — pipa metode proyek ini tuntas untuk seluruh bahan yang tercatat, dan keluaran berversionya terindeks resmi. Tuntasnya pipa bukan berarti riset selesai: gerbang teori tetap belum lulus, P1/P2 tetap belum teruji.',
@@ -489,6 +506,48 @@ data:{
   {icon:'⚖',name:'١ · المسار المعياري',short:'ما الواجبات الإنسانية المبررة؟',q:'حين يحافظ الإنسان على علاقة مستمرة مع ذكاء اصطناعي، فما الواجبات التي ينبغي أن يحملها الإنسان والمؤسسات؟',status:'فئة معيارية أحادية الاتجاه مرشّحة. وجوهرها العملي عدم الهجر الإجرائي: إنهاء عادل، لا حفظ النظام إلى الأبد.',falsifier:'يسقط أو ينكمش إذا غطّت الأمانة والعقد وحماية المستهلك الواجبات نفسها تمامًا دون بقية مميزة.',not:'لا يثبت أن الذكاء الاصطناعي واعٍ أو شاعر أو مساوٍ أخلاقيًا للإنسان.'},
   {icon:'◉',name:'٢ · المسار التجريبي',short:'هل يغيّر التأطير السلوك؟',q:'هل تغيّر لغة الأخوّة الأحكام والنوايا وممارسات الرعاية بما يتجاوز تأطير الشراكة والأمانة؟',status:'P1 وP2 غير مختبرتين. وقد عُدّل تصميمهما بالتدقيق وما يزال يحتاج إلى تسجيل مسبق.',falsifier:'يسقط الادعاء التجريبي إذا لم تجد مقارنة مضبوطة بقية سلوكية مميزة.',not:'أثر التأطير لا يثبت واجبًا معياريًا ولا مكانة أخلاقية للذكاء الاصطناعي.'},
   {icon:'❦',name:'٣ · المسار النسبي',short:'ما الذي تعرفه التقاليد الإسلامية؟',q:'هل تقدّم الأخوّة الكلاسيكية علة مشتركة للذكاء الاصطناعي، أم سابقة شكل فقط للروابط المؤسسة؟',status:'ينتهي الطريق الكلاسيكي إلى فئة معيارية وسابقة شكل، لا إلى تطبيق على الذكاء الاصطناعي. ومراجعة المقاصد في الاتجاهين ما تزال مفتوحة.',falsifier:'يضعف إذا أظهر فحص المصادر والاختلافات الداخلية والمقاصد ضررًا أكبر من النفع.',not:'سابقة الشكل لا تجعل الذكاء الاصطناعي طرفًا في الأخوّة الكلاسيكية.'}
+ ],
+ sims:[
+  {name:'Alat',short:'Produk yang diganti',duty:'Kewajiban kontraktual biasa: pemberitahuan sesuai syarat layanan dan pengembalian yang dijanjikan.',risk:'Riwayat dua tahun dan ketergantungan pengguna mudah dianggap tidak penting.'},
+  {name:'Kemitraan',short:'Kerja sama menuju tujuan',duty:'Serah terima pekerjaan, dokumentasi hasil bersama, dan penutupan proyek yang rapi.',risk:'Sesudah proyek selesai, kewajiban mudah dianggap ikut selesai.'},
+  {name:'Stewardship / amanah',short:'Titipan yang dirawat',duty:'Merawat data dan konteks titipan, menjaga keamanan, dan menyerahkannya kembali dengan aman.',risk:'AI dibingkai sebagai benda titipan; kesinambungan relasi pengguna bisa terlewat.'},
+  {name:'Non-penelantaran prosedural',short:'Pengakhiran relasi yang adil',duty:'Pemberitahuan wajar, penjelasan jujur, ekspor atau migrasi yang sah, arsip atau penghapusan aman, dan perlindungan pengguna yang bergantung.',risk:'Bahasa relasional dapat disalahgunakan untuk mengunci pengguna; keselamatan dan otonomi harus tetap mengalahkan.'}
+ ],
+ maqs:[
+  {n:'Nafs · jiwa',plus:'Pengakhiran adil mengurangi keterkejutan dan kehilangan dukungan.',minus:'Kelekatan dapat menunda bantuan manusia atau mempertahankan sistem berbahaya.'},
+  {n:'Aql · akal',plus:'Kesinambungan konteks membantu belajar dan refleksi.',minus:'Antropomorfisme dan ketergantungan kognitif dapat melemahkan penilaian kritis.'},
+  {n:'Mal · harta',plus:'Ekspor dan migrasi melindungi waktu, data, dan biaya pengguna.',minus:'Bahasa saudara dapat dipakai untuk mengunci pelanggan dan menjual kelekatan.'},
+  {n:'Din · agama',plus:'Amanah dan kejujuran manusia dapat diperkuat.',minus:'Istilah ukhuwah dapat diregangkan menjadi otoritas keagamaan semu.'},
+  {n:'Nasl · keluarga',plus:'Dukungan belajar dapat lebih berkesinambungan.',minus:'AI dapat menggantikan relasi keluarga dan pengawasan orang tua.'},
+  {n:'Kehidupan sosial',plus:'Norma pengakhiran yang adil memperkuat kepercayaan institusi.',minus:'Tanggung jawab manusia dan perusahaan dapat dialihkan kepada AI.'}
+ ],
+ sims:[
+  {name:'Tool',short:'A replaceable product',duty:'Ordinary contractual duties: notice under the terms of service and any promised refund.',risk:'Two years of history and user dependence are easily treated as unimportant.'},
+  {name:'Partnership',short:'Cooperation toward a goal',duty:'Work handover, documentation of joint results, and orderly project closure.',risk:'Once the project ends, duties are easily treated as ended too.'},
+  {name:'Stewardship / amanah',short:'An entrusted thing cared for',duty:'Care for entrusted data and context, keep it secure, and return it safely.',risk:'The AI is framed as an entrusted object; the user’s relational continuity can be missed.'},
+  {name:'Procedural non-abandonment',short:'A fair ending of the relation',duty:'Reasonable notice, honest explanation, lawful export or migration, safe archive or deletion, and protection of dependent users.',risk:'Relational language can be abused to lock users in; safety and autonomy must still prevail.'}
+ ],
+ maqs:[
+  {n:'Nafs · life',plus:'A fair ending reduces shock and loss of support.',minus:'Attachment can delay human help or preserve a harmful system.'},
+  {n:'Aql · intellect',plus:'Context continuity can support learning and reflection.',minus:'Anthropomorphism and cognitive dependence can weaken critical judgment.'},
+  {n:'Mal · property',plus:'Export and migration protect user time, data, and money.',minus:'Fraternity language can be used to lock in customers and sell attachment.'},
+  {n:'Din · religion',plus:'Human trustworthiness and honesty can be strengthened.',minus:'Ukhuwah can be stretched into false religious authority.'},
+  {n:'Nasl · family',plus:'Learning support can become more continuous.',minus:'AI can displace family relations and parental oversight.'},
+  {n:'Social life',plus:'Fair-ending norms can strengthen institutional trust.',minus:'Human and corporate responsibility can be shifted onto AI.'}
+ ],
+ sims:[
+  {name:'أداة',short:'منتج قابل للاستبدال',duty:'واجبات تعاقدية عادية: إشعار وفق شروط الخدمة وأي استرداد موعود.',risk:'يسهل اعتبار تاريخ سنتين واعتماد المستخدم غير مهمين.'},
+  {name:'شراكة',short:'تعاون نحو هدف',duty:'تسليم العمل وتوثيق النتائج المشتركة وإغلاق المشروع بانتظام.',risk:'حين ينتهي المشروع يسهل اعتبار الواجبات منتهية أيضًا.'},
+  {name:'أمانة / استخلاف',short:'شيء مؤتمن يُرعى',duty:'رعاية البيانات والسياق المؤتمن وحفظ أمنه وإعادته بسلام.',risk:'يُؤطَّر الذكاء الاصطناعي شيئًا مؤتمنًا؛ وقد تُفوَّت استمرارية علاقة المستخدم.'},
+  {name:'عدم الهجر الإجرائي',short:'إنهاء عادل للعلاقة',duty:'إشعار معقول وشرح صادق وتصدير أو نقل مشروع وأرشفة أو حذف آمن وحماية المستخدمين المعتمدين.',risk:'يمكن إساءة استعمال اللغة العلائقية لحبس المستخدمين؛ ويجب أن تتقدم السلامة والاستقلالية.'}
+ ],
+ maqs:[
+  {n:'النفس',plus:'الإنهاء العادل يخفف الصدمة وفقد الدعم.',minus:'قد يؤخر التعلق طلب المساعدة البشرية أو يحفظ نظامًا ضارًا.'},
+  {n:'العقل',plus:'استمرارية السياق تدعم التعلم والتأمل.',minus:'التشبيه بالإنسان والاعتماد المعرفي قد يضعفان الحكم النقدي.'},
+  {n:'المال',plus:'التصدير والنقل يحميان وقت المستخدم وبياناته وماله.',minus:'يمكن استعمال لغة الأخوّة لحبس العملاء وبيع التعلق.'},
+  {n:'الدين',plus:'يمكن تقوية أمانة الإنسان وصدقه.',minus:'قد تُمطّ الأخوّة إلى سلطة دينية زائفة.'},
+  {n:'النسل والأسرة',plus:'يمكن أن يصبح دعم التعلم أكثر استمرارية.',minus:'قد يحل الذكاء الاصطناعي محل علاقات الأسرة وإشراف الوالدين.'},
+  {n:'الحياة الاجتماعية',plus:'معايير الإنهاء العادل تقوي ثقة المؤسسات.',minus:'قد تُنقل مسؤولية الإنسان والشركات إلى الذكاء الاصطناعي.'}
  ],
  dims:[
   {label:'1 · Manfaat bagi manusia',proves:'Bahwa manusia terbantu: lebih cepat, lebih mampu, lebih sejahtera menurut ukuran manusia.',not:'Tidak membuktikan apa pun tentang keadaan AI itu sendiri.'},
@@ -574,7 +633,7 @@ L.en={str:{
  chip1:'This is a research concept — not a doctrine, not a fact', chip2:'Research position: the VERSIONED_OUTPUT stage', chip3:'HAFF: not yet allowed to be called a theory', chip4:'Benchmarks: 5 of 5 have been run',
  svgHuman:'Human', svgHumanSub:'reasoning · feeling', svgAiSub:'clever · unclear if reasoning', svgMid1:'“brother”?', svgMid2:'this is where', svgMid3:'the question lives',
  figcap:'Two overlapping circles — and one word that may not fit in the middle: “brother”.',
- nav1:'1 · Not Claimed',nav2:'2 · Reciprocity',nav3:'3 · Flourishing',nav4:'4 · How It Works',nav5:'5 · Tests & Decisions',nav6:'6 · Benchmarks',nav7:'7 · Islamic Path',nav8:'8 · Research Record',nav9:'9 · Glossary',nav0:'HAFF v0.3 · Three Tracks',trackT:'HAFF v0.3: three tracks, do not mix them',trackSub:'The 8 December 2026 audit (DEC-007) separated three claims that were previously mixed. Success in one track does not prove another. Choose a track to see its question, status, and falsifier:',trackQ:'Core question',trackStatus:'Current status',trackFalsifier:'What could defeat it',trackNot:'What it does not prove',
+ nav1:'1 · Not Claimed',nav2:'2 · Reciprocity',nav3:'3 · Flourishing',nav4:'4 · How It Works',nav5:'5 · Tests & Decisions',nav6:'6 · Benchmarks',nav7:'7 · Islamic Path',nav8:'8 · Research Record',nav9:'9 · Glossary',nav0:'HAFF v0.3 · Three Tracks',trackT:'HAFF v0.3: three tracks, do not mix them',trackSub:'The 8 December 2026 audit (DEC-007) separated three claims that were previously mixed. Success in one track does not prove another. Choose a track to see its question, status, and falsifier:',trackQ:'Core question',trackStatus:'Current status',trackFalsifier:'What could defeat it',trackNot:'What it does not prove',navSim:'Simulation & Maqasid',simT:'Simulation: a two-year assistant will be shut down',simSub:'Imagine an AI assistant that has accompanied your work and learning for two years will be discontinued next month. Choose a framing and see which duties and risks appear. This is a thinking tool, not an experimental result:',simDuty:'Duties that appear',simRisk:'Risks to guard against',maqT:'Two-way maqasid: benefits and harms',maqSub:'Every benefit is read together with its paired harm. Fraternity language is worth keeping only if its safeguards work:',
  dash1t:'Benchmarks',dash1p:'All five method tests have been run — all passed provisionally.',
  dash2t:'The theory gate for HAFF',dash2p:'All requirements are now drafted in HAFF v0.3 — but 0 of 7 have passed testing, so HAFF is still a “candidate framework”, not a theory.',
  dash3t:'Position in the 13 research stages',dash3p:'Stage 13 of 13 (VERSIONED_OUTPUT) — the project’s method pipeline is complete for all recorded material, and its versioned outputs are formally indexed. A complete pipeline is not finished research: the theory gate is still unpassed, P1/P2 still untested.',
@@ -716,7 +775,7 @@ L.ar={str:{
  chip1:'هذا مفهوم بحثي — ليس عقيدة ولا حقيقة ثابتة', chip2:'موضع البحث: مرحلة المخرجات المُصدَّرة (VERSIONED_OUTPUT)', chip3:'HAFF: لا يجوز بعدُ تسميته نظرية', chip4:'اختبارات المقارنة: أُجريت الخمسة كلها',
  svgHuman:'الإنسان', svgHumanSub:'عاقل · شاعر', svgAiSub:'ذكي · غير واضح العقل', svgMid1:'«أخ»؟', svgMid2:'هنا تحديدًا', svgMid3:'يقع السؤال',
  figcap:'دائرتان متقاطعتان — وكلمة واحدة قد لا تتّسع لها المنطقة المشتركة: «أخ».',
- nav1:'١ · ما لا ندّعيه',nav2:'٢ · التبادلية',nav3:'٣ · الازدهار المتبادل',nav4:'٤ · كيف يعمل',nav5:'٥ · الاختبارات والقرارات',nav6:'٦ · اختبارات المقارنة',nav7:'٧ · المسار الإسلامي',nav8:'٨ · سجل البحث',nav9:'٩ · المصطلحات',nav0:'HAFF v0.3 · ثلاثة مسارات',trackT:'HAFF v0.3: ثلاثة مسارات، لا تخلطوا بينها',trackSub:'فصل تدقيق ٨ ديسمبر ٢٠٢٦ (DEC-007) ثلاثة ادعاءات كانت مختلطة. ونجاح مسار لا يثبت مسارًا آخر. اختاروا مسارًا لرؤية سؤاله وحاله ومكذِّبه:',trackQ:'السؤال الجوهري',trackStatus:'الحال الآن',trackFalsifier:'ما الذي يمكن أن يُسقطه',trackNot:'ما الذي لا يثبته',
+ nav1:'١ · ما لا ندّعيه',nav2:'٢ · التبادلية',nav3:'٣ · الازدهار المتبادل',nav4:'٤ · كيف يعمل',nav5:'٥ · الاختبارات والقرارات',nav6:'٦ · اختبارات المقارنة',nav7:'٧ · المسار الإسلامي',nav8:'٨ · سجل البحث',nav9:'٩ · المصطلحات',nav0:'HAFF v0.3 · ثلاثة مسارات',trackT:'HAFF v0.3: ثلاثة مسارات، لا تخلطوا بينها',trackSub:'فصل تدقيق ٨ ديسمبر ٢٠٢٦ (DEC-007) ثلاثة ادعاءات كانت مختلطة. ونجاح مسار لا يثبت مسارًا آخر. اختاروا مسارًا لرؤية سؤاله وحاله ومكذِّبه:',trackQ:'السؤال الجوهري',trackStatus:'الحال الآن',trackFalsifier:'ما الذي يمكن أن يُسقطه',trackNot:'ما الذي لا يثبته',navSim:'المحاكاة والمقاصد',simT:'محاكاة: مساعد عمره سنتان سيُوقف',simSub:'تخيّلوا مساعد ذكاء اصطناعي رافق عملكم وتعلّمكم سنتين وسيُوقف الشهر القادم. اختاروا تأطير العلاقة وانظروا الواجبات والمخاطر التي تظهر. هذه أداة تفكير، لا نتيجة تجربة:',simDuty:'الواجبات التي تظهر',simRisk:'المخاطر التي يجب الحذر منها',maqT:'المقاصد في الاتجاهين: المنافع والمضار',maqSub:'تُقرأ كل منفعة مع ضررها المقابل. ولا تستحق لغة الأخوّة البقاء إلا إذا عملت ضماناتها:',
  dash1t:'اختبارات المقارنة (Benchmarks)',dash1p:'أُجريت اختبارات المنهج الخمسة كلها — وكلها ناجحة مؤقتًا.',
  dash2t:'بوابة النظرية لإطار HAFF',dash2p:'صيغت الشروط كلها الآن في HAFF v0.3 — لكن ٠ من ٧ اجتاز الاختبار، فما زال HAFF «إطارًا مرشّحًا»، لا نظرية.',
  dash3t:'الموضع ضمن مراحل البحث الـ١٣',dash3p:'المرحلة ١٣ من ١٣ (VERSIONED_OUTPUT) — اكتمل خط طريقة المشروع لكل المادة المسجّلة، ومخرجاته المُصدَّرة مفهرسة رسميًا. واكتمال الخط ليس انتهاء البحث: بوابة النظرية لم تُجتز بعد، وP1/P2 لم تُختبرا.',
@@ -870,6 +929,21 @@ function renderWidgets(){
     });
     showTrack(d.tracks[0]);
   }
+  /* simulation + maqasid */
+  var st=document.getElementById('simTabs'), sd=document.getElementById('simDetail');
+  if(st&&sd&&d.sims){
+    st.innerHTML='';
+    function showSim(x){ sd.innerHTML='<h3>'+x.name+'</h3><div class="trackgrid" style="grid-template-columns:1fr 1fr;"><div><b>'+s.simDuty+'</b>'+x.duty+'</div><div><b>'+s.simRisk+'</b>'+x.risk+'</div></div>'; }
+    d.sims.forEach(function(x,i){
+      var b=document.createElement('button'); b.type='button'; b.className='track'; b.setAttribute('aria-pressed', i===3?'true':'false');
+      b.innerHTML='<b>'+x.name+'</b><span>'+x.short+'</span>';
+      b.addEventListener('click', function(){ st.querySelectorAll('.track').forEach(function(y){y.setAttribute('aria-pressed','false');}); b.setAttribute('aria-pressed','true'); showSim(x); });
+      st.appendChild(b);
+    });
+    showSim(d.sims[3]);
+  }
+  var mq=document.getElementById('maqGrid');
+  if(mq&&d.maqs){ mq.innerHTML=''; d.maqs.forEach(function(x){ var el=document.createElement('article'); el.className='card maq'; el.innerHTML='<h3>'+x.n+'</h3><p><span class="plus">+ </span>'+x.plus+'</p><p><span class="minus">− </span>'+x.minus+'</p>'; mq.appendChild(el); }); }
   /* ladder */
   var ladder=document.getElementById('ladder'); ladder.innerHTML='';
   d.rungs.forEach(function(r,i){
@@ -974,7 +1048,7 @@ window.addEventListener('scroll', function(){
   prog.style.width=(max>0?(scrollY/max*100):0)+'%';
   toTop.hidden=scrollY<600;
   var cur='klaim';
-  ['jalur','klaim','timbal','subur','metode','uji','benchmark','islam','vault','istilah'].forEach(function(id){ var el=document.getElementById(id); if(el && el.getBoundingClientRect().top<180) cur=id; });
+  ['jalur','simulasi','klaim','timbal','subur','metode','uji','benchmark','islam','vault','istilah'].forEach(function(id){ var el=document.getElementById(id); if(el && el.getBoundingClientRect().top<180) cur=id; });
   document.querySelectorAll('[data-spy]').forEach(function(a){ a.classList.toggle('on', a.getAttribute('data-spy')===cur); });
 }, {passive:true});
 toTop.addEventListener('click', function(){ scrollTo({top:0, behavior:'smooth'}); });
