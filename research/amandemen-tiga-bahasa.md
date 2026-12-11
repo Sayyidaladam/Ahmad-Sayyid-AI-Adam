@@ -1,6 +1,6 @@
 # Amandemen Tiga Bahasa — Pra-registrasi P1/P2 HAFF v0.4 kandidat
 
-Status: **bunyi amandemen siap tempel, belum diterapkan**, 11 Desember 2026. Berkas ini menyiapkan amandemen eksplisit atas `praregistrasi-p1-p2-terkunci.md` dari dua negara/bahasa (Keputusan 7c) menjadi tiga bahasa instrumen: **Indonesia, Arab, dan Inggris**, sesuai penetapan Ahmad pada 11 Desember 2026. Dokumen terkunci **tidak diubah oleh berkas ini**; amandemen berlaku sesudah Ahmad menyetujui bunyi di bawah ini — termasuk pilihan pembagian N yang masih ditandai [KEPUTUSAN AHMAD] — dan bunyinya ditempel ke dokumen terkunci sebelum unggah OSF. Tidak ada data yang dikumpulkan sebelum amandemen ini masuk pra-registrasi yang diunggah.
+Status: **diterapkan**, 11 Desember 2026. Berkas ini menyiapkan amandemen eksplisit atas `praregistrasi-p1-p2-terkunci.md` dari dua negara/bahasa (Keputusan 7c) menjadi tiga bahasa instrumen: **Indonesia, Arab, dan Inggris**, sesuai penetapan Ahmad pada 11 Desember 2026. **Opsi A dipilih Ahmad pada 2026-12-11** (N total tetap ≈875 dibagi tiga bahasa, ≈290 per bahasa, ≈58 per lengan per bahasa; analisis gabungan utama, per bahasa dan interaksi eksploratori) dan bunyi amandemen Opsi A **sudah diterapkan** ke dokumen terkunci pada tanggal yang sama, sebelum unggah OSF dan sebelum data apa pun dikumpulkan. Opsi B di bawah dipertahankan sebagai opsi yang tidak dipilih.
 
 Yang **tidak** berubah oleh amandemen ini: proposisi P1/P2 dan kriteria lulus/gagalnya (§2, §6), kelima lengan dan fungsi masing-masing (§3), outcome primer dan pengelompokan subskalanya (§5), item interpretasi salinan-identik, item atribusi kewajiban, koreksi Holm, ketiadaan pendanaan dan outcome alokasi uang, rekrutmen jaringan sukarela, aturan penghentian tanpa batas waktu, dan penundaan Design C. Amandemen ini hanya mengubah jumlah dan definisi bahasa instrumen beserta konsekuensi desain, sampel, analisis, dan keterbatasannya.
 
@@ -48,19 +48,19 @@ Ganti butir "Populasi" menjadi:
 >   - **Inggris:** peserta yang mengerjakan instrumen versi Inggris. Bahasa Inggris melintasi banyak negara dan banyak penutur bahasa kedua; populasi ini didefinisikan oleh bahasa instrumennya, negara domisili dan status penutur (bahasa pertama/kedua, dilaporkan sendiri) dicatat, dan sampel tidak diklaim mewakili negara berbahasa Inggris mana pun.
 >   Kuota sektor diusahakan seimbang di dalam tiap bahasa; komposisi yang tercapai — termasuk ketimpangan jumlah antar-bahasa dan antar-negara domisili — dilaporkan apa adanya, termasuk bila kuota tidak tercapai.
 
-### 2.5 §4 Sampel — ukuran sampel dan pembagian N [KEPUTUSAN AHMAD]
+### 2.5 §4 Sampel — ukuran sampel dan pembagian N (Opsi A dipilih Ahmad, 2026-12-11)
 
 Butir "Ukuran sampel" diganti dengan salah satu dari dua opsi berikut. Keduanya mempertahankan efek terkecil yang dianggap berarti d = 0,30 dan lima lengan; yang berbeda adalah apakah kuasa itu dijaga pada tingkat gabungan atau pada tingkat tiap bahasa. Angka di bawah adalah orde yang diturunkan dari patokan terkunci ±175 peserta per lengan untuk kuasa 80% pada α = ,05 dua sisi; angka final dihitung ulang dan dikunci sebelum unggah, dan dokumen ini tidak mengarang hitungan kuasa yang lebih presisi daripada patokan itu.
 
-**Opsi A — N total tetap ≈875, dibagi tiga bahasa.**
+**Opsi A — N total tetap ≈875, dibagi tiga bahasa. [DIPILIH Ahmad, 2026-12-11; sudah diterapkan ke dokumen terkunci.]**
 
 > - **Ukuran sampel:** ±175 peserta per lengan untuk kuasa 80% pada α = ,05 dua sisi → N ≈ 875 untuk 5 lengan, sesudah eksklusi, **total untuk ketiga bahasa**. Pembagian target antar-bahasa dinyatakan sebelum unggah; patokan pembagian rata adalah ≈290 peserta per bahasa, yaitu ≈58 peserta per lengan per bahasa. Konsekuensi kuasa dinyatakan jujur: analisis gabungan dengan bahasa sebagai faktor (§7) mempertahankan orde kuasa rancangan semula untuk kontras utama pada d = 0,30, selama efeknya searah antar-bahasa; analisis **per bahasa** jauh di bawah kuasa itu — sel per lengan per bahasa hanya sekitar sepertiga patokan ±175 — sehingga hasil per bahasa bersifat deskriptif/eksploratori, interval kepercayaannya lebar, dan hasil nol per bahasa tidak boleh dibaca sebagai bukti ketiadaan efek di bahasa itu. Interaksi lengan × bahasa juga eksploratori: studi ini tidak berkuasa mengonfirmasi perbedaan efek antar-bahasa pada orde d = 0,30. Kelebihan opsi ini: beban rekrutmen sukarela tidak naik dari rancangan semula. Kekurangannya: pertanyaan "apakah efeknya sama dalam bahasa Arab, tempat genealogi konsep ini hidup?" hanya bisa dijawab secara eksploratori.
 
-**Opsi B — N per bahasa ≈875, total ≈2.625.**
+**Opsi B — N per bahasa ≈875, total ≈2.625. [Tidak dipilih; dipertahankan sebagai catatan opsi.]**
 
 > - **Ukuran sampel:** ±175 peserta per lengan **per bahasa** untuk kuasa 80% pada α = ,05 dua sisi → N ≈ 875 per bahasa, **total ≈2.625 untuk tiga bahasa**, sesudah eksklusi. Konsekuensi kuasa: kontras utama berkuasa pada orde rancangan semula baik pada analisis gabungan maupun di dalam tiap bahasa, dan perbandingan efek antar-bahasa memperoleh dasar yang jauh lebih kokoh, meskipun interaksi lengan × bahasa yang kecil tetap bisa berada di bawah kuasa dan statusnya (terkonfirmasi atau eksploratori) harus dinyatakan sebelum unggah. Konsekuensi beban dinyatakan sama jujurnya: rekrutmen sukarela tanpa kompensasi lewat jaringan sendiri harus menghasilkan tiga kali lipat peserta, dalam tiga bahasa yang jangkauan jaringan peneliti atasnya tidak sama, tanpa batas waktu; risiko waktu mencapai N menjadi sangat lama — dan risiko berhenti sebelum N penuh dengan kuasa tercapai yang timpang antar-bahasa — naik sebanding. Aturan penghentian §4 berlaku per bahasa: bahasa yang mencapai targetnya tidak ditambah pesertanya sesudah hasil bahasa mana pun terlihat.
 
-**[KEPUTUSAN AHMAD: Opsi A (N total ≈875) atau Opsi B (N per bahasa ≈875, total ≈2.625).]** Bila Opsi A dipilih, kalimat soal status eksploratori analisis per bahasa dan interaksi adalah bagian yang tidak boleh dihapus dari pra-registrasi. Bila Opsi B dipilih, status interaksi lengan × bahasa (terkonfirmasi/eksploratori) ditetapkan sekalian sebelum unggah.
+**Keputusan: Opsi A dipilih Ahmad pada 2026-12-11 dan sudah diterapkan.** Kalimat soal status eksploratori analisis per bahasa dan interaksi adalah bagian yang tidak boleh dihapus dari pra-registrasi.
 
 ### 2.6 §4 Sampel — kriteria eksklusi dan aturan penghentian
 
@@ -111,7 +111,7 @@ Ganti kedua butir §10 menjadi:
 Menggantikan daftar "Sisa sebelum unggah" di kepala dokumen terkunci:
 
 1. [NAMA KOLABORATOR — Ahmad] beserta afiliasi yang dicantumkan dan jalur persetujuan etik yang mengikuti susunan kolaborasi itu (Keputusan 5).
-2. **[KEPUTUSAN AHMAD] Pembagian N antar-tiga bahasa**: Opsi A (N total ≈875) atau Opsi B (N per bahasa ≈875, total ≈2.625), beserta angka final hasil hitung ulang dan, pada Opsi B, status interaksi lengan × bahasa (§4 dan §7 amandemen ini). Populasi tiap bahasa sudah ditetapkan amandemen ini (per bahasa instrumen, negara domisili dicatat); yang tersisa hanya pilihan N ini.
+2. ~~Pembagian N antar-tiga bahasa~~ — **selesai**: Opsi A (N total ≈875) dipilih Ahmad 2026-12-11 dan diterapkan; angka final hasil hitung ulang dikunci sebelum unggah sesuai §4 dokumen terkunci.
 3. Peninjauan penutur asli/ahli atas versi Arab dan Inggris dan back-translation istilah rawan, beserta revisi naskah yang dihasilkannya; tiga versi instrumen final dan catatan kesetaraan maknanya.
 4. Angka ambang eksklusi waktu pengerjaan (detik) **per bahasa** hasil tiga uji keterbacaan terpisah (Indonesia, Arab, Inggris) di luar sampel (Keputusan 8a).
 5. Naskah vignette final kelima lengan dalam tiga bahasa, sesudah peninjauan dan uji keterbacaan, dilampirkan apa adanya (Keputusan 13a).
