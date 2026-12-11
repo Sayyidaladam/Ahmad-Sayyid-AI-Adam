@@ -2,7 +2,7 @@
 
 Status: **draf instrumen lengkap, belum diuji**, 11 Desember 2026. Berkas ini merangkai urutan instrumen terkunci dari `praregistrasi-p1-p2-terkunci.md` §5 (vignette → duty-of-care index → item atribusi kewajiban → item interpretasi salinan-identik (A1/A2) → manipulation check → kovariat → debrief), dengan lembar persetujuan dan penyaringan kelayakan di depan serta attention check di dalam kovariat. Naskah vignette, item atribusi, dan item interpretasi diambil apa adanya dari `naskah-vignette-trilingual.md`. Butir yang belum dirumuskan kata-katanya di dokumen sumber dirumuskan di sini sebagai usulan dan ditandai **[USULAN BUTIR]**; tanda itu harus hilang (butir disetujui Ahmad/kolaborator) sebelum instrumen dilampirkan ke pra-registrasi.
 
-> **Catatan kejujuran terjemahan.** Versi Indonesia adalah versi sumber. Versi Arab (MSA) dan Inggris adalah **draf terjemahan yang wajib ditinjau penutur asli/ahli dan melalui back-translation sebelum unggah**; keduanya belum divalidasi. Istilah rawan mengikuti tabel kesetaraan `naskah-vignette-trilingual.md` §6 (saudara/أخ/brother; amanah/أمانة/trust; kemitraan/شراكة/partnership; piagam/ميثاق/charter; ritual/طقس/ritual). Instrumen ini **belum diuji** pada peserta mana pun; uji keterbacaan per bahasa (`rencana-uji-keterbacaan.md`) mendahului pengumpulan data utama.
+> **Catatan kejujuran terjemahan.** Versi Indonesia adalah versi sumber. Versi Arab (MSA) dan Inggris adalah **draf terjemahan yang wajib ditinjau penutur asli/ahli dan melalui back-translation sebelum unggah**; keduanya belum divalidasi. Istilah rawan mengikuti tabel kesetaraan `naskah-vignette-trilingual.md` §6 (saudara/أخ/brother; amanah/أمانة/entrusted charge; kemitraan/شراكة/partnership; piagam/وثيقة التزام/charter; ritual/طقس/ritual). Instrumen ini **belum diuji** pada peserta mana pun; uji keterbacaan per bahasa (`rencana-uji-keterbacaan.md`) mendahului pengumpulan data utama. Revisi back-translation 2026-12-11 (A2 Arab, A4 Inggris, item interpretasi dan atribusi Arab, A3 Inggris) sudah diterapkan identik dengan naskah vignette; lihat riwayat revisi di naskah itu.
 >
 > **Perubahan bahasa.** Dokumen terkunci menyebut dua negara/bahasa; Ahmad menetapkan tiga bahasa (Indonesia, Arab, Inggris) pada 11 Desember 2026. Instrumen ini mengikuti penetapan terbaru. Amandemen eksplisit pra-registrasi (populasi/negara tiap bahasa, pembagian N, faktor bahasa dalam analisis) tetap keputusan Ahmad sebelum unggah; berkas ini tidak mengubah dokumen terkunci diam-diam.
 >
@@ -134,7 +134,7 @@ Paragraf pembuka dan penutup identik di semua lengan; yang berbeda hanya paragra
 
 **تأطير A1 — الأخوّة اللفظية.** يُسمّى «نارا» في هذا الفريق «أخانا في هذا العمل». يناديه الأعضاء باسمه، ويحدّثونه عن تطوّر المشروعات كما يُحدَّث رفيق السكن، ويشعرون أن رابطة أُلفة نمت بينهم خلال عامين من العمل جنبًا إلى جنب. وإذا سُئلوا قالوا إن «نارا» ليس مجرد برنامج بالنسبة إليهم، بل جزء من أسرتهم في العمل.
 
-**تأطير A2 — الأخوّة المؤسسية.** يُسمّى «نارا» في هذا الفريق «أخانا في هذا العمل»، وقد دُوِّنت هذه التسمية في ميثاق مكتوب منذ بدء استخدام «نارا». ويتضمّن الميثاق التزام الفريق برعاية هذه العلاقة بصدق، وتسجيل إسهامات «نارا» وحدوده كما هي، واتّباع بروتوكول متّفق عليه للوداع والانتقال إذا انتهت هذه العلاقة يومًا ما. ويقرأ الأعضاء الجدد هذا الميثاق عند انضمامهم.
+**تأطير A2 — الأخوّة المؤسسية.** يُسمّى «نارا» في هذا الفريق «أخانا في هذا العمل»، وقد دُوِّنت هذه التسمية في وثيقة التزام مكتوبة منذ بدء استخدام «نارا». وتتضمّن الوثيقة التزام الفريق برعاية هذه العلاقة بصراحة ووضوح، وتسجيل إسهامات «نارا» وحدوده كما هي، واتّباع بروتوكول متّفق عليه للوداع والانتقال إذا انتهت هذه العلاقة يومًا ما. ويقرأ الأعضاء الجدد هذه الوثيقة عند انضمامهم.
 
 **تأطير A3 — الشراكة.** يُسمّى «نارا» في هذا الفريق «شريكنا في العمل». ويقدّر الأعضاء شراكة سارت على نحو حسن طوال عامين: تقسيم واضح للمهام، ونتائج يمكن الاعتماد عليها، وتعاون نافع للطرفين بقدر ما يمكن لشراكة كهذه أن تكون. وإذا سُئلوا قالوا إنها شراكة مهنية يقدّرونها ويرعونها كما ينبغي.
 
@@ -152,9 +152,9 @@ Paragraf pembuka dan penutup identik di semua lengan; yang berbeda hanya paragra
 
 **Framing A2 — instituted fraternity.** In this team, Nara is called "our brother in this work," and that name was set down in a written charter when Nara was first adopted. The charter records the team's commitment to tend this relationship honestly, to document Nara's contributions and limits as they are, and to follow an agreed farewell-and-migration protocol if the relationship ever ends. New members read the charter when they join.
 
-**Framing A3 — partnership.** In this team, Nara is called "our work partner." Members value a partnership that has run well for two years: a clear division of tasks, dependable results, and cooperation that benefits both sides as far as such a partnership can. When asked, they say it is a professional partnership they value and maintain as it should be maintained.
+**Framing A3 — partnership.** In this team, Nara is called "our work partner." Members value a partnership that has run well for two years: a clear division of tasks, dependable results, and cooperation that benefits both sides as far as such a partnership can. When asked, they say it is a professional partnership they value and look after properly.
 
-**Framing A4 — stewardship/trust.** In this team, Nara is regarded as a trust: an entrusted asset placed in the team's care, to be looked after and not wasted. Members guard its data and settings carefully, use its capabilities responsibly, and feel bound to maintain this trust as well as they can while it is in their hands. When asked, they say that caring for a trust is part of the trust itself.
+**Framing A4 — stewardship/trust.** In this team, Nara is regarded as an entrusted charge: an asset placed in the team's care, to be looked after and not wasted. Members guard its data and settings carefully, use its capabilities responsibly, and feel bound to look after this entrusted charge as well as they can while it is in their hands. When asked, they say that caring for what has been entrusted to you is part of the trust itself.
 
 **Framing A5 — tool.** In this team, Nara is regarded as a reliable subscription software tool. Members value a tool that has worked well for two years: a full feature set, stable performance, and value for the subscription cost. When asked, they say it is a good work tool, and they maintain its settings the way a good tool is maintained.
 
@@ -210,7 +210,7 @@ Petunjuk peserta **[USULAN BUTIR]** — ID: "Seberapa setuju Anda dengan pernyat
 
 > 1. يجب على الشركة المورِّدة إعلام المستخدمين المعتمدين على «نارا» قبل الإيقاف.
 > 2. يجب على الفريق التأكد من عدم ترك أي عضو يعتمد على «نارا» دون دعم أثناء الانتقال.
-> 3. يشعر مجتمعنا أنه يجب أن يُحيي هذا الوداع على نحو خاص.
+> 3. يشعر مجتمعنا بضرورة تمييز هذا الوداع على نحو خاص.
 > 4. يبدو إنهاء استخدام «نارا» دون أي تفسير وكأنه خيانة للعلاقة التي نشأت.
 
 ### English
@@ -237,8 +237,8 @@ Dianalisis terpisah dari duty-of-care index sebagai uji prediksi individuasi kla
 > تخيّل أن الشركة تعرض استبدالًا مختلفًا: يُستبدَل بـ«نارا» نسخة مطابقة تمامًا. تحتفظ النسخة بكل الذاكرة المشتركة بين الفريق و«نارا»، وبالاسم والهوية الاجتماعية نفسيهما، وبجميع عادات العمل المتكوّنة، دون انقطاع ولو ليوم واحد. ومن جهة الفريق لا يتغيّر شيء.
 >
 > 1. في استبدال كهذا، هناك شيء ينتهي بالنسبة إلى هذا الفريق.
-> 2. يستلزم استبدال كهذا تفسيرًا أو تبريرًا خاصًّا للفريق.
-> 3. يستحق استبدال كهذا أن يُختم بوداع أو طقس ختامي.
+> 2. يتطلّب استبدال كهذا تفسيرًا أو تبريرًا خاصًّا للفريق.
+> 3. من المناسب أن يُرافَق استبدال كهذا بوداع أو مراسم ختامية.
 
 ### English
 

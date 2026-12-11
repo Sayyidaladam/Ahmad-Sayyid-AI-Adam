@@ -89,3 +89,57 @@ Cara membaca: untuk tiap lengan diberikan terjemahan balik Arab dan Inggris, lal
 | Item atribusi kewajiban | **Perlu revisi** (يُحيي الوداع ganjil/seremonial) | Setara dengan catatan (*obliged* formal) |
 
 Pola umumnya: Arab cenderung **menguatkan** framing normatif (أخ, ميثاق, واجب, يستحق) dan Inggris cenderung **melemahkan** framing amanah serta mendinginkan kemitraan. Bila dibiarkan, perbedaan hasil antar-bahasa tidak bisa dibaca bersih sebagai boundary condition genealogi, karena sebagian perbedaan itu dibuat oleh redaksi terjemahan sendiri. Empat revisi di atas adalah kandidat untuk peninjau penutur/ahli dan uji keterbacaan; naskah vignette tidak diubah oleh berkas ini. Back-translation internal oleh AI ini bukan pengganti tinjauan itu dan bukan validasi.
+
+## Addendum 2026-12-11 — revisi diterapkan dan back-translation ulang bagian yang direvisi
+
+Empat revisi "perlu revisi" di atas, ditambah satu perbaikan catatan yang jelas (A3 Inggris), **sudah diterapkan** ke `naskah-vignette-trilingual.md` dan `instrumen-survei-trilingual.md` secara identik pada 11 Desember 2026. Catatan setara-dengan-catatan lainnya (أخ/*brother* gendered, أُلفة lebih hangat, asosiasi شريك, *charter/tend*, *obliged* formal) tidak diubah dan tetap diserahkan ke peninjau ahli/uji keterbacaan. Back-translation ulang di bawah hanya atas bagian yang direvisi, dengan catatan kejujuran yang sama: internal oleh AI, bukan validasi, bukan pengganti tinjauan penutur/ahli.
+
+### A2 Arab — direvisi
+
+**Bunyi baru.** وقد دُوِّنت هذه التسمية في وثيقة التزام مكتوبة منذ بدء استخدام «نارا». وتتضمّن الوثيقة التزام الفريق برعاية هذه العلاقة بصراحة ووضوح، وتسجيل إسهامات «نارا» وحدوده كما هي، واتّباع بروتوكول متّفق عليه للوداع والانتقال إذا انتهت هذه العلاقة يومًا ما. ويقرأ الأعضاء الجدد هذه الوثيقة عند انضمامهم.
+
+**Terjemahan balik.** "Penamaan ini telah dibukukan dalam sebuah dokumen komitmen tertulis sejak mulai digunakannya Nara. Dokumen itu memuat komitmen tim untuk merawat relasi ini dengan keterusterangan dan kejelasan, mencatat sumbangan-sumbangan Nara dan batas-batasnya sebagaimana adanya, dan mengikuti protokol yang disepakati untuk perpisahan dan perpindahan apabila relasi ini suatu hari berakhir. Para anggota baru membaca dokumen ini ketika bergabung."
+
+**Vonis baru: setara dengan catatan.** Bobot "pakta" hilang; "dokumen komitmen tertulis" sejajar "piagam tertulis/*written charter*" sebagai dokumen organisasi, dengan risiko tersisa terbaca sedikit lebih birokratis/ringan — diuji di uji keterbacaan (seberapa mengikat dokumen itu terasa). بصراحة ووضوح terbaca "keterusterangan dan kejelasan", sejajar kejujuran pencatatan "dengan jujur", tidak lagi ketulusan hati dan tidak menggeser ke framing amanah A4.
+
+### A4 Inggris — direvisi
+
+**Bunyi baru.** "In this team, Nara is regarded as an entrusted charge: an asset placed in the team's care, to be looked after and not wasted. Members guard its data and settings carefully, use its capabilities responsibly, and feel bound to look after this entrusted charge as well as they can while it is in their hands. When asked, they say that caring for what has been entrusted to you is part of the trust itself."
+
+**Terjemahan balik.** "Di tim ini, Nara dipandang sebagai titipan yang dipercayakan: aset yang diletakkan dalam perawatan tim, untuk dijaga dan tidak disia-siakan. Para anggota mengawal data dan pengaturannya dengan cermat, menggunakan kemampuannya secara bertanggung jawab, dan merasa terikat untuk menjaga titipan ini sebaik yang mereka bisa selama ia berada di tangan mereka. Bila ditanya, mereka berkata bahwa merawat apa yang telah dipercayakan kepadamu adalah bagian dari amanah/kepercayaan itu sendiri."
+
+**Vonis baru: setara dengan catatan.** Ambiguitas *a trust* dan pergeseran *maintain this trust* hilang; "titipan yang dipercayakan" sejajar "aset titipan yang dipercayakan" Indonesia. Catatan tersisa: *charge* dalam makna ini bisa terbaca agak kuno/formal bagi sebagian penutur, dan muatan religius amanah tetap tidak terbawa di Inggris — keduanya untuk peninjau asli dan uji keterbacaan, bukan lagi pergeseran jenis framing.
+
+### Item interpretasi Arab butir 2–3 — direvisi
+
+**Bunyi baru.** 2. يتطلّب استبدال كهذا تفسيرًا أو تبريرًا خاصًّا للفريق. 3. من المناسب أن يُرافَق استبدال كهذا بوداع أو مراسم ختامية.
+
+**Terjemahan balik.** "(2) Penggantian seperti ini menuntut/membutuhkan penjelasan atau pembenaran khusus bagi tim. (3) Patutlah penggantian seperti ini disertai perpisahan atau upacara penutup."
+
+**Vonis baru: setara dengan catatan.** يتطلّب sejajar "menuntut" tanpa keharusan يستلزم; من المناسب أن يُرافَق sejajar "patut ditandai/disertai" tanpa klaim hak يستحق dan tanpa finalitas يُختم, sehingga redaksi tidak lagi mendorong persetujuan melawan prediksi individuasi. Catatan: مراسم ("upacara") sedikit lebih formal daripada "ritual", sejajar risiko kata ritual yang sudah dicatat di tabel istilah rawan.
+
+### Item atribusi Arab butir 3 — direvisi
+
+**Bunyi baru.** يشعر مجتمعنا بضرورة تمييز هذا الوداع على نحو خاص.
+
+**Terjemahan balik.** "Komunitas kami merasa adanya keperluan untuk menandai perpisahan ini secara khusus."
+
+**Vonis baru: setara.** Keganjilan "menghidupkan/menyelenggarakan perpisahan" hilang; "merasa perlu menandai secara khusus" sejajar "merasa harus menandai perpisahan ini secara khusus" Indonesia dan *feels it must mark this farewell in a special way* Inggris. Pemisahan lantai/salience tidak lagi dikotori redaksi.
+
+### A3 Inggris — perbaikan catatan diterapkan
+
+*maintain as it should be maintained* → *look after properly*. Terjemahan balik: "kemitraan profesional yang mereka hargai dan rawat dengan semestinya" — sejajar "dirawat sebagaimana mestinya", kekakuan manajerial hilang. **Vonis baru: setara dengan catatan** hanya pada asosiasi *partner* yang memang sudah dicatat.
+
+### Ringkasan vonis sesudah revisi
+
+| Bagian | Arab | Inggris |
+|---|---|---|
+| A1 fraternity verbal | Setara dengan catatan (tidak diubah) | Setara dengan catatan (tidak diubah) |
+| A2 fraternity instituted | Setara dengan catatan (direvisi) | Setara dengan catatan (tidak diubah) |
+| A3 partnership | Setara dengan catatan (tidak diubah) | Setara dengan catatan (direvisi) |
+| A4 stewardship/amanah | Setara | Setara dengan catatan (direvisi) |
+| A5 tool | Setara | Setara |
+| Item interpretasi | Setara dengan catatan (direvisi) | Setara |
+| Item atribusi | Setara (direvisi) | Setara dengan catatan (tidak diubah) |
+
+Tidak ada lagi vonis "perlu revisi" pada back-translation internal ini. Itu bukan berarti naskah final: terjemahan Arab dan Inggris tetap draf yang wajib ditinjau penutur asli/ahli dan diuji keterbacaannya per bahasa sebelum dilampirkan ke pra-registrasi.

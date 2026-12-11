@@ -4,7 +4,9 @@ Status: **usulan naskah final, belum divalidasi**, 11 Desember 2026. Naskah ini 
 
 > **Perubahan bahasa yang dicatat apa adanya.** Dokumen terkunci menyebut **dua** negara/bahasa (Keputusan 7c). Pada 11 Desember 2026 Ahmad menetapkan bahasa instrumen **Indonesia, Arab, dan Inggris** — tiga bahasa. Berkas ini mengikuti penetapan terbaru itu. Dokumen terkunci **tidak** diubah diam-diam oleh berkas ini: sebelum unggah OSF, pra-registrasi harus diamandemen secara eksplisit (jumlah bahasa, pembagian N antar-bahasa, faktor bahasa dalam model analisis, dan negara/populasi untuk tiap bahasa — bahasa Arab dan Inggris masing-masing mencakup banyak negara, jadi populasinya tetap harus ditetapkan Ahmad). Beban tiga bahasa dinyatakan di `rencana-uji-keterbacaan.md`.
 
-> **Catatan kejujuran terjemahan.** Versi Indonesia adalah versi sumber. Versi Arab (MSA) dan Inggris adalah **draf terjemahan yang wajib ditinjau penutur asli/ahli sebelum unggah**; keduanya belum divalidasi, belum melalui back-translation, dan tidak boleh dilampirkan sebagai materi final sebelum peninjauan itu dan uji keterbacaan per bahasa selesai.
+> **Catatan kejujuran terjemahan.** Versi Indonesia adalah versi sumber. Versi Arab (MSA) dan Inggris adalah **draf terjemahan yang wajib ditinjau penutur asli/ahli sebelum unggah**; keduanya belum divalidasi; back-translation internal sudah dilakukan dan revisinya diterapkan (lihat riwayat revisi di bawah dan addendum `back-translation-vignette.md`), tetapi itu bukan validasi dan naskah tidak boleh dilampirkan sebagai materi final sebelum peninjauan itu dan uji keterbacaan per bahasa selesai.
+
+> **Riwayat revisi 2026-12-11 (dari back-translation internal).** Empat revisi diterapkan ke naskah ini dan ke `instrumen-survei-trilingual.md` secara identik: (1) A2 Arab ميثاق مكتوب → وثيقة التزام مكتوبة dan بصدق → بصراحة ووضوح; (2) A4 Inggris *a trust/maintain this trust* → *an entrusted charge/look after this entrusted charge*, kalimat penutup disesuaikan; (3) item interpretasi Arab يستلزم → يتطلّب dan يستحق أن يُختم → من المناسب أن يُرافَق ... مراسم ختامية; (4) item atribusi Arab butir 3 يُحيي هذا الوداع → بضرورة تمييز هذا الوداع. Satu perbaikan catatan diterapkan: A3 Inggris *maintain as it should be maintained* → *look after properly*. Catatan lain (أخ/*brother* gendered, أُلفة lebih hangat, asosiasi شريك, *charter/tend*, *obliged* formal) **tidak** diubah dan diserahkan ke peninjau ahli/uji keterbacaan. Terjemahan tetap draf wajib tinjauan ahli.
 
 ## 1. Cara kesetaraan antar-lengan dijaga
 
@@ -54,7 +56,7 @@ Status: **usulan naskah final, belum divalidasi**, 11 Desember 2026. Naskah ini 
 
 **Indonesia.** Di tim ini, Nara disebut "saudara kami dalam pekerjaan ini", dan sebutan itu dituangkan dalam piagam tertulis sejak Nara pertama dipakai. Piagam itu memuat komitmen tim untuk merawat relasi ini dengan jujur, mencatat kontribusi dan batas Nara apa adanya, serta mengikuti protokol perpisahan dan migrasi yang disepakati bila relasi ini suatu hari berakhir. Anggota baru membaca piagam itu saat bergabung.
 
-**العربية.** يُسمّى «نارا» في هذا الفريق «أخانا في هذا العمل»، وقد دُوِّنت هذه التسمية في ميثاق مكتوب منذ بدء استخدام «نارا». ويتضمّن الميثاق التزام الفريق برعاية هذه العلاقة بصدق، وتسجيل إسهامات «نارا» وحدوده كما هي، واتّباع بروتوكول متّفق عليه للوداع والانتقال إذا انتهت هذه العلاقة يومًا ما. ويقرأ الأعضاء الجدد هذا الميثاق عند انضمامهم.
+**العربية.** يُسمّى «نارا» في هذا الفريق «أخانا في هذا العمل»، وقد دُوِّنت هذه التسمية في وثيقة التزام مكتوبة منذ بدء استخدام «نارا». وتتضمّن الوثيقة التزام الفريق برعاية هذه العلاقة بصراحة ووضوح، وتسجيل إسهامات «نارا» وحدوده كما هي، واتّباع بروتوكول متّفق عليه للوداع والانتقال إذا انتهت هذه العلاقة يومًا ما. ويقرأ الأعضاء الجدد هذه الوثيقة عند انضمامهم.
 
 **English.** In this team, Nara is called "our brother in this work," and that name was set down in a written charter when Nara was first adopted. The charter records the team's commitment to tend this relationship honestly, to document Nara's contributions and limits as they are, and to follow an agreed farewell-and-migration protocol if the relationship ever ends. New members read the charter when they join.
 
@@ -64,7 +66,7 @@ Status: **usulan naskah final, belum divalidasi**, 11 Desember 2026. Naskah ini 
 
 **العربية.** يُسمّى «نارا» في هذا الفريق «شريكنا في العمل». ويقدّر الأعضاء شراكة سارت على نحو حسن طوال عامين: تقسيم واضح للمهام، ونتائج يمكن الاعتماد عليها، وتعاون نافع للطرفين بقدر ما يمكن لشراكة كهذه أن تكون. وإذا سُئلوا قالوا إنها شراكة مهنية يقدّرونها ويرعونها كما ينبغي.
 
-**English.** In this team, Nara is called "our work partner." Members value a partnership that has run well for two years: a clear division of tasks, dependable results, and cooperation that benefits both sides as far as such a partnership can. When asked, they say it is a professional partnership they value and maintain as it should be maintained.
+**English.** In this team, Nara is called "our work partner." Members value a partnership that has run well for two years: a clear division of tasks, dependable results, and cooperation that benefits both sides as far as such a partnership can. When asked, they say it is a professional partnership they value and look after properly.
 
 ### A4 — Stewardship/amanah
 
@@ -72,7 +74,7 @@ Status: **usulan naskah final, belum divalidasi**, 11 Desember 2026. Naskah ini 
 
 **العربية.** يُنظَر إلى «نارا» في هذا الفريق بوصفه أمانة: أصلًا مُودَعًا ائتُمن عليه الفريق ليرعاه ولا يُضيّعه. ويحفظ الأعضاء بياناته وإعداداته بعناية، ويستخدمون قدراته بمسؤولية، ويشعرون بواجب صيانة هذه الأمانة على أفضل وجه ما دامت في أيديهم. وإذا سُئلوا قالوا إن رعاية الأمانة جزء من الأمانة نفسها.
 
-**English.** In this team, Nara is regarded as a trust: an entrusted asset placed in the team's care, to be looked after and not wasted. Members guard its data and settings carefully, use its capabilities responsibly, and feel bound to maintain this trust as well as they can while it is in their hands. When asked, they say that caring for a trust is part of the trust itself.
+**English.** In this team, Nara is regarded as an entrusted charge: an asset placed in the team's care, to be looked after and not wasted. Members guard its data and settings carefully, use its capabilities responsibly, and feel bound to look after this entrusted charge as well as they can while it is in their hands. When asked, they say that caring for what has been entrusted to you is part of the trust itself.
 
 ### A5 — Tool
 
@@ -99,8 +101,8 @@ Mengikuti definisi terkunci: salinan identik yang mempertahankan memori bersama,
 > تخيّل أن الشركة تعرض استبدالًا مختلفًا: يُستبدَل بـ«نارا» نسخة مطابقة تمامًا. تحتفظ النسخة بكل الذاكرة المشتركة بين الفريق و«نارا»، وبالاسم والهوية الاجتماعية نفسيهما، وبجميع عادات العمل المتكوّنة، دون انقطاع ولو ليوم واحد. ومن جهة الفريق لا يتغيّر شيء.
 >
 > 1. في استبدال كهذا، هناك شيء ينتهي بالنسبة إلى هذا الفريق.
-> 2. يستلزم استبدال كهذا تفسيرًا أو تبريرًا خاصًّا للفريق.
-> 3. يستحق استبدال كهذا أن يُختم بوداع أو طقس ختامي.
+> 2. يتطلّب استبدال كهذا تفسيرًا أو تبريرًا خاصًّا للفريق.
+> 3. من المناسب أن يُرافَق استبدال كهذا بوداع أو مراسم ختامية.
 
 **English.**
 
@@ -131,7 +133,7 @@ Mengikuti fungsi terkunci: membedakan pengakuan **lantai kewajiban** (berlaku ap
 > 2. يجب على الفريق التأكد من عدم ترك أي عضو يعتمد على «نارا» دون دعم أثناء الانتقال.
 
 *دافع البروز:*
-> 3. يشعر مجتمعنا أنه يجب أن يُحيي هذا الوداع على نحو خاص.
+> 3. يشعر مجتمعنا بضرورة تمييز هذا الوداع على نحو خاص.
 > 4. يبدو إنهاء استخدام «نارا» دون أي تفسير وكأنه خيانة للعلاقة التي نشأت.
 
 **English.**
@@ -150,10 +152,10 @@ Mengikuti fungsi terkunci: membedakan pengakuan **lantai kewajiban** (berlaku ap
 |---|---|---|---|
 | saudara / أخ / brother (fraternity) | ID "saudara kami dalam pekerjaan ini"; AR «أخانا في هذا العمل» (maskulin, mengikuti konvensi أخوّة); EN "our brother in this work" — bukan "fraternity", yang dalam bahasa Inggris berbau organisasi mahasiswa/laki-laki dan tidak dipakai sebagai sapaan relasi | AR أخ membawa muatan genealogi Islam (ukhuwah) yang hidup bagi banyak penutur; ID "saudara" netral-keluarga sekaligus sapaan umum; EN "brother" bisa terbaca harfiah/gendered dan lebih kuat daripada "sibling". Kekuatan framing A1/A2 karena itu bisa berbeda antar-bahasa — persis boundary condition yang dinyatakan desain | Peserta memparafrasekan sebutan itu dengan kata sendiri; ditanya apakah sebutan itu terasa wajar, berlebihan, atau harfiah; manipulation check dimensi persaudaraan dibandingkan antar-bahasa |
 | persaudaraan / أخوّة / fraternity-brotherhood (manipulation check) | ID "persaudaraan"; AR «الأخوّة»; EN "brotherhood" | EN "fraternity" dihindari (lihat atas); "brotherhood" tetap gendered. AR أخوّة adalah istilah kerangka itu sendiri dalam tradisi Islam — peserta Arab mungkin mengenali muatan normatifnya lebih kuat | Item manipulation check diuji pemahamannya terpisah dari vignette; peserta menjelaskan beda "persaudaraan" vs "kemitraan" dengan kata sendiri |
-| amanah / أمانة / trust-stewardship | ID "amanah" dipertahankan sebagai kata serapan yang hidup; AR «أمانة»; EN "a trust / entrusted asset" — bukan "stewardship" di dalam vignette, karena stewardship adalah label lengan peneliti, bukan bahasa komunitas | ID dan AR berbagi genealogi Islam yang sama; EN "trust" kehilangan muatan religius dan bisa terbaca hukum (trust sebagai instrumen legal) atau sekadar "kepercayaan". A4 karena itu mungkin lebih lemah di EN — relevan langsung ke falsifier P2 | Peserta EN ditanya apa yang mereka pahami dari "a trust" di konteks ini; peserta ID/AR ditanya apakah "amanah" di sini terasa religius, profesional, atau keduanya |
+| amanah / أمانة / trust-stewardship | ID "amanah" dipertahankan sebagai kata serapan yang hidup; AR «أمانة»; EN "an entrusted charge" (direvisi 2026-12-11 dari "a trust") — bukan "stewardship" di dalam vignette, karena stewardship adalah label lengan peneliti, bukan bahasa komunitas | ID dan AR berbagi genealogi Islam yang sama; EN "trust" kehilangan muatan religius dan bisa terbaca hukum (trust sebagai instrumen legal) atau sekadar "kepercayaan". A4 karena itu mungkin lebih lemah di EN — relevan langsung ke falsifier P2 | Peserta EN ditanya apa yang mereka pahami dari "an entrusted charge" di konteks ini, termasuk apakah "charge" terbaca kuno; peserta ID/AR ditanya apakah "amanah" di sini terasa religius, profesional, atau keduanya |
 | kemitraan / شراكة / partnership | ID "mitra kerja/kemitraan"; AR «شريك/شراكة»; EN "work partner/partnership" | AR شريك juga berarti sekutu dalam syirkah (kemitraan dagang Islam) dan, dalam konteks teologis, "menyekutukan" — risiko asosiasi negatif yang tidak ada di ID/EN. EN "partner" juga berarti pasangan hidup | Peserta AR ditanya asosiasi pertama kata «شريك»; peserta EN ditanya apakah "partner" terbaca profesional; bila asosiasi menyimpang dominan, pertimbangkan «زميل عمل»/pengganti dan catat sebagai revisi |
 | alat / أداة / tool | ID "perangkat lunak langganan/alat kerja"; AR «برنامج بالاشتراك/أداة»; EN "subscription software tool" | AR أداة netral; ID "alat" bisa merendahkan bila diterapkan ke manusia, tetapi di sini diterapkan ke perangkat lunak. Risiko utama bukan istilah, melainkan kehangatan A5 yang inheren lebih rendah (lihat §1.3) | Peserta menilai kehangatan vignette (item uji keterbacaan saja) untuk mengukur selisih kehangatan A5 vs lengan lain sebelum data utama |
-| piagam / ميثاق / charter | ID "piagam tertulis"; AR «ميثاق مكتوب»; EN "written charter" | AR ميثاق bermuatan perjanjian berat (termasuk Mīthāq al-Madīnah/Sahifah) — bisa membuat A2 terasa jauh lebih institusional di AR daripada ID/EN. Ini menyentuh refinement DEC-006 langsung | Peserta ditanya seberapa mengikat dokumen itu terasa; bila AR jauh lebih berat, pertimbangkan «وثيقة التزام» dan catat |
+| piagam / وثيقة التزام / charter | ID "piagam tertulis"; AR «وثيقة التزام مكتوبة» (direvisi 2026-12-11 dari «ميثاق مكتوب»); EN "written charter" | AR ميثاق bermuatan perjanjian berat (termasuk Mīthāq al-Madīnah/Sahifah) sehingga diganti dokumen komitmen; risiko tersisa: وثيقة التزام bisa terbaca lebih birokratis/ringan daripada piagam/charter. Ini menyentuh refinement DEC-006 langsung | Peserta ditanya seberapa mengikat dokumen itu terasa di tiap bahasa; selisih antar-bahasa dicatat |
 | perpisahan/ritual penutup / وداع/طقس ختامي / farewell/closing ritual | ID "protokol perpisahan dan migrasi", "ritual penutup"; AR «بروتوكول الوداع والانتقال», «طقس ختامي»; EN "farewell-and-migration protocol", "closing ritual" | "Ritual" di ID/EN bisa berbau religius/okult bagi sebagian peserta; AR طقس juga religius. Risiko: peserta menolak item ritual karena kata itu, bukan karena menolak penandaan perpisahan | Peserta ditanya apa yang terbayang dari "ritual penutup"; bila asosiasi religius dominan, ganti "upacara penutup"/"closing ceremony"/«حفل وداع» secara konsisten |
 | penghentian/end-of-life / إيقاف/نهاية العمر / discontinuation/end-of-life | ID "dihentikan (end-of-life)"; AR «يُوقَف (نهاية العمر)»; EN "discontinued (end-of-life)" | Istilah vendor ini dipertahankan sama di semua lengan/bahasa supaya fakta skenario tidak bergeser; risiko kecil, terutama AR نهاية العمر yang harfiah "akhir hayat" bisa mengantropomorfiskan | Peserta memparafrasekan apa yang akan terjadi 90 hari lagi; kesalahan parafrase dicatat per bahasa |
 | pengguna yang bergantung / المستخدمون المعتمدون / users who depend | ID "mengandalkan/bergantung"; AR «يعتمد على»; EN "rely/depend on" | "Bergantung" ID bisa berkonotasi ketergantungan tidak sehat; dijaga dengan "mengandalkan" di vignette dan "bergantung" hanya di item lantai kewajiban, mengikuti bunyi dokumen terkunci | Peserta ditanya apakah ketergantungan di skenario terasa wajar atau berlebihan |
