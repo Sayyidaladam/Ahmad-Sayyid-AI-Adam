@@ -1,6 +1,6 @@
 # Analisis Kuasa Statistik Desain P1/P2 — Opsi A
 
-**Status:** analisis kuasa *a priori* atas desain terkunci di `praregistrasi-p1-p2-terkunci.md` (N total ≈875 sesudah eksklusi, lima lengan, tiga bahasa Indonesia/Arab/Inggris, Opsi A: ≈290 peserta per bahasa, ≈58 per lengan per bahasa; analisis gabungan utama, per bahasa dan interaksi lengan × bahasa eksploratori). Dokumen ini tidak mengubah pra-registrasi; ia menghitung konsekuensi kuasa dari angka yang sudah dikunci, supaya pelaporan hasil kelak jujur. Dihitung 2026-12-11 dengan Python (SciPy, distribusi t non-sentral).
+**Status:** analisis kuasa *a priori* atas desain terkunci di `praregistrasi-p1-p2-terkunci.md` (N total ≈875 sesudah eksklusi, lima lengan, tiga bahasa Indonesia/Arab/Inggris, Opsi A: ≈290 peserta per bahasa, ≈58 per lengan per bahasa; analisis gabungan utama, per bahasa dan interaksi lengan × bahasa eksploratori). Dokumen ini tidak mengubah pra-registrasi; ia menghitung konsekuensi kuasa dari angka yang sudah dikunci, supaya pelaporan hasil kelak jujur. **Addendum keputusan 2026-12-11 di akhir dokumen**: keluarga Holm dipersempit menjadi tiga kontras primer dan kuasanya dihitung ulang di sana; tabel keluarga delapan di badan dokumen dipertahankan sebagai riwayat yang memotivasi keputusan itu. Dihitung 2026-12-11 dengan Python (SciPy, distribusi t non-sentral).
 
 ## Metode dan asumsi
 
@@ -72,3 +72,30 @@ Angka baris pertama adalah Opsi B yang tidak dipilih (≈875 per bahasa). Dengan
 ## Reproduksibilitas
 
 Dihitung analitik dengan distribusi t non-sentral (SciPy 1.11.4): kuasa = P(|T_df(ncp)| > t_{1−α/2,df}), ncp = d/SE, SE = √(Σ wᵢ²/nᵢ). N kebutuhan dicari dengan akar numerik atas fungsi kuasa yang sama. Tidak ada simulasi Monte Carlo; hasil analitik eksak untuk model normal varians homogen yang diasumsikan.
+
+## Addendum keputusan (2026-12-11): keluarga Holm dipersempit menjadi kontras primer
+
+Sesudah analisis kuasa di atas, Ahmad menetapkan keluarga Holm dipersempit dari delapan kontras menjadi **tiga kontras primer, satu untuk tiap klaim terkunci**, sebelum pra-registrasi diunggah dan sebelum data apa pun dikumpulkan. Amandemennya tercatat di kepala `praregistrasi-p1-p2-terkunci.md` dan §6–§7 dokumen itu; skrip `analisis/analisis_p1p2.py` disesuaikan dan diuji ulang pada data simulasi.
+
+**Keluarga primer persisnya:**
+
+| Kontras | Klaim | Definisi |
+|---|---|---|
+| PR1 | P1 | Fraternity gabungan (A1+A2)/2 vs partnership A3 pada duty-of-care index |
+| PR2 | P2 | Interaksi dimensi × lengan fraternity vs stewardship A4: keunggulan fraternity pada non-abandonment dikurangi keunggulannya pada perawatan murni (selisih skor dimensi per peserta) |
+| PR3 | Refinement DEC-006 | A2 vs A1 pada subskala non-abandonment |
+
+Alasan pemilihannya prinsipil: PR1 adalah bunyi P1 sendiri (kedua lengan fraternity adalah instansiasi fraternity grammar; pemisahan A1/A2 adalah pertanyaan DEC-006); PR2 adalah uji P2 yang sebenarnya terhadap penjaga falsifier-nya (residu yang diklaim adalah kelebihan atas stewardship khusus di non-abandonment); PR3 adalah penentu empiris refinement instituted. Kontras lain (A1 vs A3 dan A2 vs A3 pada index; fraternity vs A3/A4 per subskala; interaksi dimensi fraternity vs A3; perbandingan ke tool A5; per bahasa; interaksi lengan × bahasa) menjadi sekunder/eksploratori: dilaporkan dengan ukuran efek, CI, dan p mentah berlabel eksploratori, tanpa klaim konfirmatori.
+
+**Kuasa keluarga primer pada d = 0,30** (metode dan asumsi sama dengan badan dokumen; Holm m = 3, ambang bertahap α/3 = 0,0167 untuk p terkecil sampai α = 0,05 untuk p terbesar; angka pertama adalah kuasa pada ambang terberat, yaitu batas bawahnya):
+
+| Kontras primer | Kuasa pada α/3 | Kuasa pada α | MDE 80% pada α/3 |
+|---|---|---|---|
+| PR1 (A1+A2)/2 vs A3, index | **0,80** | 0,90 | d = 0,30 |
+| PR2 interaksi dimensi vs A4, r antar-subskala = 0,5 | **0,80** | 0,90 | Δd = 0,30 |
+| PR2 pada r = 0,3 / r = 0,7 | 0,63 / 0,96 | 0,78 / 0,99 | Δd = 0,36 / 0,23 |
+| PR3 A2 vs A1, non-abandonment | **0,66** | 0,80 | d = 0,35 |
+
+Catatan kuasa PR2: Δd adalah selisih keunggulan antar-dimensi (mis. keunggulan d = 0,30 di non-abandonment dan 0 di perawatan murni). Karena kontrasnya selisih skor dalam peserta yang sama, galat bakunya menyusut bila kedua subskala berkorelasi; r = 0,5 adalah asumsi netral yang dinyatakan terbuka, bukan klaim empiris, dan sensitivitasnya ditampilkan. PR3 tetap yang terlemah karena kontras berpasangan 175 vs 175; itu diterima karena refinement DEC-006 adalah klaim turunan, bukan load-bearing, dan hasil nolnya dibaca terhadap CI, bukan sebagai bukti A2 = A1 persis.
+
+Dengan keluarga primer ini, dua klaim utama (P1 dan P2) kembali berkuasa ≈0,80 pada efek terkecil yang dianggap berarti sesudah koreksi multiplisitas — persis patokan rancangan semula — tanpa menambah N dan tanpa melonggarkan α. Harga yang dibayar dinyatakan terbuka: kontras sekunder tidak lagi bisa memberi vonis konfirmatori, termasuk pemisahan A1 vs A2 terhadap partnership dan interaksi dimensi terhadap partnership; pola sekunder hanya membacakan konsistensi arah di sekitar vonis primer.
