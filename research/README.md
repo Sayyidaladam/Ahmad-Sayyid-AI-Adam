@@ -2,7 +2,7 @@
 
 Berkas-berkas riset proyek Ukhuwwah Dzakaiyyah di luar vault. Urutan di bawah adalah alur baca yang disarankan: fondasi klasik dan desain uji dulu, lalu bahan bacaan, lalu pengembangan Desember 2026 (protokol, benchmark kasus tepi, perbaikan celah, rubrik, pra-registrasi), dan terakhir bahan penulisan.
 
-Status yang berlaku di seluruh berkas ini: HAFF **v0.2** adalah versi yang berlaku (kerangka kandidat, gerbang teori **belum lulus**); proposisi P1/P2 **belum teruji**; CTR-001/002/003 **terbuka** (usulan penutupannya belum diputuskan pemilik proyek). Berkas bertanda usulan/draf belum diadopsi.
+Status yang berlaku di seluruh berkas ini: HAFF **v0.3 kandidat** adalah versi yang berlaku (di-reframe dari v0.2 oleh DEC-007, 2026-12-08; gerbang teori **belum lulus**); proposisi P1/P2 **belum teruji**; CTR-001/002/003 **terbuka** (usulan penutupannya belum diputuskan pemilik proyek). Berkas bertanda usulan/draf belum diadopsi.
 
 ## Fondasi
 
@@ -20,7 +20,7 @@ Status yang berlaku di seluruh berkas ini: HAFF **v0.2** adalah versi yang berla
 6. [protokol-uji-p1-p2.md](protokol-uji-p1-p2.md) — protokol uji P1/P2 siap pra-registrasi: lima lengan, kriteria lulus/gagal ditetapkan di muka.
 7. [benchmark-kasus-tepi.md](benchmark-kasus-tepi.md) — sebelas kasus tepi (KE-01–KE-11) di luar BM-001–005: 3 lulus bersih, 3 gagal, 5 sebagian/ambigu.
 8. [perbaikan-tiga-celah-haff.md](perbaikan-tiga-celah-haff.md) — usulan perbaikan tiga celah dari kasus tepi (prioritas keselamatan, individuasi, salience vs kewajiban); **usulan, belum diadopsi**.
-9. [haff-v0.3-draf-usulan.md](haff-v0.3-draf-usulan.md) — rumusan HAFF v0.3 sebagai **draf usulan** yang memasukkan tiga perbaikan di atas ke v0.2; v0.2 tetap versi berlaku.
+9. [haff-v0.4-draf-usulan.md](haff-v0.4-draf-usulan.md) — rumusan amandemen HAFF sebagai **draf usulan v0.4** yang memasukkan tiga perbaikan di atas ke v0.3 kandidat; v0.3 kandidat tetap versi berlaku per DEC-007, draf ini belum diadopsi.
 10. [uji-rubrik-maqasid-kasus.md](uji-rubrik-maqasid-kasus.md) — uji rubrik v1 ke enam kasus agen; menemukan celah kerusakan pihak ketiga dan dimensi yang kabur.
 11. [rubrik-maqasid-v2.md](rubrik-maqasid-v2.md) — rubrik maqasid v2 (usulan): baris pihak ketiga, skor dipecah, uji ulang mengatasi KE-05/06/07.
 12. [penutupan-ctr.md](penutupan-ctr.md) — bedah CTR-001/002/003 dengan usulan keputusan; **belum diputuskan**, ketiga CTR tetap terbuka.

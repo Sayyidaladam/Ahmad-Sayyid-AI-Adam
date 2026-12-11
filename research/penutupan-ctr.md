@@ -1,8 +1,10 @@
 # Penutupan CTR-001, CTR-002, CTR-003 — Bedah dan Usulan Keputusan
 
-Sumber: kartu kontroversi di `vault/controversies.md` (VER-029), CLM-001/CLM-002, UNC-002/UNC-003, DEC-002 s.d. DEC-006. Berkas ini membedah ketiganya dan mengusulkan bunyi keputusan; ia tidak mencatat keputusan apa pun ke repo. Keputusan tetap milik Ahmad dan, bila diambil, dicatat sebagai entri DEC baru tanpa menimpa yang lama.
+> **Catatan koreksi (11 Des 2026):** berkas ini awalnya dibuat dari klon lokal yang tertinggal di DEC-006, sehingga usulan keputusannya bernomor DEC-007/008/009 — bertabrakan dengan DEC-007 yang sudah tercatat di `vault/decisions.md` (2026-12-08, reframe HAFF v0.2 menjadi v0.3 kandidat). Penomoran usulan digeser menjadi DEC-008/009/010 pada 11 Des 2026, dan rujukan status versi disesuaikan ke v0.3 kandidat per DEC-007. Substansi bedah CTR tidak berubah.
 
-Ringkasan hasil bedah: **CTR-002 bisa ditutup sebagian** lewat pembedaan yang selama ini tercampur di dalamnya. **CTR-001 belum bisa ditutup** dan, yang penting, HAFF v0.2 memang dirancang tidak membutuhkannya tertutup. **CTR-003 separuh empiris** (menunggu lengan instituted protokol P1/P2) dan **separuh terminologis** (bisa diputuskan sekarang, dan usulan di bawah memilih sisi yang lebih jujur).
+Sumber: kartu kontroversi di `vault/controversies.md` (VER-029), CLM-001/CLM-002, UNC-002/UNC-003, DEC-002 s.d. DEC-007. Berkas ini membedah ketiganya dan mengusulkan bunyi keputusan; ia tidak mencatat keputusan apa pun ke repo. Keputusan tetap milik Ahmad dan, bila diambil, dicatat sebagai entri DEC baru tanpa menimpa yang lama.
+
+Ringkasan hasil bedah: **CTR-002 bisa ditutup sebagian** lewat pembedaan yang selama ini tercampur di dalamnya. **CTR-001 belum bisa ditutup** dan, yang penting, HAFF (v0.2, kini di-reframe menjadi v0.3 kandidat per DEC-007) memang dirancang tidak membutuhkannya tertutup. **CTR-003 separuh empiris** (menunggu lengan instituted protokol P1/P2) dan **separuh terminologis** (bisa diputuskan sekarang, dan usulan di bawah memilih sisi yang lebih jujur).
 
 ---
 
@@ -18,11 +20,11 @@ ASM-001 hanya benar bila dibaca sebagai jawaban atas pertanyaan 2 yang menyamar 
 
 **Jawaban terbaik yang bisa dipertahankan:** kewajiban satu arah ada dan lazim (sisi B menang pada pertanyaan 1); apakah kewajiban itu terarah kepada objeknya adalah pertanyaan terpisah yang belum diputuskan (CTR-001). Dengan pembedaan ini CTR-002 tertutup sebagai sengketa premis, dan seluruh beban berpindah ke CTR-001 tempat ia memang berada.
 
-**Perlu revisi HAFF?** Tidak. HAFF v0.2 sudah berdiri di atas pembedaan ini: C1 adalah kategori normatif satu arah yang dipikul manusia, dan tidak ada klaimnya yang menuntut AI memegang kewajiban.
+**Perlu revisi HAFF?** Tidak. HAFF sudah berdiri di atas pembedaan ini sejak v0.2 dan mempertahankannya pada v0.3 kandidat (DEC-007): C1 adalah kategori normatif satu arah yang dipikul manusia, dan tidak ada klaimnya yang menuntut AI memegang kewajiban.
 
-**Usulan DEC-007 (bila Ahmad menyetujui):**
+**Usulan DEC-008 (bila Ahmad menyetujui):**
 
-> **DEC-007 — NARROW/CLOSE CTR-002.** Pertanyaan premis ASM-001 diputuskan dengan pembedaan: kewajiban yang objeknya bukan agen moral adalah struktur yang lazim (CLM-002 diterima pada titik ini); keterarahan kewajiban kepada objeknya adalah CTR-001 dan tetap terbuka. CTR-002 ditutup sebagai sengketa premis; tidak ada perubahan pada HAFF v0.2. Bila versi kerangka kelak mengklaim kewajiban timbal balik, CTR-002 dibuka lagi otomatis, mengikuti pola CTR-004.
+> **DEC-008 — NARROW/CLOSE CTR-002.** Pertanyaan premis ASM-001 diputuskan dengan pembedaan: kewajiban yang objeknya bukan agen moral adalah struktur yang lazim (CLM-002 diterima pada titik ini); keterarahan kewajiban kepada objeknya adalah CTR-001 dan tetap terbuka. CTR-002 ditutup sebagai sengketa premis; tidak ada perubahan pada HAFF v0.3 kandidat (DEC-007). Bila versi kerangka kelak mengklaim kewajiban timbal balik, CTR-002 dibuka lagi otomatis, mengikuti pola CTR-004.
 
 Kata keputusan mengikuti kosakata repo sejauh yang ditemukan (NARROW, REFRAME, KEEP, NORMATIVE_CATEGORY, SYNONYM); bila skema keputusan repo tidak mengenal CLOSE, pakai NARROW dengan bunyi di atas.
 
@@ -39,13 +41,13 @@ Kata keputusan mengikuti kosakata repo sejauh yang ditemukan (NARROW, REFRAME, K
 
 **Kesimpulan jujur:** CTR-001 **belum bisa ditutup** dengan bahan yang ada, dan contoh-contoh CLM-002 tidak sekuat bunyi kartunya — satu lemah (wafat), satu ambigu (generasi mendatang), satu memang dipersengketakan (hewan). Mengklaim sebaliknya akan mengulangi kesalahan yang ditangkap BM-003: membiarkan klaim terbaca sebagai temuan.
 
-**Apakah itu menggugurkan HAFF?** Tidak, dan ini kekuatan desain v0.2 yang harus dinyatakan eksplisit: DEC-003 merumuskan kewajiban HAFF sebagai norma perilaku manusia apa pun keterarahannya. HAFF tidak membutuhkan sisi A menang. Yang bergantung pada CTR-001 adalah *nama dan rasa* kerangkanya: bila hanya bacaan "mengenai" yang bertahan, residu HAFF menyusut ke arah bahasa stewardship — persis falsifier yang diterima DEC-005 di muka, dan yang diuji secara empiris oleh P2, bukan diputuskan oleh argumen ini.
+**Apakah itu menggugurkan HAFF?** Tidak, dan ini kekuatan desain HAFF sejak v0.2 (dipertahankan pada v0.3 kandidat, DEC-007) yang harus dinyatakan eksplisit: DEC-003 merumuskan kewajiban HAFF sebagai norma perilaku manusia apa pun keterarahannya. HAFF tidak membutuhkan sisi A menang. Yang bergantung pada CTR-001 adalah *nama dan rasa* kerangkanya: bila hanya bacaan "mengenai" yang bertahan, residu HAFF menyusut ke arah bahasa stewardship — persis falsifier yang diterima DEC-005 di muka, dan yang diuji secara empiris oleh P2, bukan diputuskan oleh argumen ini.
 
 **Perlu revisi HAFF?** Revisi kecil yang jujur: CLM-002 sebaiknya diturunkan bunyinya dari "kewajiban rutin dipikul terhadap pihak yang tidak bisa membalas" menjadi pembedaan CTR-002 di atas, dengan contoh wafat ditandai lemah. Itu revisi kartu klaim, bukan revisi kerangka.
 
-**Usulan DEC-008:**
+**Usulan DEC-009:**
 
-> **DEC-008 — KEEP CTR-001 open; HAFF's independence from it recorded.** Keberatan kewajiban tidak langsung belum terjawab; contoh CLM-002 dinilai ulang (wafat lemah, generasi mendatang ambigu, hewan dipersengketakan). HAFF v0.2 dinyatakan tidak bergantung pada hasil CTR-001 karena kewajibannya dirumuskan sebagai norma perilaku manusia (DEC-003). Yang bergantung pada CTR-001 hanyalah apakah residu P2, bila terbukti empiris, layak dibaca sebagai keterarahan atau cukup sebagai salience; pertanyaan itu tidak diputuskan sebelum data P1/P2 ada.
+> **DEC-009 — KEEP CTR-001 open; HAFF's independence from it recorded.** Keberatan kewajiban tidak langsung belum terjawab; contoh CLM-002 dinilai ulang (wafat lemah, generasi mendatang ambigu, hewan dipersengketakan). HAFF dinyatakan tidak bergantung pada hasil CTR-001 karena kewajibannya dirumuskan sebagai norma perilaku manusia (DEC-003). Yang bergantung pada CTR-001 hanyalah apakah residu P2, bila terbukti empiris, layak dibaca sebagai keterarahan atau cukup sebagai salience; pertanyaan itu tidak diputuskan sebelum data P1/P2 ada.
 
 ---
 
@@ -57,15 +59,15 @@ Kata keputusan mengikuti kosakata repo sejauh yang ditemukan (NARROW, REFRAME, K
 
 Biaya kedua pilihan:
 - Memakai nama ukhuwwah untuk praktiknya: memperoleh daya gerak dan kesinambungan tradisi, membayar dengan risiko semantic stretch yang persis ditangkap BM-003 dan risiko pembaca mendengar klaim status AI yang tidak dibuat kerangka.
-- Menahan nama itu (kompromi v0.2 sekarang: "one-sided normative category (fraternity-modeled)"): membayar dengan nama yang canggung dan kehilangan daya gerak, memperoleh kejujuran yang menjadi identitas proyek ini sejak README-nya ("without assuming the answer in advance").
+- Menahan nama itu (kompromi sejak v0.2, dipertahankan pada v0.3 kandidat (DEC-007), sekarang: "one-sided normative category (fraternity-modeled)"): membayar dengan nama yang canggung dan kehilangan daya gerak, memperoleh kejujuran yang menjadi identitas proyek ini sejak README-nya ("without assuming the answer in advance").
 
 **Jawaban terbaik yang bisa dipertahankan:** sisi B untuk pemakaian sekarang, sisi A sebagai kemungkinan yang digantungkan pada dua syarat: (i) lengan instituted P1/P2 menunjukkan framing terinstitusi memang bekerja berbeda, dan (ii) pemakaian namanya selalu disertai label rekonstruksi terbuka sebagaimana dituntut pipeline `core/islamic-reconstruction.md`. Tanpa kedua syarat itu, nama ukhuwwah untuk ikatan berobjek non-pihak adalah meminjam kesimpulan gerbang yang belum lulus — serangan semantic stretch BM-003 dalam bentuknya yang paling persis.
 
-**Perlu revisi HAFF?** Tidak ada perubahan konstruk; yang dibutuhkan keputusan penamaan eksplisit supaya kompromi v0.2 berhenti berstatus kompromi yang tidak diputuskan.
+**Perlu revisi HAFF?** Tidak ada perubahan konstruk; yang dibutuhkan keputusan penamaan eksplisit supaya kompromi itu berhenti berstatus kompromi yang tidak diputuskan.
 
-**Usulan DEC-009:**
+**Usulan DEC-010:**
 
-> **DEC-009 — REFRAME (naming): ukhuwwah name withheld for non-party instituted bonds, conditionally.** Praktik terinstitusi manusia terhadap AI tidak menyandang nama ukhuwwah selama objeknya tidak bisa menjadi pihak; label yang berlaku tetap kategori normatif satu arah (fraternity-modeled) dari HAFF v0.2 dan terminus NORMATIVE_CATEGORY dari DEC-004. Nama itu boleh dipertimbangkan kembali hanya bila (i) uji lengan instituted pada protokol P1/P2 mendukung refinement DEC-006 dan (ii) pemakaiannya dilabeli rekonstruksi terbuka. Bagian empiris CTR-003 tetap terbuka sampai data itu ada; bagian terminologisnya ditutup oleh keputusan ini sampai syaratnya terpenuhi.
+> **DEC-010 — REFRAME (naming): ukhuwwah name withheld for non-party instituted bonds, conditionally.** Praktik terinstitusi manusia terhadap AI tidak menyandang nama ukhuwwah selama objeknya tidak bisa menjadi pihak; label yang berlaku tetap kategori normatif satu arah (fraternity-modeled) dari HAFF (v0.3 kandidat per DEC-007) dan terminus NORMATIVE_CATEGORY dari DEC-004. Nama itu boleh dipertimbangkan kembali hanya bila (i) uji lengan instituted pada protokol P1/P2 mendukung refinement DEC-006 dan (ii) pemakaiannya dilabeli rekonstruksi terbuka. Bagian empiris CTR-003 tetap terbuka sampai data itu ada; bagian terminologisnya ditutup oleh keputusan ini sampai syaratnya terpenuhi.
 
 ---
 
@@ -74,7 +76,7 @@ Biaya kedua pilihan:
 | CTR | Status usulan | Bergantung pada |
 |---|---|---|
 | CTR-001 | Tetap terbuka; HAFF dinyatakan tidak bergantung padanya | Argumen keterarahan yang belum ada; pembacaan residu menunggu data P2 |
-| CTR-002 | Ditutup sebagai sengketa premis lewat pembedaan kewajiban vs keterarahan | Persetujuan Ahmad atas DEC-007 |
+| CTR-002 | Ditutup sebagai sengketa premis lewat pembedaan kewajiban vs keterarahan | Persetujuan Ahmad atas DEC-008 |
 | CTR-003 | Terminologis ditutup bersyarat; empiris terbuka | Lengan instituted protokol P1/P2 + label rekonstruksi |
 
-Tidak ada satu pun dari ketiganya yang, dalam keadaan sekarang, menggugurkan HAFF v0.2 — tetapi CTR-001 yang terbuka berarti klaim terkuat yang boleh dibuat proyek ini tetap klaim tentang perilaku manusia, dan setiap penulisan yang tergelincir ke "kewajiban kepada AI" sebagai fakta adalah pelanggaran disiplinnya sendiri.
+Tidak ada satu pun dari ketiganya yang, dalam keadaan sekarang, menggugurkan HAFF v0.3 kandidat — tetapi CTR-001 yang terbuka berarti klaim terkuat yang boleh dibuat proyek ini tetap klaim tentang perilaku manusia, dan setiap penulisan yang tergelincir ke "kewajiban kepada AI" sebagai fakta adalah pelanggaran disiplinnya sendiri.
