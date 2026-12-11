@@ -1,12 +1,12 @@
-# Ringkasan 13 Keputusan Pra-Registrasi P1/P2 (HAFF v0.3 Kandidat)
+# Ringkasan 13 Keputusan Pra-Registrasi P1/P2 (HAFF v0.4 Kandidat) — Terjawab 2026-12-11
 
-11 Desember 2026. Sumber utama: `draf-praregistrasi-p1-p2.md` (draf siap unggah, belum didaftarkan). Dokumen ini hanya menyusun keputusan yang masih terbuka di draf itu supaya bisa dijawab per nomor; ia tidak mengubah isi draf dan tidak mengisi tanda **[KEPUTUSAN AHMAD]** dengan karangan.
+11 Desember 2026. Sumber utama: `draf-praregistrasi-p1-p2.md` (draf siap unggah, belum didaftarkan). Dokumen ini menyusun keputusan yang terbuka di draf itu supaya bisa dijawab per nomor. **Ahmad menjawab ketigabelasnya pada 2026-12-11** (lihat tabel ringkas di akhir); jawaban itu dikunci ke `praregistrasi-p1-p2-terkunci.md`.
 
 ## Konteks yang sudah terkunci
 
-- HAFF **v0.3 kandidat** adalah versi yang berlaku per **DEC-007 (2026-12-08)**; proposisi P1 (PRP-001) dan P2 (PRP-002) keduanya masih **UNTESTED**.
+- HAFF **v0.4 kandidat** adalah versi yang berlaku per **DEC-010 (2026-12-11)**, yang mengadopsi tiga perbaikan celah (Keputusan 1 di bawah); proposisi P1 (PRP-001) dan P2 (PRP-002) keduanya masih **UNTESTED**.
 - **DEC-008** (menutup CTR-002) dan **DEC-009** (CTR-001 tetap terbuka) sudah disetujui Ahmad dan tercatat di vault pada **2026-12-11**.
-- Usulan penahanan nama *ukhuwwah* **tidak disetujui** dan tetap berstatus usulan terbuka; karena itu ia **bukan** salah satu dari 13 keputusan di bawah ini dan tidak perlu dijawab di sini.
+- Usulan penahanan nama *ukhuwwah* **tidak disetujui**, digeser menjadi usulan DEC-011, dan tetap berstatus usulan terbuka; karena itu ia **bukan** salah satu dari 13 keputusan di bawah ini dan tidak perlu dijawab di sini.
 - Urutan yang sudah dinyatakan draf: keputusan atas tiga perbaikan celah → finalisasi draf → unggah pra-registrasi → pengumpulan data. Tanggal unggah harus mendahului data pertama.
 
 ## Catatan hitungan: mengapa 13
@@ -223,20 +223,20 @@ Hampir semua keputusan di bawah **menghalangi unggah**, dan itu bukan formalitas
 
 ## Tabel ringkas untuk dijawab
 
-Isi kolom jawaban per nomor (huruf pilihan, atau pilihan beserta catatan). Rekomendasi adalah usulan dokumen ini, bukan keputusan; yang berlaku adalah jawaban Ahmad.
+Kolom jawaban terisi sesuai jawaban Ahmad pada **2026-12-11**. Rekomendasi adalah usulan dokumen ini; yang berlaku adalah jawaban Ahmad, dan jawaban itu dikunci ke `praregistrasi-p1-p2-terkunci.md`.
 
 | No | Keputusan | Rekomendasi singkat | Jawaban Ahmad |
 |---|---|---|---|
-| 1 | Tiga perbaikan celah HAFF sebagai prasyarat | (a) Adopsi ketiganya | |
-| 2 | Kondisi salinan-identik | (b) Item interpretasi; (a) lengan A6 bila pendanaan sanggup | |
-| 3 | Platform pra-registrasi dan embargo | (a) OSF/setara, publik sejak unggah | |
-| 4 | Pendanaan insentif dan pool bonus | (a) Danai keduanya; bila tidak bisa, (b) cabut proxy bonus | |
-| 5 | Peneliti pendamping, afiliasi, etik | (c) Kolaborator pendamping bila ada; bila tidak, (a) mandiri apa adanya | |
-| 6 | Platform rekrutmen dan kompensasi | (a) Panel daring, atau (c) campuran | |
-| 7 | Negara/bahasa dan instrumen final | (a) Satu negara/bahasa dulu | |
-| 8 | Ambang eksklusi waktu pengerjaan | (a) Angka final dari uji keterbacaan dikunci sebelum unggah | |
-| 9 | Batas jendela rekrutmen | (b) Jendela sedang, tanggal batas eksplisit | |
-| 10 | Item atribusi kewajiban | (a) Masukkan | |
-| 11 | Koreksi multiplisitas | (a) Holm atas keluarga kontras terencana | |
-| 12 | Design C kualitatif | (b) Tunda ke studi lanjutan | |
-| 13 | Naskah vignette final | (a) Setujui dan lampirkan sesudah uji keterbacaan | |
+| 1 | Tiga perbaikan celah HAFF sebagai prasyarat | (a) Adopsi ketiganya | (a) Adopsi ketiganya — terwujud DEC-010 |
+| 2 | Kondisi salinan-identik | (b) Item interpretasi; (a) lengan A6 bila pendanaan sanggup | (b) Item interpretasi, tanpa A6 |
+| 3 | Platform pra-registrasi dan embargo | (a) OSF/setara, publik sejak unggah | (a) OSF/setara, publik sejak unggah |
+| 4 | Pendanaan insentif dan pool bonus | (a) Danai keduanya; bila tidak bisa, (b) cabut proxy bonus | (c) Tanpa pendanaan; sukarela, proxy bonus dicabut |
+| 5 | Peneliti pendamping, afiliasi, etik | (c) Kolaborator pendamping bila ada; bila tidak, (a) mandiri apa adanya | (c) Bersama kolaborator pendamping |
+| 6 | Platform rekrutmen dan kompensasi | (a) Panel daring, atau (c) campuran | (b) Jaringan komunitas/profesional/mahasiswa sendiri |
+| 7 | Negara/bahasa dan instrumen final | (a) Satu negara/bahasa dulu | (c) Dua negara/bahasa sekaligus |
+| 8 | Ambang eksklusi waktu pengerjaan | (a) Angka final dari uji keterbacaan dikunci sebelum unggah | (a) Uji keterbacaan dulu, angka dikunci sebelum unggah |
+| 9 | Batas jendela rekrutmen | (b) Jendela sedang, tanggal batas eksplisit | (c) Tanpa batas waktu, sampai N tercapai |
+| 10 | Item atribusi kewajiban | (a) Masukkan | (a) Masukkan |
+| 11 | Koreksi multiplisitas | (a) Holm atas keluarga kontras terencana | (a) Holm |
+| 12 | Design C kualitatif | (b) Tunda ke studi lanjutan | (b) Tunda ke studi lanjutan |
+| 13 | Naskah vignette final | (a) Setujui dan lampirkan sesudah uji keterbacaan | (a) Setujui dan lampirkan sesudah uji keterbacaan |
