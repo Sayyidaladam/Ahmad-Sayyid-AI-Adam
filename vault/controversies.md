@@ -8,14 +8,14 @@ The project's live disputes, carded 2026-12-03 (VER-029) from material already r
 
 - **Side A (CLM-002):** an obligation-bearing relationship does not logically require two moral agents; obligations are routinely borne toward parties that cannot reciprocate as moral agents — future generations, the dead (executing a wasiyya, settling debts), animals under ihsan. On this side, duties within a human–AI relation could in principle be duties *to* the AI.
 - **Side B (the Kantian objection, recorded in UNC-002):** in every Side-A example, the duty is grounded in duties to agents or to oneself — duties *regarding* the non-agent, not duties *to* it. Nothing in the examples shows a duty owed *to* a non-agent, so nothing licenses "duties to AI".
-- **Status:** **open** — the project's load-bearing dispute. DEC-002 narrowed H3 rather than resolving this; HAFF v0.2 was deliberately formulated (DEC-003) so that its claims do not require Side A to win: its duties are human-conduct norms, whatever their directedness.
+- **Status:** **open per DEC-009 (2026-12-11)** — the project's load-bearing dispute. DEC-002 narrowed H3 rather than resolving this; HAFF v0.2 was deliberately formulated (DEC-003) so that its claims do not require Side A to win: its duties are human-conduct norms, whatever their directedness.
 - **What would settle it:** a worked account of directed duties toward non-agents that survives the indirect-duty reply — or agreement that the project's claims only ever need the "regarding" reading, in which case HAFF's surviving residue shrinks toward stewardship language (the falsifier DEC-005 accepted in advance).
 
 ## CTR-002 — ASM-001: do obligation-bearing relations require two moral agents?
 
 - **Side A (ASM-001, the premise extracted from CLM-001/H3):** yes — obligation is a relation between agents; where one side cannot hold or owe obligations, "obligation-bearing relationship" is a category error.
 - **Side B (CLM-002):** no — one-sided obligation is a familiar structure (see CTR-001's examples); reciprocity of *standing* is not a logical precondition of obligation.
-- **Status:** **disputed, unresolved.** The claim graph (VER-025) identifies CLM-002 vs ASM-001 as the graph's strongest contradiction. The project proceeded by narrowing (DEC-002: H3 survives only as a conditional about the moral-reciprocity *sense* of fraternity) rather than by deciding the premise.
+- **Status:** **closed as a premise dispute per DEC-008 (2026-12-11).** The claim graph (VER-025) identifies CLM-002 vs ASM-001 as the graph's strongest contradiction. The project proceeded by narrowing (DEC-002: H3 survives only as a conditional about the moral-reciprocity *sense* of fraternity) rather than by deciding the premise.
 - **Relation to CTR-001:** CTR-002 is about the premise; CTR-001 is about the directedness of the resulting duties. They are distinct disputes, but a settlement of either constrains the other.
 - **What would settle it:** an agreed analysis of the example cases (future generations, the dead, animals) that both sides accept as showing — or not showing — genuinely one-sided obligation.
 
