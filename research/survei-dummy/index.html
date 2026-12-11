@@ -33,6 +33,7 @@ td,th{border:1px solid #ccc;padding:.35rem .5rem;text-align:start}
 <script>
 "use strict";
 const app=document.querySelector("#app");
+const $=s=>document.querySelector(s);
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 const T={
@@ -171,7 +172,7 @@ function setLang(lang){S.lang=lang;L=T[lang];document.documentElement.lang=lang;
 function mark(page){const now=Date.now();S.times[page]=Math.round((now-S.pageStart)/10)/100;S.pageStart=now;}
 function page(html){app.innerHTML=html;window.scrollTo(0,0);}
 function err(){const e=document.querySelector(".err");if(e)e.textContent=L.required;}
-function scaleHTML(name,labels,min){min=min||1;let h='<div class="scale" role="radiogroup">';
+function scaleHTML(name,labels,min){min=(min===undefined?1:min);let h='<div class="scale" role="radiogroup">';
  labels.forEach((lab,i)=>{const v=min+i;h+='<label><input type="radio" name="'+name+'" value="'+v+'"> '+v+'</label>';});
  h+='</div><div class="anchors">'+labels.map((lab,i)=>lab?(min+i)+" = "+esc(lab):"").filter(Boolean).join(" · ")+'</div>';return h;}
 function radioVal(name){const el=document.querySelector('input[name="'+name+'"]:checked');return el?el.value:null;}
