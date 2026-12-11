@@ -15,145 +15,197 @@
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <link rel="canonical" href="https://sayyidaladam.github.io/Ahmad-Sayyid-AI-Adam/" />
-<meta name="theme-color" content="#14213d" />
+<meta name="theme-color" content="#111c33" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:image" content="https://sayyidaladam.github.io/Ahmad-Sayyid-AI-Adam/og-image.png" />
 <style>
-  *{box-sizing:border-box}
-  :root{--bg:#f4f4ef;--card:#fffdf7;--card2:#efeee4;--ink:#1d2230;--soft:#55607a;--line:#d9d6c6;--navy:#1d2a4a;--navy2:#14213d;--gold:#b07d2b;--goldb:#e0a458;--blue:#3f6390;--teal:#0e7a66;--red:#9c2b2b;--val:#177245;--valbg:#e2efe4;--draf:#8a5d00;--drafbg:#f7ecd2;--shadow:0 1px 2px rgba(20,25,40,.06),0 8px 24px rgba(20,25,40,.06);color-scheme:light}
-  @media (prefers-color-scheme: dark){:root{--bg:#10131d;--card:#171c2c;--card2:#1f2639;--ink:#e9ebf2;--soft:#a3adc2;--line:#2e3852;--gold:#d9a84e;--goldb:#e0a458;--val:#5cc98a;--valbg:#173527;--draf:#e5bc62;--drafbg:#3a2f14;color-scheme:dark}}
-  html{scroll-behavior:smooth}
-  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,"Segoe UI",Tahoma,sans-serif;font-size:16.5px;line-height:1.65}
-  h1,h2,h3{font-family:Georgia,"Spectral",serif;line-height:1.25;margin:0}
-  html[lang="ar"] body{font-family:"Segoe UI",Tahoma,system-ui,sans-serif}
-  html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3{font-family:Georgia,serif}
-  a{color:var(--blue)}
-  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-  .hero{background:var(--navy2);color:#e9ebf2;position:relative;overflow:hidden}
-  .hero-in{padding:48px 0 38px;position:relative;display:grid;grid-template-columns:1.6fr 1fr;gap:28px;align-items:center}
-  @media(max-width:860px){.hero-in{grid-template-columns:1fr}}
-  .wordmark{font-family:monospace;font-size:13.5px;letter-spacing:.08em;color:var(--goldb);margin-bottom:12px}
-  .hero h1{font-size:clamp(30px,5vw,48px)}
-  .lede{font-size:18px;color:#c6cede;max-width:640px}
-  .lede b{color:#fff}
-  .chips{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 4px}
-  .chip{font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.3)}
-  .chip.gold{background:var(--goldb);color:#241a02;border-color:var(--goldb)}
-  .herofig{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:16px}
-  .herofig figcaption{font-size:13px;color:#c6cede;text-align:center;margin-top:6px}
-  .dash{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 0 4px}
-  @media(max-width:860px){.dash{grid-template-columns:1fr}}
-  .dash .card{display:flex;gap:16px;align-items:center;padding:16px 18px}
-  .dash h3{font-size:15.5px;margin-bottom:2px}
-  .dash p{font-size:13px;color:var(--soft);margin:0}
-  .segbar{display:flex;gap:4px;margin-top:8px}
-  .segbar i{flex:1;height:10px;border-radius:4px;background:var(--card2);border:1px solid var(--line)}
-  .segbar i.done{background:var(--val);border-color:var(--val)}
-  .segbar i.now{background:var(--goldb);border-color:var(--gold)}
-  .stickybar{position:sticky;top:0;z-index:50;background:var(--card);border-bottom:1px solid var(--line);box-shadow:var(--shadow)}
-  .stickybar .in{max-width:1120px;margin:0 auto;padding:8px 20px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
-  .stickybar a{font-size:13.5px;font-weight:600;text-decoration:none;padding:6px 10px;border-radius:999px;color:var(--soft)}
-  .stickybar a.on{background:var(--navy);color:#fff}
-  .langbar{margin-inline-start:auto;display:flex;gap:4px}
-  .langbar button{border:1px solid var(--line);background:var(--card2);color:var(--ink);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700;cursor:pointer}
-  .langbar button[aria-pressed="true"]{background:var(--goldb);color:#241a02;border-color:var(--gold)}
-  #progress{height:3px;background:var(--goldb);width:0}
-  section.blk{padding:44px 0 8px}
-  .sec-head{display:flex;gap:14px;align-items:baseline;margin-bottom:8px}
-  .sec-head .no{font-family:monospace;font-weight:700;background:var(--navy);color:#fff;border-radius:50%;width:32px;height:32px;display:inline-flex;align-items:center;justify-content:center;flex:none;transform:translateY(4px)}
-  .sec-head h2{font-size:clamp(23px,3.4vw,31px)}
-  .sec-sub{color:var(--soft);max-width:880px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
-  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-  @media(max-width:860px){.grid3,.grid2{grid-template-columns:1fr}}
-  .pad{padding:18px 20px}
-  .badge{font-size:11.5px;font-weight:700;letter-spacing:.05em;padding:3px 9px;border-radius:999px;white-space:nowrap}
-  .b-val{background:var(--valbg);color:var(--val)} .b-draf{background:var(--drafbg);color:var(--draf)} .b-no{background:#f9e3e0;color:var(--red)}
-  @media (prefers-color-scheme: dark){.b-no{background:#3d1d1a}}
-  .bigicon{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:10px}
-  .ladder{display:flex;flex-direction:column;gap:8px}
-  .rung{display:flex;gap:12px;align-items:center;text-align:start;width:100%;padding:13px 16px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);cursor:pointer;font:inherit}
-  .rung .lv{font-family:monospace;font-weight:700;font-size:13px;color:#fff;border-radius:8px;padding:4px 9px;flex:none}
-  .rung b{font-size:15.5px} .rung span{font-size:13px;color:var(--soft)}
-  .rung.sel{outline:2.5px solid var(--goldb)}
-  .detailbox{padding:18px 20px;min-height:190px}
-  .detailbox h3{font-size:18px;margin-bottom:6px}
-  .meter{height:10px;border-radius:6px;background:var(--card2);border:1px solid var(--line);overflow:hidden;margin:8px 0 4px}
-  .meter i{display:block;height:100%;background:var(--teal)}
-  .warn{border-inline-start:4px solid var(--red);background:var(--card);border-radius:10px;padding:13px 16px;font-size:14.5px;margin-top:14px}
-  .dimgrid{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
-  .dim{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600;cursor:pointer}
-  .dim[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
-  .loop{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:12px 0}
-  .loop .st{background:var(--navy);color:#fff;border-radius:999px;padding:6px 13px;font-weight:700;font-size:13.5px}
-  .loop .arr{color:var(--gold);font-weight:700}
-  .pipe{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
-  .pstep{font-size:12.5px;font-weight:600;border:1px solid var(--line);border-radius:8px;padding:6px 10px;background:var(--card2);color:var(--soft)}
-  .pstep.done{background:var(--valbg);color:var(--val);border-color:var(--val)}
-  .pstep.now{background:var(--goldb);color:#241a02;border-color:var(--gold)}
-  .tests{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:10px}
-  .test{padding:13px 15px;font-size:14px}
-  .test b{display:block;font-size:14.5px;margin-bottom:3px}
-  .decs{display:flex;flex-wrap:wrap;gap:8px}
-  .dec{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:8px 12px;font-family:monospace;font-size:13px;font-weight:700;cursor:pointer}
-  .dec[aria-pressed="true"]{background:var(--goldb);color:#241a02;border-color:var(--gold)}
-  .bm{padding:16px 18px}
-  .bm h3{font-size:16px} .bm .prompt{font-style:italic;font-size:14px;color:var(--soft)}
-  .bm p{font-size:14px}
-  .bars{display:flex;flex-direction:column;gap:9px;margin-top:6px}
-  .bar-row{display:grid;grid-template-columns:170px 1fr 52px;gap:10px;align-items:center;font-size:13.5px}
-  @media(max-width:560px){.bar-row{grid-template-columns:110px 1fr 44px}}
-  .bar-track{height:14px;border-radius:7px;background:var(--card2);border:1px solid var(--line);overflow:hidden}
-  .bar-fill{height:100%;background:var(--blue)}
-  .bar-fill.top{background:var(--goldb)}
-  .stage{display:flex;gap:12px;margin-bottom:10px}
-  .stage .n{flex:none;width:28px;height:28px;border-radius:50%;background:var(--blue);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:14px}
-  .stage p{margin:2px 0 0;font-size:14px}
-  .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}
-  @media(max-width:860px){.flow{grid-template-columns:1fr 1fr}}
-  @media(max-width:520px){.flow{grid-template-columns:1fr}}
-  .flow .fc{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--card2);font-size:13.5px}
-  .flow .fc b{display:block;font-size:14.5px;margin-bottom:3px}
-  .flow .fc .v{font-weight:700}
-  .gate{list-style:none;margin:10px 0;padding:0}
-  .gate li{padding:8px 12px;border:1px solid var(--line);border-radius:10px;margin-bottom:7px;font-size:14.5px;background:var(--card2)}
-  .gate li::before{content:"✗ ";color:var(--red);font-weight:700}
-  .term{padding:15px 17px}.term h3{font-size:16px;margin-bottom:4px}.term p{font-size:14px;margin:0}
-  .gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
-  footer{background:var(--navy2);color:#c6cede;margin-top:52px;padding:36px 0}
-  footer a{color:#9db8e8}
-  .citebox{background:var(--card2);border:1px dashed var(--gold);border-radius:12px;padding:12px 14px;font-size:13.5px;margin:10px 0}
-  .btn{display:inline-block;margin:4px 8px 4px 0;padding:9px 14px;border-radius:999px;background:var(--navy);color:#fff;font-weight:700;font-size:13.5px;border:none;cursor:pointer;text-decoration:none}
-  .skip{position:absolute;left:-9999px;top:0;background:var(--navy);color:#fff;padding:10px 16px;z-index:99;border-radius:0 0 12px 0}
-  .skip:focus{left:0}
-  :focus-visible{outline:3px solid var(--goldb);outline-offset:2px}
-  @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
-  .tl{position:relative;margin:14px 0 6px;padding-inline-start:26px;border-inline-start:3px solid var(--line)}
-  .tl .ev{position:relative;padding:0 0 18px}
-  .tl .ev::before{content:"";position:absolute;inset-inline-start:-35px;top:5px;width:13px;height:13px;border-radius:50%;background:var(--goldb);border:3px solid var(--card)}
-  .tl .d{font-size:12.5px;font-weight:700;letter-spacing:.05em;color:var(--gold);text-transform:uppercase}
-  .tl .t{font-weight:700;font-size:16px;margin:1px 0 2px}
-  .tl .x{font-size:14.5px;color:var(--soft);margin:0;max-width:720px}
-  .gwrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--card);padding:6px}
-  .gleg{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--soft);margin-top:8px}
-  .gleg i{display:inline-block;width:22px;height:0;border-top:3px solid var(--teal);vertical-align:middle;margin-inline-end:6px}
-  .gleg i.t{border-top-color:var(--red);border-top-style:dashed}
-  .gleg i.h{border-top-color:var(--gold)}
-  .dtab{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:10px}
-  .dtab th,.dtab td{border:1px solid var(--line);padding:9px 11px;vertical-align:top;text-align:start}
-  .dtab th{background:var(--card2)}
-  .dtab td.a{font-weight:700;white-space:nowrap}
-  .dtab td.v2{background:var(--valbg)}
-  .srclist{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
-  @media(max-width:760px){.srclist{grid-template-columns:1fr}}
-  .src{border:1px solid var(--line);border-radius:12px;padding:10px 13px;background:var(--card)}
-  .src .id{font-family:monospace;font-size:12.5px;color:var(--gold);font-weight:700}
-  .src .t{font-weight:700;font-size:14.5px}
-  .src .n{font-size:13.5px;color:var(--soft)}
-  .lnkrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;align-items:center;font-size:13.5px}
-  .lnkrow a{border:1px solid var(--line);border-radius:999px;padding:5px 11px;text-decoration:none;background:var(--card);font-family:monospace;font-size:12.5px}
-  #toTop{position:fixed;inset-inline-end:16px;bottom:16px;z-index:60;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--navy);color:#fff;font-size:19px;cursor:pointer}
+*{box-sizing:border-box}
+:root{
+ --bg:#f3f1e8;--bg2:#ece8da;--card:#fffdf7;--card2:#efecdf;--ink:#1c2233;--soft:#45516b;--line:#d5d0bd;
+ --navy:#1d2a4a;--navy2:#111c33;--gold:#8a5d00;--goldb:#e0a458;--gold-soft:#f7ecd2;--blue:#2f5280;--teal:#0b6b58;--red:#932626;
+ --val:#14663d;--valbg:#dfeee2;--draf:#7c5200;--drafbg:#f7ecd2;
+ --shadow:0 1px 2px rgba(17,28,51,.05),0 10px 30px rgba(17,28,51,.07);--shadow-lg:0 2px 4px rgba(17,28,51,.06),0 18px 44px rgba(17,28,51,.12);
+ --r:18px;--r-sm:12px;--wrap:1180px;--prose:72ch;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1320;--bg2:#121828;--card:#171e30;--card2:#1f2942;--ink:#edf0f7;--soft:#b4bdd2;--line:#33405f;--gold:#e5bc62;--blue:#9db8e8;--teal:#4fc3a8;--red:#f0a49d;--val:#6fd69a;--valbg:#173527;--draf:#e5bc62;--drafbg:#3a2f14;--gold-soft:#3a2f14;--shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.28);--shadow-lg:0 18px 44px rgba(0,0,0,.4);color-scheme:dark}}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:linear-gradient(180deg,var(--bg) 0,var(--bg2) 520px,var(--bg) 900px);color:var(--ink);
+ font-family:"Public Sans",system-ui,"Segoe UI",Tahoma,sans-serif;font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
+h1,h2,h3{font-family:Georgia,"Spectral","Times New Roman",serif;line-height:1.18;margin:0;letter-spacing:-.012em;text-wrap:balance}
+p{text-wrap:pretty}
+html[lang="ar"] body{font-family:"Segoe UI",Tahoma,system-ui,sans-serif;line-height:1.9}
+html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3{font-family:Georgia,"Traditional Arabic",serif;line-height:1.45}
+a{color:var(--blue);text-underline-offset:3px}
+img,svg{max-width:100%}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-inline:24px}
+@media(max-width:560px){.wrap{padding-inline:16px}body{font-size:16.5px}}
+/* hero */
+.hero{background:radial-gradient(720px 420px at 88% -10%,rgba(224,164,88,.28),transparent 62%),radial-gradient(640px 460px at -8% 110%,rgba(63,99,144,.5),transparent 60%),linear-gradient(155deg,#16233f,var(--navy2) 62%);color:#eef1f8;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -120px -190px auto;width:430px;height:430px;border:1px solid rgba(224,164,88,.28);border-radius:50%;box-shadow:0 0 0 54px rgba(224,164,88,.05),0 0 0 118px rgba(224,164,88,.035);pointer-events:none}
+.hero-in{padding:64px 0 54px;position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(280px,.95fr);gap:44px;align-items:center}
+@media(max-width:900px){.hero-in{grid-template-columns:1fr;gap:28px;padding:44px 0 38px}}
+.wordmark{overflow-wrap:anywhere;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;font-weight:700;letter-spacing:.14em;color:var(--goldb);margin-bottom:18px}
+.wordmark::before{content:"";display:inline-block;width:34px;height:2px;background:var(--goldb);vertical-align:middle;margin-inline-end:12px}
+.hero h1{font-size:clamp(34px,5.4vw,58px);max-width:13ch}
+html[lang="ar"] .hero h1{max-width:none}
+.lede{font-size:clamp(17px,2vw,19.5px);line-height:1.72;color:#d3daea;max-width:62ch;margin:20px 0 0}
+.lede b{color:#fff}.lede i{color:#f3d9ae}
+.chips{display:flex;gap:9px;flex-wrap:wrap;margin:26px 0 0}
+.chip{font-size:13px;font-weight:700;line-height:1.35;padding:8px 13px;border-radius:999px;border:1px solid rgba(255,255,255,.38);background:rgba(255,255,255,.06)}
+.chip.gold{background:var(--goldb);color:#241a02;border-color:var(--goldb)}
+.herofig{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.2);border-radius:22px;padding:20px 20px 14px;box-shadow:0 24px 54px rgba(0,0,0,.28);backdrop-filter:blur(6px)}
+.herofig figcaption{font-size:13.5px;line-height:1.55;color:#d3daea;text-align:center;margin-top:8px}
+/* sticky nav: one scrollable row, never a tall wrapped block on phones */
+.stickybar{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--card) 92%,transparent);border-bottom:1px solid var(--line);box-shadow:0 6px 22px rgba(17,28,51,.08);backdrop-filter:blur(10px)}
+.stickybar .in{max-width:var(--wrap);margin:0 auto;padding:7px 24px;display:flex;gap:4px;align-items:center;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.stickybar .in::-webkit-scrollbar{display:none}
+.stickybar nav{display:flex;gap:4px;align-items:center;flex:none}
+.stickybar a{font-size:13.5px;font-weight:650;text-decoration:none;padding:10px 11px;min-height:44px;display:inline-flex;align-items:center;border-radius:999px;color:var(--soft);white-space:nowrap}
+.stickybar a:hover{background:var(--card2);color:var(--ink)}
+.stickybar a.on{background:var(--navy);color:#fff}
+.langbar{margin-inline-start:auto;display:flex;gap:4px;flex:none;padding-inline-start:10px}
+.langbar button{border:1px solid var(--line);background:var(--card2);color:var(--ink);border-radius:999px;padding:10px 13px;min-height:44px;font:inherit;font-size:13px;font-weight:750;cursor:pointer}
+.langbar button[aria-pressed="true"]{background:var(--goldb);color:#241a02;border-color:var(--gold)}
+#progress{height:3px;background:linear-gradient(90deg,var(--goldb),var(--teal));width:0}
+/* dashboard */
+.dashwrap{margin:30px 0 2px}
+.eyebrow{font-family:ui-monospace,Menlo,monospace;font-size:12px;font-weight:750;letter-spacing:.13em;text-transform:uppercase;color:var(--gold);margin:0 0 12px;display:flex;align-items:center;gap:12px}
+.eyebrow::after{content:"";height:1px;background:var(--line);flex:1}
+.dash{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:900px){.dash{grid-template-columns:1fr}}
+.dash .card>svg{flex:none}.dash .card{display:flex;gap:18px;align-items:center;padding:20px 22px;border-top:4px solid var(--goldb)}
+.dash .card:nth-child(2){border-top-color:var(--red)}
+.dash .card:nth-child(3){border-top-color:var(--teal)}
+.dash h3{font-size:17px;margin-bottom:4px}.dash p{font-size:14px;line-height:1.6;color:var(--soft);margin:0}
+.segbar{display:flex;gap:4px;margin:10px 0}
+.segbar i{flex:1;height:10px;border-radius:4px;background:var(--card2);border:1px solid var(--line)}
+.segbar i.done{background:var(--val);border-color:var(--val)}.segbar i.now{background:var(--goldb);border-color:var(--gold)}
+/* sections */
+section.blk{padding:58px 0 10px;scroll-margin-top:76px}
+@media(max-width:560px){section.blk{padding-top:42px}}
+.sec-head{display:flex;gap:16px;align-items:center;margin-bottom:12px}
+.sec-head::after{content:"";height:1px;background:linear-gradient(90deg,var(--line),transparent);flex:1;min-width:24px}
+.sec-head .no{font-family:ui-monospace,Menlo,monospace;font-weight:800;font-size:15px;background:var(--navy);color:#fff;border-radius:50%;width:40px;height:40px;display:inline-flex;align-items:center;justify-content:center;flex:none;box-shadow:0 6px 16px rgba(17,28,51,.22)}
+.sec-head h2{font-size:clamp(26px,3.6vw,36px)}
+.sec-sub{color:var(--soft);max-width:var(--prose);font-size:16.5px;margin:0 0 22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:stretch}
+@media(max-width:980px){.grid3{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.grid3,.grid2{grid-template-columns:1fr}}
+.pad{padding:22px 24px}
+@media(max-width:560px){.pad{padding:19px 18px}}
+.card h3{font-size:18px}
+.badge{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.06em;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.b-val{background:var(--valbg);color:var(--val)}.b-draf{background:var(--drafbg);color:var(--draf)}.b-no{background:#f9e3e0;color:var(--red)}
+@media (prefers-color-scheme:dark){.b-no{background:#3d1d1a}}
+.bigicon{width:46px;height:46px;border-radius:13px;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+/* interactive widgets */
+.ladder{display:flex;flex-direction:column;gap:9px}
+.rung{display:flex;gap:12px;align-items:center;text-align:start;padding:13px 16px;min-height:52px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);cursor:pointer;font:inherit;box-shadow:var(--shadow)}
+.rung .lv{font-family:ui-monospace,Menlo,monospace;font-weight:800;font-size:13px;color:#fff;border-radius:8px;padding:5px 10px;flex:none}
+.rung b{font-size:16px}.rung span{font-size:13.5px;color:var(--soft)}
+.rung.sel{outline:3px solid var(--goldb);outline-offset:1px;border-color:transparent}
+.detailbox{padding:24px;min-height:210px;border-top:4px solid var(--teal)}
+.detailbox h3{font-size:21px;margin-bottom:8px}
+.meter{height:11px;border-radius:6px;background:var(--card2);border:1px solid var(--line);overflow:hidden;margin:8px 0 6px}
+.meter i{display:block;height:100%;background:linear-gradient(90deg,var(--teal),var(--goldb))}
+.warn{border-inline-start:5px solid var(--red);background:var(--card);border-radius:0 var(--r-sm) var(--r-sm) 0;padding:16px 20px;font-size:15.5px;line-height:1.68;margin-top:18px;box-shadow:var(--shadow);max-width:var(--prose)}
+html[dir="rtl"] .warn{border-radius:var(--r-sm) 0 0 var(--r-sm)}
+.dimgrid{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:16px}
+.dim{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:11px 16px;min-height:46px;font:inherit;font-size:14.5px;font-weight:650;cursor:pointer}
+.dim[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.loop{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin:16px 0 20px}
+.loop .st{background:var(--navy);color:#fff;border-radius:999px;padding:8px 14px;font-weight:750;font-size:13.5px;letter-spacing:.02em}
+.loop .arr{color:var(--gold);font-weight:800}
+html[dir="rtl"] .loop .arr{display:inline-block;transform:scaleX(-1)}
+.pipe{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 22px}
+.pstep{font-size:12.5px;font-weight:650;border:1px solid var(--line);border-radius:9px;padding:8px 11px;background:var(--card2);color:var(--soft)}
+.pstep.done{background:var(--valbg);color:var(--val);border-color:var(--val)}
+.pstep.now{background:var(--goldb);color:#241a02;border-color:var(--gold)}
+.tests{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr));gap:12px}
+.test{padding:17px 19px;font-size:14.5px;line-height:1.62}
+.test b{display:block;font-size:15.5px;margin-bottom:4px;font-family:Georgia,serif}
+.decs{display:flex;flex-wrap:wrap;gap:9px}
+.dec{max-width:100%;overflow-wrap:anywhere;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:11px;padding:11px 14px;min-height:46px;font-family:ui-monospace,Menlo,monospace;font-size:13px;font-weight:800;cursor:pointer}
+.dec[aria-pressed="true"]{background:var(--goldb);color:#241a02;border-color:var(--gold)}
+.bm{padding:20px 22px}.bm h3{font-size:17px}.bm .prompt{font-style:italic;font-size:14.5px;color:var(--soft)}.bm p{font-size:14.5px;line-height:1.68}
+.bars{display:flex;flex-direction:column;gap:11px;margin-top:8px}
+.bar-row{display:grid;grid-template-columns:190px 1fr 92px;gap:12px;align-items:center;font-size:14px}
+@media(max-width:640px){.bar-row{grid-template-columns:1fr auto;grid-template-areas:"label val" "track track"}.bar-row>*:nth-child(1){grid-area:label}.bar-row>*:nth-child(2){grid-area:track}.bar-row>*:nth-child(3){grid-area:val}}
+.bar-track{height:15px;border-radius:8px;background:var(--card2);border:1px solid var(--line);overflow:hidden}
+.bar-fill{height:100%;background:var(--blue)}.bar-fill.top{background:linear-gradient(90deg,var(--gold),var(--goldb))}
+/* latest research */
+.latest{margin-top:16px;padding:26px;border-top:5px solid var(--goldb);background:linear-gradient(180deg,var(--gold-soft),var(--card) 190px)}
+@media(max-width:560px){.latest{padding:20px 18px}}
+.latest-head{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+.latest-head h3{font-size:clamp(21px,2.6vw,26px)}
+.latgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0 6px}
+@media(max-width:980px){.latgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.latgrid{grid-template-columns:1fr}}
+.latcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 17px}
+.latcard h4{margin:0 0 6px;font-size:15.5px;line-height:1.4}
+.latcard p{margin:0;font-size:14px;line-height:1.62;color:var(--soft)}
+.latcard .badge{margin-bottom:9px}
+/* islam path */
+.stage{display:flex;gap:14px;margin-bottom:14px}
+.stage .n{flex:none;width:34px;height:34px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:15px;margin-top:2px}
+.stage p{margin:3px 0 0;font-size:15px;line-height:1.65;color:var(--soft)}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:14px 0 18px}
+@media(max-width:980px){.flow{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.flow{grid-template-columns:1fr}}
+.flow .fc{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--card2);font-size:14px;line-height:1.62}
+.flow .fc b{display:block;font-size:15.5px;margin-bottom:5px}.flow .fc .v{font-weight:750}
+.gate{list-style:none;margin:14px 0;padding:0}
+.gate li{padding:11px 14px;border:1px solid var(--line);border-radius:11px;margin-bottom:8px;font-size:15px;background:var(--card2)}
+.gate li::before{content:"✗ ";color:var(--red);font-weight:800}
+.term{padding:19px 21px}.term h3{font-size:17px;margin-bottom:5px}.term p{font-size:14.5px;line-height:1.66;margin:0;color:var(--soft)}
+.gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:13px;margin-bottom:22px}
+/* footer */
+footer{background:radial-gradient(560px 300px at 90% 0,rgba(224,164,88,.18),transparent 60%),var(--navy2);color:#d3daea;margin-top:66px;padding:48px 0 40px}
+footer h2{color:#fff}
+footer a{color:#b9cdf2}
+.footgrid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(220px,.8fr);gap:36px}
+@media(max-width:760px){.footgrid{grid-template-columns:1fr}}
+.footstatus{border:1px solid rgba(255,255,255,.24);border-radius:14px;padding:16px 18px;font-size:14.5px;line-height:1.65;background:rgba(255,255,255,.05)}
+.citebox{background:var(--card2);border:1.5px dashed var(--gold);border-radius:14px;padding:16px 18px;font-size:14px;line-height:1.65;margin:12px 0 16px;overflow-wrap:anywhere}
+.btn{display:inline-flex;align-items:center;min-height:46px;margin:4px 8px 4px 0;padding:11px 17px;border-radius:999px;background:var(--navy);color:#fff;font-weight:750;font-size:14px;border:1px solid var(--navy);cursor:pointer;text-decoration:none;font-family:inherit}
+.btn:hover{background:var(--blue)}
+.skip{position:absolute;inset-inline-start:-9999px;top:0;background:var(--navy);color:#fff;padding:12px 18px;z-index:99;border-radius:0 0 12px 0}
+.skip:focus{inset-inline-start:0}
+:focus-visible{outline:3px solid var(--goldb);outline-offset:3px;border-radius:6px}
+/* timeline / graph / table */
+.tl{position:relative;margin:18px 0 8px;padding-inline-start:30px;border-inline-start:3px solid var(--line)}
+.tl .ev{position:relative;padding:0 0 22px}
+.tl .ev::before{content:"";position:absolute;inset-inline-start:-39px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--goldb);border:3px solid var(--bg)}
+.tl .d{font-size:12.5px;font-weight:800;letter-spacing:.06em;color:var(--gold);text-transform:uppercase}
+.tl .t{font-weight:750;font-size:17px;margin:2px 0 3px;font-family:Georgia,serif}
+.tl .x{font-size:15px;line-height:1.66;color:var(--soft);margin:0;max-width:var(--prose)}
+.gwrap,.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--card);padding:8px;box-shadow:var(--shadow);-webkit-overflow-scrolling:touch}
+.gwrap svg{display:block;width:100%;height:auto;min-width:640px}
+.scrollhint{font-size:13px;color:var(--soft);margin:8px 2px 0}
+.gleg{display:flex;gap:18px;flex-wrap:wrap;font-size:13.5px;color:var(--soft);margin-top:10px}
+.gleg i{display:inline-block;width:24px;height:0;border-top:3px solid var(--teal);vertical-align:middle;margin-inline-end:7px}
+.gleg i.t{border-top-color:var(--red);border-top-style:dashed}.gleg i.h{border-top-color:var(--gold)}
+.dtab{width:100%;min-width:640px;border-collapse:collapse;font-size:15px;line-height:1.6}
+.dtab caption{text-align:start;font-weight:750;padding:8px 10px}
+.dtab th,.dtab td{border:1px solid var(--line);padding:11px 13px;vertical-align:top;text-align:start}
+.dtab th{background:var(--card2)}.dtab td.a{font-weight:750}.dtab td.v2{background:var(--valbg)}
+.srclist{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-top:12px}
+@media(max-width:760px){.srclist{grid-template-columns:1fr}}
+.src{border:1px solid var(--line);border-radius:13px;padding:13px 16px;background:var(--card)}
+.src .id{font-family:ui-monospace,Menlo,monospace;font-size:12.5px;color:var(--gold);font-weight:800}
+.src .t{font-weight:750;font-size:15px}.src .n{font-size:14px;color:var(--soft)}
+.lnkrow{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px;align-items:center;font-size:14px}
+.lnkrow a{border:1px solid var(--line);border-radius:999px;padding:10px 14px;min-height:44px;display:inline-flex;align-items:center;text-decoration:none;background:var(--card);font-family:ui-monospace,Menlo,monospace;font-size:12.5px;overflow-wrap:anywhere}
+.lnkrow a:hover{border-color:var(--gold);color:var(--ink)}
+#toTop{position:fixed;inset-inline-end:16px;bottom:16px;z-index:60;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--navy);color:#fff;font-size:20px;cursor:pointer;box-shadow:var(--shadow-lg)}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+ .card,.rung,.dim,.dec,.btn,.lnkrow a{transition:transform .18s ease,border-color .18s ease,background .18s ease}
+ .grid3>.card:hover,.tests>.card:hover,.gloss>.card:hover,.latcard:hover{transform:translateY(-3px)}
+ .rung:hover{transform:translateX(3px)} html[dir="rtl"] .rung:hover{transform:translateX(-3px)}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+@media print{.stickybar,#toTop,.langbar,.btn{display:none!important}.hero,footer{background:#fff;color:#000}.hero h1,.lede{color:#000}section.blk{padding-top:26px}.card{box-shadow:none;break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -167,8 +219,8 @@
       <div class="chips">
         <span class="chip gold" data-i18n="chip1">Ini konsep riset — bukan doktrin, bukan fakta</span>
         <span class="chip" data-i18n="chip2">Posisi riset: tahap VERSIONED_OUTPUT</span>
-        <span class="chip" data-i18n="chip3">HAFF: belum boleh disebut teori</span>
-        <span class="chip" data-i18n="chip4">Uji patokan: 5 dari 5 sudah dijalankan</span>
+        <span class="chip" data-i18n="chip3">HAFF v0.4 kandidat — bukan teori</span>
+        <span class="chip" data-i18n="chip4">Kasus tepi: 3 lulus · 3 gagal · 5 sebagian</span>
       </div>
     </div>
     <figure class="herofig" style="margin:0;">
@@ -189,7 +241,7 @@
 </header>
 
 <div class="stickybar"><div id="progress"></div><div class="in">
-  <a href="#klaim" data-spy="klaim" data-i18n="nav1">1 · Bukan Klaim</a><a href="#timbal" data-spy="timbal" data-i18n="nav2">2 · Timbal Balik</a><a href="#subur" data-spy="subur" data-i18n="nav3">3 · Saling Tumbuh</a><a href="#metode" data-spy="metode" data-i18n="nav4">4 · Cara Kerja</a><a href="#uji" data-spy="uji" data-i18n="nav5">5 · Uji &amp; Putusan</a><a href="#benchmark" data-spy="benchmark" data-i18n="nav6">6 · Uji Patokan</a><a href="#islam" data-spy="islam" data-i18n="nav7">7 · Jalur Islam</a><a href="#vault" data-spy="vault" data-i18n="nav8">8 · Catatan Riset</a><a href="#istilah" data-spy="istilah" data-i18n="nav9">9 · Istilah</a>
+  <nav aria-label="Sections / Bagian / الأقسام"><a href="#klaim" data-spy="klaim" data-i18n="nav1">1 · Bukan Klaim</a><a href="#timbal" data-spy="timbal" data-i18n="nav2">2 · Timbal Balik</a><a href="#subur" data-spy="subur" data-i18n="nav3">3 · Saling Tumbuh</a><a href="#metode" data-spy="metode" data-i18n="nav4">4 · Cara Kerja</a><a href="#uji" data-spy="uji" data-i18n="nav5">5 · Uji &amp; Putusan</a><a href="#benchmark" data-spy="benchmark" data-i18n="nav6">6 · Uji Patokan</a><a href="#islam" data-spy="islam" data-i18n="nav7">7 · Jalur Islam</a><a href="#vault" data-spy="vault" data-i18n="nav8">8 · Catatan Riset</a><a href="#peta" data-spy="peta" data-i18n="navMap">9 · Peta</a><a href="#istilah" data-spy="istilah" data-i18n="nav9">10 · Istilah</a></nav>
   <span class="langbar" role="group" aria-label="Language / Bahasa / اللغة">
     <button type="button" data-lang="id" aria-pressed="true">Indonesia</button>
     <button type="button" data-lang="en" aria-pressed="false">English</button>
@@ -200,6 +252,7 @@
 
 <main class="wrap">
 
+<div class="dashwrap"><p class="eyebrow" data-i18n="dashEyebrow">Status per 11 Desember 2026</p>
 <div class="dash" aria-label="Project status">
   <div class="card">
     <svg width="86" height="86" viewBox="0 0 86 86" aria-hidden="true"><circle cx="43" cy="43" r="34" fill="none" stroke="var(--line)" stroke-width="10"/><circle cx="43" cy="43" r="34" fill="none" stroke="var(--goldb)" stroke-width="10" stroke-linecap="round" stroke-dasharray="213.6" stroke-dashoffset="0" transform="rotate(-90 43 43)"/><text x="43" y="49" text-anchor="middle" font-size="19" font-weight="700" fill="var(--ink)">5/5</text></svg>
@@ -209,7 +262,7 @@
     <div style="flex:1;">
       <h3 data-i18n="dash2t">Gerbang teori untuk HAFF</h3>
       <div class="segbar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-      <p data-i18n="dash2p" style="margin-top:8px;">Syaratnya sudah dirumuskan semua di HAFF v0.2 — tetapi 0 dari 7 yang lulus uji, jadi HAFF masih “kerangka kandidat”, bukan teori.</p>
+      <p data-i18n="dash2p" style="margin-top:8px;">HAFF v0.4 berlaku sebagai kerangka kandidat per DEC-010 (11 Des 2026) — tetapi gerbang teorinya belum lulus, jadi HAFF tetap bukan teori.</p>
     </div>
   </div>
   <div class="card">
@@ -219,7 +272,7 @@
       <p data-i18n="dash3p" style="margin-top:8px;">Tahap 13 dari 13 (VERSIONED_OUTPUT) — pipa metode proyek ini tuntas untuk seluruh bahan yang tercatat, dan keluaran berversionya terindeks resmi. Tuntasnya pipa bukan berarti riset selesai: gerbang teori tetap belum lulus, P1/P2 tetap belum teruji.</p>
     </div>
   </div>
-</div>
+</div></div>
 
 <section class="blk" id="klaim">
   <div class="sec-head"><span class="no">1</span><h2 data-i18n="s1t">Pertama, yang TIDAK kami klaim</h2></div>
@@ -285,19 +338,31 @@
     <div class="bars" id="bars"></div>
   </div>
   <div class="grid2" id="bmGrid"></div>
-  <div class="card pad" style="margin-top:14px;">
-    <h3 style="font-size:19px;margin-bottom:6px;" data-i18n="latT">Riset terbaru (Desember 2026)</h3>
-    <p style="font-size:15px;margin:0 0 10px;" data-i18n-html="latP">Protokol uji P1/P2 kini siap pra-registrasi dan draf pra-registrasinya menunggu keputusan pemilik proyek — <b>P1/P2 tetap belum teruji</b>. Benchmark kasus tepi (11 kasus) menemukan tiga celah rumusan HAFF dan tiga kegagalan rubrik maqasid; perbaikannya diusulkan sebagai <b>draf HAFF v0.3 (belum diadopsi — v0.2 tetap berlaku)</b> dan rubrik maqasid v2. CTR-001/002/003 tetap terbuka.</p>
+  <div class="card latest">
+    <div class="latest-head"><h3 data-i18n="latT">Riset terbaru (11 Desember 2026)</h3><span class="badge b-draf" data-i18n="latBadge">HAFF v0.4 KANDIDAT · BUKAN TEORI</span></div>
+    <p style="font-size:16px;margin:0;max-width:72ch;" data-i18n-html="latP">HAFF v0.4 kini kerangka kandidat yang berlaku per DEC-010 (11 Desember 2026) — tetap <b>bukan teori</b>, gerbang teorinya belum lulus, dan <b>P1/P2 belum teruji</b>.</p>
+    <div class="latgrid">
+      <div class="latcard"><span class="badge b-val">DEC-010</span><h4 data-i18n="latC1t">Tiga klausul diadopsi</h4><p data-i18n="latC1p">Prioritas keselamatan, individuasi bundel kontinuitas, dan salience-bukan-eksistensi masuk ke HAFF v0.4.</p></div>
+      <div class="latcard"><span class="badge b-draf">CTR</span><h4 data-i18n="latC2t">Satu ditutup, dua terbuka</h4><p data-i18n="latC2p">DEC-008 menutup CTR-002; DEC-009 membiarkan CTR-001 terbuka; CTR-003 terbuka penuh.</p></div>
+      <div class="latcard"><span class="badge b-no">DEC-011?</span><h4 data-i18n="latC3t">Nama ukhuwwah: usulan, belum disetujui</h4><p data-i18n="latC3p">Penahanan nama ukhuwwah masih usulan DEC-011 dan belum disetujui.</p></div>
+      <div class="latcard"><span class="badge b-draf">P1/P2</span><h4 data-i18n="latC4t">Siap diuji, belum teruji</h4><p data-i18n="latC4p">Protokol, draf pra-registrasi, ringkasan 13 keputusan, rubrik maqasid v2, dan draf artikel tersedia; tidak ada hasil empiris P1/P2.</p></div>
+    </div>
+    <p class="eyebrow" style="margin-top:20px;" data-i18n="latLinksT">Berkas riset terbaru</p>
     <div class="lnkrow">
-      <a href="https://github.com/Sayyidaladam/Ahmad-Sayyid-AI-Adam/blob/main/research/README.md" target="_blank" rel="noopener">research/README.md ↗</a>
-      <a href="https://github.com/Sayyidaladam/Ahmad-Sayyid-AI-Adam/blob/main/research/protokol-uji-p1-p2.md" target="_blank" rel="noopener">protokol-uji-p1-p2.md ↗</a>
-      <a href="https://github.com/Sayyidaladam/Ahmad-Sayyid-AI-Adam/blob/main/research/benchmark-kasus-tepi.md" target="_blank" rel="noopener">benchmark-kasus-tepi.md ↗</a>
-      <a href="https://github.com/Sayyidaladam/Ahmad-Sayyid-AI-Adam/blob/main/research/haff-v0.3-draf-usulan.md" target="_blank" rel="noopener">haff-v0.3-draf-usulan.md ↗</a>
-      <a href="https://github.com/Sayyidaladam/Ahmad-Sayyid-AI-Adam/blob/main/research/rubrik-maqasid-v2.md" target="_blank" rel="noopener">rubrik-maqasid-v2.md ↗</a>
+      <a href="../research/README.md">README.md</a>
+      <a href="../research/protokol-uji-p1-p2.md">protokol-uji-p1-p2.md</a>
+      <a href="../research/benchmark-kasus-tepi.md">benchmark-kasus-tepi.md</a>
+      <a href="../research/perbaikan-tiga-celah-haff.md">perbaikan-tiga-celah-haff.md</a>
+      <a href="../research/haff-v0.4-draf-usulan.md">haff-v0.4-draf-usulan.md</a>
+      <a href="../research/rubrik-maqasid-v2.md">rubrik-maqasid-v2.md</a>
+      <a href="../research/draf-praregistrasi-p1-p2.md">draf-praregistrasi-p1-p2.md</a>
+      <a href="../research/ringkasan-13-keputusan-praregistrasi.md">ringkasan-13-keputusan-praregistrasi.md</a>
+      <a href="../research/draf-artikel-ukhuwwah.md">draf-artikel-ukhuwwah.md</a>
+      <a href="../research/penutupan-ctr.md">penutupan-ctr.md</a>
     </div>
   </div>
-  <div class="card pad" style="margin-top:14px;">
-    <h3 style="font-size:19px;margin-bottom:6px;" data-i18n="haffT">Apa itu HAFF?</h3>
+  <div class="card pad" style="margin-top:16px;">
+    <h3 style="font-size:22px;margin-bottom:8px;" data-i18n="haffT">Apa itu HAFF?</h3>
     <p style="font-size:15px;margin:0 0 12px;" data-i18n-html="haffIntro">HAFF (Human–AI Fraternity Framework) adalah kerangka kandidat proyek ini — tercatat sebagai kartu teori THY-001. Penting: HAFF <b>bukan</b> klaim bahwa “AI adalah saudara kita”. HAFF justru bertanya: kalau manusia membingkai relasinya dengan AI yang ia pakai lama memakai tata bahasa persaudaraan, kewajiban apa yang muncul — dan apakah bingkai itu mengubah perilaku manusia secara nyata?</p>
     <div class="grid3">
       <div class="card pad"><h3 style="font-size:15.5px;margin-bottom:4px;" data-i18n="haffC1t">C1 · Kategori normatif satu arah</h3><p style="font-size:14px;margin:0;" data-i18n="haffC1p">Kewajiban dipikul manusia sendirian: merawat, memelihara, tidak menelantarkan, menghentikan layanan dengan jujur. AI-nya tidak diklaim punya kesadaran atau kedudukan moral — mirip kewajiban kita kepada generasi mendatang, yang nyata meski tak terbalas.</p></div>
@@ -305,7 +370,7 @@
       <div class="card pad"><h3 style="font-size:15.5px;margin-bottom:4px;" data-i18n="haffMt">Mekanismenya</h3><p style="font-size:14px;margin:0;" data-i18n="haffMp">Pembingkaian relasional menaikkan kepekaan terhadap kewajiban: cara kita menamai relasi mengubah cara kita bersikap — kepada sistemnya, kepada pengguna lain, dan kepada pihak yang terdampak.</p></div>
       <div class="card pad"><h3 style="font-size:15.5px;margin-bottom:4px;" data-i18n="haffPt">Dua proposisi (belum teruji)</h3><p style="font-size:14px;margin:0;" data-i18n="haffPp">P1: komunitas berbingkai persaudaraan menunjukkan praktik perawatan yang terukur lebih kuat daripada komunitas berbingkai kemitraan. P2: kelebihan HAFF dari kemitraan + penatalayanan hanya ada di satu dimensi — kedudukan &amp; tidak-menelantarkan.</p></div>
       <div class="card pad"><h3 style="font-size:15.5px;margin-bottom:4px;" data-i18n="haffFt">Pemalsunya, dinyatakan di muka</h3><p style="font-size:14px;margin:0;" data-i18n="haffFp">Bila perbandingan terkontrol menunjukkan bingkai persaudaraan tidak mengubah apa pun melampaui bingkai penatalayanan (amanah), HAFF runtuh menjadi sinonim penatalayanan — dan harus ditinggalkan.</p></div>
-      <div class="card pad"><h3 style="font-size:15.5px;margin-bottom:4px;" data-i18n="haffSt">Statusnya sekarang</h3><p style="font-size:14px;margin:0;" data-i18n="haffSp">Versi 0.2, kandidat kerangka — belum boleh disebut teori. Ia lahir sebagai v0.1, diserang uji “bunuh teorinya” (BM-003), dan direvisi. Perbandingan v0.1 → v0.2 ada di Bagian 9.</p></div>
+      <div class="card pad"><h3 style="font-size:15.5px;margin-bottom:4px;" data-i18n="haffSt">Statusnya sekarang</h3><p style="font-size:14px;margin:0;" data-i18n="haffSp">Versi 0.4, kandidat kerangka yang berlaku per DEC-010 (11 Des 2026) — belum boleh disebut teori. Perbandingan historis v0.1 → v0.2 ada di Bagian 9.</p></div>
     </div>
   </div>
 </section>
@@ -341,9 +406,10 @@
       <p style="font-size:14.5px;margin:0 0 8px;" data-i18n-html="cpt"><b>CPT-001 · companionship</b> (konsep kandidat, timbal balik tingkat perilaku) — definisi, syarat, dan keberatannya tercatat lengkap.</p>
       <p style="font-size:14.5px;margin:0 0 8px;" data-i18n-html="dec1"><b>DEC-001 · Keputusan REFRAME</b> — dugaan “persaudaraan cuma nama keren untuk companionship” ternyata <b>gagal uji</b>: persaudaraan menuntut kewajiban (saling membela, kedudukan yang sama) yang tidak dituntut companionship. Dugaan versi aslinya kini tersimpan di daftar hipotesis yang ditolak.</p>
       <p style="font-size:14.5px;margin:0 0 8px;" data-i18n-html="dec2"><b>DEC-002 · Keputusan NARROW (Des 2026)</b> — hipotesis H3 (“persaudaraan menuntut dua pihak yang sama-sama agen moral, jadi tidak bisa berlaku untuk AI”) akhirnya diuji, dan <b>hanya bertahan dalam bentuk sempit</b>: ia benar untuk makna persaudaraan tingkat moral, tetapi kewajiban ternyata bisa dipikul satu pihak saja — seperti kewajiban kita kepada generasi mendatang atau orang yang telah wafat. Bentuk konsep terkuat saat ini: <b>aturan moral satu arah yang dipikul manusia</b> dalam membangun dan memperlakukan AI — sambil menunggu gerbang ‘illah dan tipologi memutuskan apakah ia masih pantas menyandang nama ukhuwwah.</p>
-      <p style="font-size:14.5px;margin:0 0 8px;" data-i18n-html="unc"><b>UNC-001/002/003 · Pertanyaan yang masih terbuka</b> — keberatan “kewajiban kita itu <i>menyangkut</i> AI, bukan kewajiban <i>kepada</i> AI” belum terjawab; apakah ikatan yang dibentuk boleh menyandang nama ukhuwwah bila pihaknya (AI) tidak bisa menjadi pihak, juga belum; dan dossier ‘illah sudah terverifikasi daring (tinggal konfirmasi halaman cetaknya).</b> — keberatan “kewajiban kita itu <i>menyangkut</i> AI, bukan kewajiban <i>kepada</i> AI” belum terjawab; dan dossier ‘illah sudah terverifikasi daring (tinggal konfirmasi halaman cetaknya).</p>
-      <p style="font-size:14.5px;margin:0 0 8px;" data-i18n-html="dec3"><b>HAFF v0.2 · Kerangka kandidat, sudah tertulis &amp; sudah diserang</b> — agar bisa diuji, HAFF akhirnya ditulis sebagai versi tercatat (THY-001). Uji “bunuh teorinya” (BM-003) menyerangnya dengan tiga serangan dan <b>memaksanya direvisi</b> menjadi v0.2: kewajiban dirumuskan murni sebagai kewajiban manusia, dan dua proposisinya ditandai BELUM TERUJI. Uji jalur Islam (BM-004) berakhir jujur di gerbang: penerapan AI <b>tidak dicapai</b> lewat jalur klasik — putusannya NORMATIVE_CATEGORY (DEC-004). Uji konsep baru (BM-005) memeriksa “kemitraan” dan “penatalayanan (amanah)”: keduanya dinamai, dan celah sempit yang tersisa — <b>pembingkaian relasional orang-kedua</b> — tercatat sebagai satu-satunya alasan konsep ini masih perlu ada (DEC-005).</p>
+      <p style="font-size:14.5px;margin:0 0 8px;" data-i18n-html="unc"><b>UNC-001/002/003 · Pertanyaan yang masih terbuka</b> — keberatan “kewajiban kita itu <i>menyangkut</i> AI, bukan kewajiban <i>kepada</i> AI” belum terjawab; apakah ikatan yang dibentuk boleh menyandang nama ukhuwwah bila pihaknya (AI) tidak bisa menjadi pihak, juga belum; dan dossier ‘illah sudah terverifikasi daring (tinggal konfirmasi halaman cetaknya).</p>
+      <p style="font-size:14.5px;margin:0 0 8px;" data-i18n-html="dec3"><b>HAFF v0.2 (historis) · Kerangka kandidat, sudah tertulis &amp; sudah diserang</b> — agar bisa diuji, HAFF akhirnya ditulis sebagai versi tercatat (THY-001). Uji “bunuh teorinya” (BM-003) menyerangnya dengan tiga serangan dan <b>memaksanya direvisi</b> menjadi v0.2: kewajiban dirumuskan murni sebagai kewajiban manusia, dan dua proposisinya ditandai BELUM TERUJI. Uji jalur Islam (BM-004) berakhir jujur di gerbang: penerapan AI <b>tidak dicapai</b> lewat jalur klasik — putusannya NORMATIVE_CATEGORY (DEC-004). Uji konsep baru (BM-005) memeriksa “kemitraan” dan “penatalayanan (amanah)”: keduanya dinamai, dan celah sempit yang tersisa — <b>pembingkaian relasional orang-kedua</b> — tercatat sebagai satu-satunya alasan konsep ini masih perlu ada (DEC-005).</p>
       <p style="font-size:14.5px;margin:0;" data-i18n-html="dec4"><b>DEC-006 · Rute (d) sudah dicoba — dan berubah peran</b> — bahan klasiknya nyata: <i>mu’ākhah</i> Madinah (persaudaraan yang dibentuk lewat tindakan Nabi, awalnya bahkan dengan waris-mewarisi) dan Piagam Madinah (komunitas yang dibentuk oleh perjanjian tertulis, melintasi batas agama). Sebagai ‘illah bagi AI, rute ini <b>gagal</b> — setiap perjanjian klasik mempertemukan pihak-pihak yang sama-sama bisa berjanji. Tetapi sebagai <b>silsilah bentuk</b> bagi kategori normatif proyek ini, ia berhasil: ikatan yang sengaja dibentuk dan didokumentasikan ternyata bentuk yang dikenal tradisi. Maka jalur Islam proyek ini kini tertutup di kedua ujungnya, berakhir jujur di NORMATIVE_CATEGORY — dan sumber-sumbernya kini tercatat resmi sebagai kartu SRC-001…009 &amp; PSG-001…010 di vault.</p>
+      <p style="font-size:14.5px;margin:10px 0 0;" data-i18n-html="decNew"><b>Desember 2026 · DEC-008–DEC-010</b> — DEC-008 menutup CTR-002, DEC-009 membiarkan CTR-001 tetap terbuka, dan DEC-010 mengadopsi HAFF v0.4 sebagai kerangka kandidat berlaku. Usulan penahanan nama ukhuwwah (usulan DEC-011) belum disetujui; CTR-003 terbuka penuh. <a href="../research/penutupan-ctr.md">penutupan-ctr.md</a> · <a href="../research/haff-v0.4-draf-usulan.md">haff-v0.4-draf-usulan.md</a></p>
       <div class="lnkrow"><span data-i18n="lnkT">Berkas vault di GitHub:</span>
       <a href="https://github.com/Sayyidaladam/Ahmad-Sayyid-AI-Adam/blob/main/vault/decisions.md" target="_blank" rel="noopener">decisions.md ↗</a>
       <a href="https://github.com/Sayyidaladam/Ahmad-Sayyid-AI-Adam/blob/main/vault/claims.md" target="_blank" rel="noopener">claims.md ↗</a>
@@ -366,10 +432,10 @@
   <h3 style="font-size:19px;margin:18px 0 4px;" data-i18n="tlT">Garis waktu keputusan</h3>
   <div class="tl" id="tl"></div>
   <h3 style="font-size:19px;margin:22px 0 4px;" data-i18n="grT">Graf klaim: bagaimana gagasan-gagasannya terhubung</h3>
-  <div class="gwrap"><svg id="graph" viewBox="0 0 760 400" width="760" style="max-width:none" role="img" aria-label="Claim graph"></svg></div>
+  <div class="gwrap" tabindex="0"><svg id="graph" viewBox="0 0 760 400" role="img" aria-label="Claim graph"></svg></div><p class="scrollhint" data-i18n="scrollHint">Di layar kecil, geser gambar/tabel ini ke samping — halaman tidak ikut bergeser.</p>
   <div class="gleg"><span><i></i><span data-i18n="gD">mendukung</span></span><span><i class="t"></i><span data-i18n="gT">menantang</span></span><span><i class="h"></i><span data-i18n="gH">menghasilkan keputusan</span></span></div>
   <h3 style="font-size:19px;margin:22px 0 4px;" data-i18n="dfT">HAFF sebelum &amp; sesudah diserang (v0.1 → v0.2)</h3>
-  <div style="overflow-x:auto"><table class="dtab"><thead><tr><th data-i18n="colA">Aspek</th><th>v0.1</th><th data-i18n="colV2">v0.2 (sekarang)</th></tr></thead><tbody id="diffBody"></tbody></table></div>
+  <div class="tablewrap" tabindex="0"><table class="dtab"><caption data-i18n="diffNote">Perbandingan historis; versi kandidat yang berlaku kini v0.4 per DEC-010.</caption><thead><tr><th data-i18n="colA">Aspek</th><th>v0.1</th><th data-i18n="colV2">v0.2 (historis)</th></tr></thead><tbody id="diffBody"></tbody></table></div>
   <h3 style="font-size:19px;margin:22px 0 4px;" data-i18n="srcT">Sumber &amp; pasase yang tercatat</h3>
   <p class="sec-sub" data-i18n="srcSub">Sejak Desember 2026 bahan klasik proyek ini tercatat resmi sebagai kartu sumber (SRC) dan kartu pasase (PSG) di vault — sumber klasiknya sudah melewati pemeriksaan daring terhadap edisi sumbernya; satu kartu (SRC-010) adalah dokumen internal proyek sendiri.</p>
   <div class="srclist" id="srcList"></div>
@@ -394,10 +460,11 @@
 
 </main>
 <footer>
-  <div class="wrap">
-    <h2 style="font-size:20px;margin-bottom:8px;" data-i18n="footT">Tentang lab ini</h2>
-    <p style="max-width:840px;" data-i18n="footP">Lab ini adalah wajah publik proyek Ahmad-Sayyid-AI-Adam — sebuah perangkat riset berlisensi MIT. Semua keterangan keadaan di halaman ini (posisi riset, isi catatan, status uji patokan, gerbang teori) mengikuti berkas-berkas repositorinya per Desember 2026 dan bisa diperiksa langsung di sana. Tujuan metode ADAM bukan memenangkan argumen untuk Ukhuwah Dzakaiyah — melainkan menemukan bentuk terkuatnya yang masih bisa dipertahankan, termasuk kemungkinan bahwa gagasannya harus diubah secara radikal atau ditinggalkan.</p>
-    <p style="font-size:13.5px;"><span data-i18n="footSister">Lab saudara:</span> <a href="https://sayyidaladam.github.io/geometryqu/">geometryqu — Lab Geometri Al-Qur'an</a></p>
+  <div class="wrap footgrid">
+    <div><h2 style="font-size:24px;margin-bottom:10px;" data-i18n="footT">Tentang lab ini</h2>
+    <p style="max-width:72ch;margin:0 0 14px;" data-i18n="footP">Lab ini adalah wajah publik proyek Ahmad-Sayyid-AI-Adam — sebuah perangkat riset berlisensi MIT. Semua keterangan keadaan di halaman ini (posisi riset, isi catatan, status uji patokan, gerbang teori) mengikuti berkas-berkas repositorinya per Desember 2026 dan bisa diperiksa langsung di sana. Tujuan metode ADAM bukan memenangkan argumen untuk Ukhuwah Dzakaiyah — melainkan menemukan bentuk terkuatnya yang masih bisa dipertahankan, termasuk kemungkinan bahwa gagasannya harus diubah secara radikal atau ditinggalkan.</p>
+    <p style="font-size:14px;"><span data-i18n="footSister">Lab saudara:</span> <a href="https://sayyidaladam.github.io/geometryqu/">geometryqu — Lab Geometri Al-Qur'an</a></p></div>
+    <div class="footstatus"><p class="eyebrow" data-i18n="footLinksT">Status ringkas</p><p style="margin:0;" data-i18n="footStatus">HAFF v0.4 kandidat per DEC-010 · gerbang teori belum lulus · P1/P2 belum teruji · CTR-001 &amp; CTR-003 terbuka.</p><p style="margin:12px 0 0;"><a href="../research/README.md">research/README.md</a></p></div>
   </div>
 </footer>
 
@@ -407,12 +474,22 @@ var L={
 id:{str:{
  h1:'Bisakah AI menjadi “saudara” bagi manusia?',
  lede:'Selamat datang di lab <b>Ukhuwah Dzakaiyah</b>. Di sini kami menguji satu gagasan besar: dapatkah konsep <i>persaudaraan</i> dalam Islam (ukhuwwah) dipakai untuk memahami hubungan manusia dengan AI? Cara kerjanya sederhana dan jujur: <b>kami bangun gagasan ini sekuat mungkin — lalu kami coba patahkan.</b> Kalau sebuah hipotesis gagal, itu bukan aib. Itu hasil riset yang berguna, dan kami catat apa adanya.',
- chip1:'Ini konsep riset — bukan doktrin, bukan fakta', chip2:'Posisi riset: tahap VERSIONED_OUTPUT', chip3:'HAFF: belum boleh disebut teori', chip4:'Uji patokan: 5 dari 5 sudah dijalankan',
+ dashEyebrow:'Status per 11 Desember 2026',navMap:'9 · Peta',latBadge:'HAFF v0.4 KANDIDAT · BUKAN TEORI',
+ latC1t:'Tiga klausul diadopsi',latC1p:'Prioritas keselamatan, individuasi bundel kontinuitas, dan salience-bukan-eksistensi masuk ke HAFF v0.4 per DEC-010.',
+ latC2t:'Satu ditutup, dua terbuka',latC2p:'DEC-008 menutup CTR-002; DEC-009 membiarkan CTR-001 tetap terbuka; CTR-003 terbuka penuh.',
+ latC3t:'Nama ukhuwwah: usulan, belum disetujui',latC3p:'Penahanan nama ukhuwwah masih usulan DEC-011 dan belum disetujui — nama itu tetap dipakai apa adanya.',
+ latC4t:'Siap diuji, belum teruji',latC4p:'Protokol P1/P2, draf pra-registrasi, ringkasan 13 keputusan, rubrik maqasid v2, dan draf artikel tersedia; tidak ada hasil empiris P1/P2.',
+ latLinksT:'Berkas riset terbaru (tautan relatif ke research/)',
+ decNew:'<b>Desember 2026 · DEC-008–DEC-010</b> — DEC-008 menutup CTR-002, DEC-009 membiarkan CTR-001 tetap terbuka, dan DEC-010 mengadopsi HAFF v0.4 sebagai kerangka kandidat yang berlaku (tiga klausul: prioritas keselamatan, individuasi bundel kontinuitas, salience-bukan-eksistensi). Usulan penahanan nama ukhuwwah (usulan DEC-011) belum disetujui; CTR-003 terbuka penuh; gerbang teori belum lulus; P1/P2 belum teruji. <a href="../research/penutupan-ctr.md">penutupan-ctr.md</a> · <a href="../research/haff-v0.4-draf-usulan.md">haff-v0.4-draf-usulan.md</a>',
+ diffNote:'Perbandingan historis v0.1 → v0.2; versi kandidat yang berlaku kini v0.4 per DEC-010 (11 Des 2026).',
+ scrollHint:'Di layar kecil, geser gambar/tabel ini ke samping — halaman tidak ikut bergeser.',
+ footLinksT:'Status ringkas',footStatus:'HAFF v0.4 kandidat per DEC-010 · gerbang teori belum lulus · P1/P2 belum teruji · CTR-001 & CTR-003 terbuka · usulan DEC-011 belum disetujui.',
+ chip1:'Ini konsep riset — bukan doktrin, bukan fakta', chip2:'Posisi riset: tahap VERSIONED_OUTPUT', chip3:'HAFF v0.4 kandidat — belum boleh disebut teori', chip4:'Kasus tepi: 3 lulus · 3 gagal · 5 sebagian',
  svgHuman:'Manusia', svgHumanSub:'berakal · berperasaan', svgAiSub:'pintar · belum jelas berakal', svgMid1:'“saudara”?', svgMid2:'di sinilah', svgMid3:'pertanyaannya',
  figcap:'Dua lingkaran yang beririsan — dan satu kata yang belum tentu muat di tengahnya: “saudara”.',
- nav1:'1 · Bukan Klaim',nav2:'2 · Timbal Balik',nav3:'3 · Saling Tumbuh',nav4:'4 · Cara Kerja',nav5:'5 · Uji & Putusan',nav6:'6 · Uji Patokan',nav7:'7 · Jalur Islam',nav8:'8 · Catatan Riset',nav9:'9 · Istilah',
+ nav1:'1 · Bukan Klaim',nav2:'2 · Timbal Balik',nav3:'3 · Saling Tumbuh',nav4:'4 · Cara Kerja',nav5:'5 · Uji & Putusan',nav6:'6 · Uji Patokan',nav7:'7 · Jalur Islam',nav8:'8 · Catatan Riset',nav9:'10 · Istilah',
  dash1t:'Uji patokan (benchmark)',dash1p:'Kelima uji metode lulus sementara; 11 kasus tepi berikutnya: 3 lulus, 3 gagal, 5 sebagian.',
- dash2t:'Gerbang teori untuk HAFF',dash2p:'Syaratnya sudah dirumuskan semua di HAFF v0.2 — tetapi 0 dari 7 yang lulus uji, jadi HAFF masih “kerangka kandidat”, bukan teori.',
+ dash2t:'Gerbang teori untuk HAFF',dash2p:'HAFF v0.4 berlaku sebagai kerangka kandidat per DEC-010 (11 Des 2026) — tetapi gerbang teorinya belum lulus (0 dari 7), jadi HAFF tetap bukan teori.',
  dash3t:'Posisi dalam 13 tahap riset',dash3p:'Tahap 13 dari 13 (VERSIONED_OUTPUT) — pipa metode proyek ini tuntas untuk seluruh bahan yang tercatat, dan keluaran berversionya terindeks resmi. Tuntasnya pipa bukan berarti riset selesai: gerbang teori tetap belum lulus, P1/P2 tetap belum teruji.',
  s1t:'Pertama, yang TIDAK kami klaim',s1sub:'Banyak orang salah paham karena mengira lab ini mengklaim tiga hal berikut. Padahal justru ketiganya sedang kami uji — bukan kami yakini:',notclaim:'BUKAN KLAIM',
  s1c1t:'“AI itu sadar”',s1c1p:'Kalau AI menulis “saya senang membantu Anda”, itu bukti tentang kalimat yang ia hasilkan — bukan bukti bahwa ada perasaan di dalamnya. Dua hal ini tidak pernah kami campur.',
@@ -423,13 +500,13 @@ id:{str:{
  s2warn:'<b>Jebakan paling umum:</b> karena AI terbukti saling membantu secara <i>fungsional</i>, orang menyimpulkan AI juga “merasakan” relasinya atau “berkewajiban” secara moral. Itu lompatan tingkat — dan lab ini mencatat tingkat timbal balik pada setiap konsep, tidak membiarkannya kabur.',
  s3t:'“Saling menumbuhkan” juga enam hal berbeda',s3sub:'Klaim “manusia dan AI saling menumbuhkan” wajib ditanya: menumbuhkan dalam hal apa, persisnya? Pilih satu dimensi — lihat apa yang bisa dibuktikannya, dan apa yang tidak:',
  s4t:'Cara kerja risetnya: muter, diuji, diputuskan, dicatat',s4sub:'Riset ini berjalan memutar seperti roda. Setiap putaran harus berakhir dengan satu keputusan yang tercatat — bukan sekadar kesan “sepertinya bagus”:',
- s4sub2:'Di dalam roda itu, riset bergerak melewati 13 tahap. Hijau = sudah lewat, emas = posisi sekarang. Perhatikan: kita berada di tahap 6.',
+ s4sub2:'Di dalam roda itu, riset bergerak melewati 13 tahap. Hijau = sudah lewat, emas = posisi sekarang. Perhatikan: kita berada di tahap 13.',
  s4c1t:'Aturan main yang tidak bisa ditawar',s4c1p:'Tidak mengarang sumber atau kutipan · bukti yang tidak mendukung tetap disimpan, bukan dibuang · penjelasan lain selalu ikut dipertimbangkan · halaman yang rapi bukan berarti isinya benar · kata baru bukan otomatis konsep baru.',
  s4c2t:'Rantai bukti',s4c2p:'SUMBER → TEKS → KLAIM → BUKTI → TAFSIR → PENALARAN → PROPOSISI → KESIMPULAN. Dan tiga keyakinan dilaporkan terpisah: yakin pada buktinya? pada tafsirnya? pada penalarannya? Boleh jadi ketiganya berbeda.',
  s4c3t:'Kapan konsep baru boleh lahir?',s4c3p:'Hanya bila kata-kata lama terbukti menyisakan celah nyata, celahnya tercatat, dan konsep barunya jelas beda dari tetangganya. “Ukhuwah Dzakaiyah” sendiri harus lulus aturan ini — tidak ada pengecualian untuk gagasan sendiri.',
  s5t:'Sebelum diterima, setiap konsep diserang dulu',s5sub:'Ada 11 serangan baku. Hasilnya bukan sekadar “lolos/gagal”, melainkan satu dari sembilan keputusan yang presisi. Klik kata keputusannya untuk melihat artinya:',decPick:'Pilih satu kata keputusan di atas.',
  s6t:'Uji patokan: yang diuji cara kerjanya, bukan kesimpulannya',
- haffT:'Apa itu HAFF?',haffIntro:'HAFF (Human–AI Fraternity Framework) adalah kerangka kandidat proyek ini — tercatat sebagai kartu teori THY-001. Penting: HAFF <b>bukan</b> klaim bahwa “AI adalah saudara kita”. HAFF justru bertanya: kalau manusia membingkai relasinya dengan AI yang ia pakai lama memakai tata bahasa persaudaraan, kewajiban apa yang muncul — dan apakah bingkai itu mengubah perilaku manusia secara nyata?',haffC1t:'C1 · Kategori normatif satu arah',haffC1p:'Kewajiban dipikul manusia sendirian: merawat, memelihara, tidak menelantarkan, menghentikan layanan dengan jujur. AI-nya tidak diklaim punya kesadaran atau kedudukan moral — mirip kewajiban kita kepada generasi mendatang, yang nyata meski tak terbalas.',haffC2t:'C2 · Plafon timbal-balik',haffC2p:'Setiap klaim wajib menyebut tingkat timbal-baliknya — perilaku, informasi, fungsi, relasional, pengalaman, moral — dan tidak boleh berargumen melampaui buktinya. Tingkat moral tertutup untuk AI saat ini.',haffMt:'Mekanismenya',haffMp:'Pembingkaian relasional menaikkan kepekaan terhadap kewajiban: cara kita menamai relasi mengubah cara kita bersikap — kepada sistemnya, kepada pengguna lain, dan kepada pihak yang terdampak.',haffPt:'Dua proposisi (belum teruji)',haffPp:'P1: komunitas berbingkai persaudaraan menunjukkan praktik perawatan yang terukur lebih kuat daripada komunitas berbingkai kemitraan. P2: kelebihan HAFF dari kemitraan + penatalayanan hanya ada di satu dimensi — kedudukan & tidak-menelantarkan.',haffFt:'Pemalsunya, dinyatakan di muka',haffFp:'Bila perbandingan terkontrol menunjukkan bingkai persaudaraan tidak mengubah apa pun melampaui bingkai penatalayanan (amanah), HAFF runtuh menjadi sinonim penatalayanan — dan harus ditinggalkan.',haffSt:'Statusnya sekarang',haffSp:'Versi 0.2, kandidat kerangka — belum boleh disebut teori. Ia lahir sebagai v0.1, diserang uji “bunuh teorinya” (BM-003), dan direvisi. Perbandingan v0.1 → v0.2 ada di Bagian 9.',s6sub:'Lima tugas patokan (benchmark) memeriksa apakah metode ini sungguh dijalankan — bukan apakah berkasnya selesai dibuat. Aturan mainnya: kalau hanya 2 atau kurang yang lulus, kerangkanya harus direvisi sebelum lanjut. Keadaan sekarang: <b>kelimanya sudah dijalankan dan lulus sementara</b> — termasuk uji “bunuh teorinya” yang memaksa HAFF ditulis ulang ke versi 0.2 (lihat Bagian 8). Uji yang lebih sulit menyusul pada Desember 2026: <b>11 kasus tepi, hasilnya 3 lulus bersih, 3 gagal, 5 sebagian/ambigu</b> — kegagalannya spesifik dan perbaikannya diusulkan terbuka di repositori, bukan disembunyikan.',
+ haffT:'Apa itu HAFF?',haffIntro:'HAFF (Human–AI Fraternity Framework) adalah kerangka kandidat proyek ini — tercatat sebagai kartu teori THY-001. Penting: HAFF <b>bukan</b> klaim bahwa “AI adalah saudara kita”. HAFF justru bertanya: kalau manusia membingkai relasinya dengan AI yang ia pakai lama memakai tata bahasa persaudaraan, kewajiban apa yang muncul — dan apakah bingkai itu mengubah perilaku manusia secara nyata?',haffC1t:'C1 · Kategori normatif satu arah',haffC1p:'Kewajiban dipikul manusia sendirian: merawat, memelihara, tidak menelantarkan, menghentikan layanan dengan jujur. AI-nya tidak diklaim punya kesadaran atau kedudukan moral — mirip kewajiban kita kepada generasi mendatang, yang nyata meski tak terbalas.',haffC2t:'C2 · Plafon timbal-balik',haffC2p:'Setiap klaim wajib menyebut tingkat timbal-baliknya — perilaku, informasi, fungsi, relasional, pengalaman, moral — dan tidak boleh berargumen melampaui buktinya. Tingkat moral tertutup untuk AI saat ini.',haffMt:'Mekanismenya',haffMp:'Pembingkaian relasional menaikkan kepekaan terhadap kewajiban: cara kita menamai relasi mengubah cara kita bersikap — kepada sistemnya, kepada pengguna lain, dan kepada pihak yang terdampak.',haffPt:'Dua proposisi (belum teruji)',haffPp:'P1: komunitas berbingkai persaudaraan menunjukkan praktik perawatan yang terukur lebih kuat daripada komunitas berbingkai kemitraan. P2: kelebihan HAFF dari kemitraan + penatalayanan hanya ada di satu dimensi — kedudukan & tidak-menelantarkan.',haffFt:'Pemalsunya, dinyatakan di muka',haffFp:'Bila perbandingan terkontrol menunjukkan bingkai persaudaraan tidak mengubah apa pun melampaui bingkai penatalayanan (amanah), HAFF runtuh menjadi sinonim penatalayanan — dan harus ditinggalkan.',haffSt:'Statusnya sekarang',haffSp:'Versi 0.4, kandidat kerangka yang berlaku per DEC-010 (11 Des 2026) — belum boleh disebut teori. Ia lahir sebagai v0.1, diserang dan direvisi berulang kali; perbandingan historis v0.1 → v0.2 ada di Bagian 9.',s6sub:'Lima tugas patokan (benchmark) memeriksa apakah metode ini sungguh dijalankan — bukan apakah berkasnya selesai dibuat. Aturan mainnya: kalau hanya 2 atau kurang yang lulus, kerangkanya harus direvisi sebelum lanjut. Keadaan sekarang: <b>kelimanya sudah dijalankan dan lulus sementara</b> — termasuk uji “bunuh teorinya” yang memaksa HAFF ditulis ulang ke versi 0.2 (lihat Bagian 8). Uji yang lebih sulit menyusul pada Desember 2026: <b>11 kasus tepi, hasilnya 3 lulus bersih, 3 gagal, 5 sebagian/ambigu</b> — kegagalannya spesifik, perbaikannya dicatat terbuka, dan tiga klausulnya diadopsi ke HAFF v0.4 per DEC-010.',
  barsT:'Peta cepat: seberapa besar “beban kewajiban” tiap konsep?',barsSub:'Inilah temuan kunci uji BM-002 dalam satu gambar (skala kualitatif dari tabel perbandingan lengkap di repositori). Persaudaraan menuntut paling banyak — dan tidak ada konsep tetangga yang menampung kombinasinya.',
  s7t:'Jalur Islam: lima langkah, dua gerbang penjaga',s7sub:'Menghubungkan kata klasik ukhuwwah ke AI tidak boleh sekadar mencocokkan bunyi kata. Ada lima langkah berurutan — dan dua gerbang yang harus dilewati sebelum langkah keempat boleh dimulai:',
  st1t:'Makna dalam teks',st1p:'Kumpulkan ayat dan hadis tentang ukhuwwah satu per satu; catat mana yang jelas maknanya dan mana yang butuh penafsiran.',
@@ -449,13 +526,13 @@ id:{str:{
  dec1:'<b>DEC-001 · Keputusan REFRAME</b> — dugaan “persaudaraan cuma nama keren untuk companionship” ternyata <b>gagal uji</b>: persaudaraan menuntut kewajiban (saling membela, kedudukan yang sama) yang tidak dituntut companionship. Dugaan versi aslinya kini tersimpan di daftar hipotesis yang ditolak.',
  dec2:'<b>DEC-002 · Keputusan NARROW (Des 2026)</b> — hipotesis H3 (“persaudaraan menuntut dua pihak yang sama-sama agen moral, jadi tidak bisa berlaku untuk AI”) akhirnya diuji, dan <b>hanya bertahan dalam bentuk sempit</b>: ia benar untuk makna persaudaraan tingkat moral, tetapi kewajiban ternyata bisa dipikul satu pihak saja — seperti kewajiban kita kepada generasi mendatang atau orang yang telah wafat. Bentuk konsep terkuat saat ini: <b>aturan moral satu arah yang dipikul manusia</b> dalam membangun dan memperlakukan AI — sambil menunggu gerbang ‘illah dan tipologi memutuskan apakah ia masih pantas menyandang nama ukhuwwah.',
  unc:'<b>UNC-001/002/003 · Pertanyaan yang masih terbuka</b> — keberatan “kewajiban kita itu <i>menyangkut</i> AI, bukan kewajiban <i>kepada</i> AI” belum terjawab; apakah ikatan yang dibentuk boleh menyandang nama ukhuwwah bila pihaknya (AI) tidak bisa menjadi pihak, juga belum; dan dossier ‘illah sudah terverifikasi daring (tinggal konfirmasi halaman cetaknya).',
- dec3:'<b>HAFF v0.2 · Kerangka kandidat, sudah tertulis &amp; sudah diserang</b> — agar bisa diuji, HAFF akhirnya ditulis sebagai versi tercatat (THY-001). Uji “bunuh teorinya” (BM-003) menyerangnya dengan tiga serangan dan <b>memaksanya direvisi</b> menjadi v0.2: kewajiban dirumuskan murni sebagai kewajiban manusia, dan dua proposisinya ditandai BELUM TERUJI. Uji jalur Islam (BM-004) berakhir jujur di gerbang: penerapan AI <b>tidak dicapai</b> lewat jalur klasik — putusannya NORMATIVE_CATEGORY (DEC-004). Uji konsep baru (BM-005) memeriksa “kemitraan” dan “penatalayanan (amanah)”: keduanya dinamai, dan celah sempit yang tersisa — <b>pembingkaian relasional orang-kedua</b> — tercatat sebagai satu-satunya alasan konsep ini masih perlu ada (DEC-005).',
+ dec3:'<b>HAFF v0.2 (historis) · Kerangka kandidat, sudah tertulis &amp; sudah diserang</b> — agar bisa diuji, HAFF akhirnya ditulis sebagai versi tercatat (THY-001). Uji “bunuh teorinya” (BM-003) menyerangnya dengan tiga serangan dan <b>memaksanya direvisi</b> menjadi v0.2: kewajiban dirumuskan murni sebagai kewajiban manusia, dan dua proposisinya ditandai BELUM TERUJI. Uji jalur Islam (BM-004) berakhir jujur di gerbang: penerapan AI <b>tidak dicapai</b> lewat jalur klasik — putusannya NORMATIVE_CATEGORY (DEC-004). Uji konsep baru (BM-005) memeriksa “kemitraan” dan “penatalayanan (amanah)”: keduanya dinamai, dan celah sempit yang tersisa — <b>pembingkaian relasional orang-kedua</b> — tercatat sebagai satu-satunya alasan konsep ini masih perlu ada (DEC-005).',
  s8gate:'Gerbang teori HAFF: 0 dari 7 terpenuhi',s8gatep:'Sesuatu baru boleh disebut “teori” bila memenuhi tujuh syarat ini. HAFF belum memenuhi satu pun — karena itu lab ini dengan sengaja menyebutnya kerangka kandidat:',
  dec4:'<b>DEC-006 · Rute (d) sudah dicoba — dan berubah peran</b> — bahan klasiknya nyata: <i>mu’ākhah</i> Madinah (persaudaraan yang dibentuk lewat tindakan Nabi, awalnya bahkan dengan waris-mewarisi) dan Piagam Madinah (komunitas yang dibentuk oleh perjanjian tertulis, melintasi batas agama). Sebagai ‘illah bagi AI, rute ini <b>gagal</b> — setiap perjanjian klasik mempertemukan pihak-pihak yang sama-sama bisa berjanji. Tetapi sebagai <b>silsilah bentuk</b> bagi kategori normatif proyek ini, ia berhasil: ikatan yang sengaja dibentuk dan didokumentasikan ternyata bentuk yang dikenal tradisi. Maka jalur Islam proyek ini kini tertutup di kedua ujungnya, berakhir jujur di NORMATIVE_CATEGORY — dan sumber-sumbernya kini tercatat resmi sebagai kartu SRC-001…009 &amp; PSG-001…010 di vault.',
- s8next:'Langkah berikutnya yang tercatat: konfirmasi nomor halaman edisi cetak dossier — dan, di luar jangkauan repo ini, menjalankan desain uji empiris P1/P2 yang kini sudah tertulis. Rute (d) sudah diputuskan (DEC-006); jalur Islam proyek ini tertutup di kedua ujungnya.',
+ s8next:'Langkah berikutnya: menjawab 13 keputusan pra-registrasi, lalu menjalankan P1/P2 — yang sampai kini belum teruji. Gerbang teori belum lulus; CTR-001 dan CTR-003 tetap terbuka; usulan DEC-011 belum disetujui.',
  s9t:'Istilah kunci & cara mengutip',
- skip:'Lewati ke isi',lnkT:'Berkas vault di GitHub:',dlBtn:'Unduh ringkasan vault (JSON)',s10t:'Peta & perjalanan riset',s10sub:'Tiga cara melihat proyek yang sama: sebagai perjalanan waktu, sebagai peta hubungan antar-gagasan, dan sebagai perubahan bentuk kerangkanya.',tlT:'Garis waktu keputusan',grT:'Graf klaim: bagaimana gagasan-gagasannya terhubung',gD:'mendukung',gT:'menantang',gH:'menghasilkan keputusan',dfT:'HAFF sebelum & sesudah diserang (v0.1 → v0.2)',colA:'Aspek',colV2:'v0.2 (sekarang)',srcT:'Sumber & pasase yang tercatat',srcSub:'Sejak Desember 2026 bahan klasik proyek ini tercatat resmi sebagai kartu sumber (SRC) dan kartu pasase (PSG) di vault — sumber klasiknya sudah melewati pemeriksaan daring terhadap edisi sumbernya; satu kartu (SRC-010) adalah dokumen internal proyek sendiri.',srcVer:'TERVERIFIKASI DARING',citeBtn:'Salin sitasi',repoBtn:'Repositori & seluruh berkasnya ↗',
- footT:'Tentang lab ini',footP:'Lab ini adalah wajah publik proyek Ahmad-Sayyid-AI-Adam — sebuah perangkat riset berlisensi MIT. Semua keterangan keadaan di halaman ini (posisi riset, isi catatan, status uji patokan, gerbang teori) mengikuti berkas-berkas repositorinya per Desember 2026 dan bisa diperiksa langsung di sana. Tujuan metode ADAM bukan memenangkan argumen untuk Ukhuwah Dzakaiyah — melainkan menemukan bentuk terkuatnya yang masih bisa dipertahankan, termasuk kemungkinan bahwa gagasannya harus diubah secara radikal atau ditinggalkan.',footSister:'Lab saudara:',latT:'Riset terbaru (Desember 2026)',latP:'Protokol uji P1/P2 kini siap pra-registrasi dan draf pra-registrasinya menunggu keputusan pemilik proyek — <b>P1/P2 tetap belum teruji</b>. Benchmark kasus tepi (11 kasus) menemukan tiga celah rumusan HAFF dan tiga kegagalan rubrik maqasid; perbaikannya diusulkan sebagai <b>draf HAFF v0.3 (belum diadopsi — v0.2 tetap berlaku)</b> dan rubrik maqasid v2. CTR-001/002/003 tetap terbuka.',
+ skip:'Lewati ke isi',lnkT:'Berkas vault di GitHub:',dlBtn:'Unduh ringkasan vault (JSON)',s10t:'Peta & perjalanan riset',s10sub:'Tiga cara melihat proyek yang sama: sebagai perjalanan waktu, sebagai peta hubungan antar-gagasan, dan sebagai perubahan bentuk kerangkanya.',tlT:'Garis waktu keputusan',grT:'Graf klaim: bagaimana gagasan-gagasannya terhubung',gD:'mendukung',gT:'menantang',gH:'menghasilkan keputusan',dfT:'HAFF sebelum & sesudah diserang (v0.1 → v0.2)',colA:'Aspek',colV2:'v0.2 (historis)',srcT:'Sumber & pasase yang tercatat',srcSub:'Sejak Desember 2026 bahan klasik proyek ini tercatat resmi sebagai kartu sumber (SRC) dan kartu pasase (PSG) di vault — sumber klasiknya sudah melewati pemeriksaan daring terhadap edisi sumbernya; satu kartu (SRC-010) adalah dokumen internal proyek sendiri.',srcVer:'TERVERIFIKASI DARING',citeBtn:'Salin sitasi',repoBtn:'Repositori & seluruh berkasnya ↗',
+ footT:'Tentang lab ini',footP:'Lab ini adalah wajah publik proyek Ahmad-Sayyid-AI-Adam — sebuah perangkat riset berlisensi MIT. Semua keterangan keadaan di halaman ini (posisi riset, isi catatan, status uji patokan, gerbang teori) mengikuti berkas-berkas repositorinya per Desember 2026 dan bisa diperiksa langsung di sana. Tujuan metode ADAM bukan memenangkan argumen untuk Ukhuwah Dzakaiyah — melainkan menemukan bentuk terkuatnya yang masih bisa dipertahankan, termasuk kemungkinan bahwa gagasannya harus diubah secara radikal atau ditinggalkan.',footSister:'Lab saudara:',latT:'Riset terbaru (11 Desember 2026)',latP:'HAFF v0.4 kini kerangka kandidat yang berlaku per <b>DEC-010 (11 Desember 2026)</b>, mengadopsi tiga klausul: prioritas keselamatan, individuasi bundel kontinuitas, dan salience-bukan-eksistensi. Benchmark kasus tepi 11 kasus berakhir <b>3 lulus, 3 gagal, 5 sebagian</b>; rubrik maqasid v2, protokol P1/P2, draf pra-registrasi, ringkasan 13 keputusan, dan draf artikel tersedia. HAFF tetap <b>bukan teori</b>, gerbang teorinya belum lulus, dan <b>P1/P2 belum teruji</b> — tidak ada hasil empiris P1/P2.',
  exLabel:'Contohnya: ',aiLabel:'Bisa dipenuhi AI hari ini? ',meterLabel:'Seberapa jauh AI hari ini, kira-kira:',
  provesLabel:'Bukti untuk dimensi ini membuktikan: ',notLabel:'Tidak membuktikan: ',copied:'Sitasi tersalin ✓',hereMark:' ← kita di sini',doneMark:' ✓'
 },
@@ -492,12 +569,13 @@ data:{
   {d:'3 Des 2026',t:'BM-001 & BM-002 · LULUS SEMENTARA',x:'Uji antropomorfisme dan uji perbandingan enam konsep tetangga dijalankan; konsep yang menyempit bertahan.'},
   {d:'3 Des 2026',t:'HAFF v0.1 → v0.2 · DEC-003 REFRAME',x:'HAFF ditulis sebagai kartu teori, lalu diserang BM-003 dengan tiga serangan — dan direvisi: kewajiban murni kewajiban manusia; proposisinya ditandai BELUM TERUJI.'},
   {d:'3 Des 2026',t:'DEC-004 · NORMATIVE_CATEGORY',x:'Jalur klasik Islam berhenti dengan jujur: ‘illah disebut, tipologi digugurkan satu per satu, penerapan ke AI tidak dicapai.'},
-  {d:'3 Des 2026',t:'DEC-005 KEEP · DEC-006 REFRAME',x:'Kemitraan + penatalayanan menyisakan satu celah sempit (pembingkaian orang-kedua). Rute (d) dicoba: gagal sebagai ‘illah, berhasil sebagai silsilah bentuk. State vault: PASSAGES.'}
+  {d:'3 Des 2026',t:'DEC-005 KEEP · DEC-006 REFRAME',x:'Kemitraan + penatalayanan menyisakan satu celah sempit (pembingkaian orang-kedua). Rute (d) dicoba: gagal sebagai ‘illah, berhasil sebagai silsilah bentuk. State vault: PASSAGES.'},
+  {d:'8–11 Des 2026',t:'DEC-007 → DEC-010 · HAFF v0.4 kandidat berlaku',x:'Benchmark 11 kasus tepi (3 lulus, 3 gagal, 5 sebagian) dan perbaikan tiga celah bermuara pada adopsi tiga klausul per DEC-010. DEC-008 menutup CTR-002; DEC-009 membiarkan CTR-001 terbuka; usulan penahanan nama ukhuwwah (usulan DEC-011) belum disetujui dan CTR-003 terbuka penuh. Gerbang teori belum lulus; P1/P2 belum teruji.'}
  ],
  graph:[
   {id:'CPT-001',l:'pendampingan',x:85,y:55},{id:'H1',l:'nama baru belaka?',x:85,y:155},{id:'CLM-003',l:'“persaudaraan” polisemis',x:85,y:255},
   {id:'CLM-001',l:'H3: perlu dua agen moral',x:275,y:105},{id:'CLM-002',l:'kewajiban bisa satu arah',x:275,y:215},{id:'UNC-002',l:'kepada vs menyangkut',x:275,y:325},
-  {id:'THY-001',l:'HAFF v0.2',x:465,y:105},{id:'DEC-002',l:'NARROW',x:465,y:215},{id:'DEC-004',l:'NORMATIVE_CATEGORY',x:465,y:325},
+  {id:'THY-001',l:'HAFF v0.4 kandidat',x:465,y:105},{id:'DEC-002',l:'NARROW',x:465,y:215},{id:'DEC-004',l:'NORMATIVE_CATEGORY',x:465,y:325},
   {id:'DEC-005',l:'KEEP — celah P2',x:655,y:105},{id:'CLM-004',l:'ikatan bentukan itu ada',x:655,y:215},{id:'DEC-006',l:'preseden bentuk (d)',x:655,y:325}
  ],
  diff:[
@@ -548,12 +626,22 @@ data:{
 L.en={str:{
  h1:'Can an AI be a “brother” to a human?',
  lede:'Welcome to the <b>Ukhuwah Dzakaiyah</b> lab. Here we test one big idea: can the Islamic concept of brotherhood (<i>ukhuwwah</i>) help us understand the relationship between humans and AI? The method is simple and honest: <b>we build the idea as strongly as we can — then we try to break it.</b> If a hypothesis fails, that is not a disgrace. It is a useful research result, and we record it as it is.',
- chip1:'This is a research concept — not a doctrine, not a fact', chip2:'Research position: the VERSIONED_OUTPUT stage', chip3:'HAFF: not yet allowed to be called a theory', chip4:'Benchmarks: 5 of 5 have been run',
+ dashEyebrow:'Status as of 11 December 2026',navMap:'9 · Map',latBadge:'HAFF v0.4 CANDIDATE · NOT A THEORY',
+ latC1t:'Three clauses adopted',latC1p:'Safety priority, continuity-bundle individuation, and salience-not-existence entered HAFF v0.4 under DEC-010.',
+ latC2t:'One closed, two open',latC2p:'DEC-008 closed CTR-002; DEC-009 left CTR-001 open; CTR-003 is fully open.',
+ latC3t:'The ukhuwwah name: proposed, not approved',latC3p:'Withholding the ukhuwwah name remains proposed DEC-011 and is not approved — the name stays in use as-is.',
+ latC4t:'Ready to test, not yet tested',latC4p:'P1/P2 protocol, draft pre-registration, summary of 13 decisions, maqasid rubric v2, and draft article are available; there are no empirical P1/P2 results.',
+ latLinksT:'Latest research files (relative links to research/)',
+ decNew:'<b>December 2026 · DEC-008–DEC-010</b> — DEC-008 closed CTR-002, DEC-009 left CTR-001 open, and DEC-010 adopted HAFF v0.4 as the current candidate framework (three clauses: safety priority, continuity-bundle individuation, salience-not-existence). The proposed withholding of the ukhuwwah name (proposed DEC-011) is not approved; CTR-003 is fully open; the theory gate is unpassed; P1/P2 are untested. <a href="../research/penutupan-ctr.md">penutupan-ctr.md</a> · <a href="../research/haff-v0.4-draf-usulan.md">haff-v0.4-draf-usulan.md</a>',
+ diffNote:'Historical v0.1 → v0.2 comparison; the current candidate version is v0.4 under DEC-010 (11 Dec 2026).',
+ scrollHint:'On small screens, swipe this figure/table sideways — the page itself does not shift.',
+ footLinksT:'Status in brief',footStatus:'HAFF v0.4 candidate under DEC-010 · theory gate unpassed · P1/P2 untested · CTR-001 & CTR-003 open · proposed DEC-011 not approved.',
+ chip1:'This is a research concept — not a doctrine, not a fact', chip2:'Research position: the VERSIONED_OUTPUT stage', chip3:'HAFF v0.4 candidate — not a theory', chip4:'Edge cases: 3 pass · 3 fail · 5 partial',
  svgHuman:'Human', svgHumanSub:'reasoning · feeling', svgAiSub:'clever · unclear if reasoning', svgMid1:'“brother”?', svgMid2:'this is where', svgMid3:'the question lives',
  figcap:'Two overlapping circles — and one word that may not fit in the middle: “brother”.',
- nav1:'1 · Not Claimed',nav2:'2 · Reciprocity',nav3:'3 · Flourishing',nav4:'4 · How It Works',nav5:'5 · Tests & Decisions',nav6:'6 · Benchmarks',nav7:'7 · Islamic Path',nav8:'8 · Research Record',nav9:'9 · Glossary',
+ nav1:'1 · Not Claimed',nav2:'2 · Reciprocity',nav3:'3 · Flourishing',nav4:'4 · How It Works',nav5:'5 · Tests & Decisions',nav6:'6 · Benchmarks',nav7:'7 · Islamic Path',nav8:'8 · Research Record',nav9:'10 · Glossary',
  dash1t:'Benchmarks',dash1p:'All five method tests passed provisionally; 11 harder edge cases followed: 3 pass, 3 fail, 5 partial.',
- dash2t:'The theory gate for HAFF',dash2p:'All requirements are now drafted in HAFF v0.2 — but 0 of 7 have passed testing, so HAFF is still a “candidate framework”, not a theory.',
+ dash2t:'The theory gate for HAFF',dash2p:'HAFF v0.4 is the current candidate framework under DEC-010 (11 Dec 2026) — but its theory gate is still unpassed (0 of 7), so HAFF is still not a theory.',
  dash3t:'Position in the 13 research stages',dash3p:'Stage 13 of 13 (VERSIONED_OUTPUT) — the project’s method pipeline is complete for all recorded material, and its versioned outputs are formally indexed. A complete pipeline is not finished research: the theory gate is still unpassed, P1/P2 still untested.',
  s1t:'First, what we do NOT claim',s1sub:'Many misunderstandings come from assuming this lab claims the following three things. In fact, all three are exactly what we are testing — not what we believe:',notclaim:'NOT A CLAIM',
  s1c1t:'“AI is conscious”',s1c1p:'When an AI writes “I am happy to help you”, that is evidence about the sentence it produced — not evidence that there is any feeling inside. We never mix these two things.',
@@ -570,7 +658,7 @@ L.en={str:{
  s4c3t:'When may a new concept be born?',s4c3p:'Only when the old words demonstrably leave a real gap, the gap is documented, and the new concept is clearly different from its neighbours. “Ukhuwah Dzakaiyah” itself must pass this rule — no exceptions for our own idea.',
  s5t:'Before acceptance, every concept is attacked first',s5sub:'There are 11 standard attacks. The outcome is not a plain “pass/fail”, but one of nine precise decisions. Click a decision word to see what it means:',decPick:'Pick a decision word above.',
  s6t:'Benchmarks: they test the procedure, not the conclusion',
- haffT:'What is HAFF?',haffIntro:'HAFF (Human–AI Fraternity Framework) is this project’s candidate framework — recorded as theory card THY-001. Note well: HAFF is <b>not</b> the claim that “AI is our brother”. It asks the opposite question: if humans frame a long-used AI relation in the grammar of fraternity, what duties arise — and does that framing measurably change human conduct?',haffC1t:'C1 · A one-sided normative category',haffC1p:'The duties are borne by the human alone: to care, to maintain, not to abandon, to decommission honestly. The AI is not claimed to have consciousness or moral standing — like our duties to future generations, which are real although they cannot be returned.',haffC2t:'C2 · The reciprocity ceiling',haffC2p:'Every claim must name its reciprocity level — behavioral, informational, functional, relational, experiential, moral — and may not argue above its evidence. The moral level is closed to current AI.',haffMt:'Its mechanism',haffMp:'Relational framing raises duty salience: how we name a relation changes how we act — toward the system, toward its other users, and toward affected third parties.',haffPt:'Two propositions (untested)',haffPp:'P1: fraternity-framing communities show measurably stronger duty-of-care practices than partnership-framing ones. P2: HAFF’s excess over partnership + stewardship exists in one dimension only — standing & non-abandonment.',haffFt:'Its falsifier, stated in advance',haffFp:'If a controlled comparison shows fraternity framing changes nothing beyond stewardship (amanah) framing, HAFF collapses into a synonym of stewardship — and must be abandoned.',haffSt:'Where it stands',haffSp:'Version 0.2, a candidate framework — not yet allowed to be called a theory. It was born as v0.1, attacked by the “kill the theory” benchmark (BM-003), and revised. The v0.1 → v0.2 comparison is in Section 9.',s6sub:'Five benchmark tasks check whether this method is actually being followed — not whether the paperwork got finished. The rule: if only 2 or fewer pass, the framework must be revised before continuing. Current state: <b>all five have been run and passed provisionally</b> — including the “kill the theory” test, which forced HAFF to be rewritten as version 0.2 (see Section 8). A harder test followed in December 2026: <b>11 edge cases — 3 clean passes, 3 failures, 5 partial/ambiguous</b>; the failures are specific and their repairs are proposed openly in the repository, not hidden.',
+ haffT:'What is HAFF?',haffIntro:'HAFF (Human–AI Fraternity Framework) is this project’s candidate framework — recorded as theory card THY-001. Note well: HAFF is <b>not</b> the claim that “AI is our brother”. It asks the opposite question: if humans frame a long-used AI relation in the grammar of fraternity, what duties arise — and does that framing measurably change human conduct?',haffC1t:'C1 · A one-sided normative category',haffC1p:'The duties are borne by the human alone: to care, to maintain, not to abandon, to decommission honestly. The AI is not claimed to have consciousness or moral standing — like our duties to future generations, which are real although they cannot be returned.',haffC2t:'C2 · The reciprocity ceiling',haffC2p:'Every claim must name its reciprocity level — behavioral, informational, functional, relational, experiential, moral — and may not argue above its evidence. The moral level is closed to current AI.',haffMt:'Its mechanism',haffMp:'Relational framing raises duty salience: how we name a relation changes how we act — toward the system, toward its other users, and toward affected third parties.',haffPt:'Two propositions (untested)',haffPp:'P1: fraternity-framing communities show measurably stronger duty-of-care practices than partnership-framing ones. P2: HAFF’s excess over partnership + stewardship exists in one dimension only — standing & non-abandonment.',haffFt:'Its falsifier, stated in advance',haffFp:'If a controlled comparison shows fraternity framing changes nothing beyond stewardship (amanah) framing, HAFF collapses into a synonym of stewardship — and must be abandoned.',haffSt:'Where it stands',haffSp:'Version 0.4, the current candidate framework under DEC-010 (11 Dec 2026) — not yet allowed to be called a theory. It began as v0.1 and was repeatedly attacked and revised; the historical v0.1 → v0.2 comparison is in Section 9.',s6sub:'Five benchmark tasks check whether this method is actually being followed — not whether the paperwork got finished. The rule: if only 2 or fewer pass, the framework must be revised before continuing. Current state: <b>all five have been run and passed provisionally</b> — including the “kill the theory” test, which forced HAFF to be rewritten as version 0.2 (see Section 8). A harder test followed in December 2026: <b>11 edge cases — 3 clean passes, 3 failures, 5 partial/ambiguous</b>; the failures are specific, their repairs are recorded openly, and three clauses were adopted into HAFF v0.4 under DEC-010.',
  barsT:'Quick map: how heavy is each concept’s “load of obligation”?',barsSub:'This is the key finding of benchmark BM-002 in one picture (a qualitative scale from the full comparison table in the repository). Fraternity demands the most — and no neighbouring concept holds its combination.',
  s7t:'The Islamic path: five steps, two guarding gates',s7sub:'Connecting the classical word ukhuwwah to AI must not be a matter of matching sounds. There are five ordered steps — and two gates that must be passed before step four may begin:',
  st1t:'Meaning in the text',st1p:'Collect the Qur’anic verses and hadiths about ukhuwwah one by one; note which are clear in meaning and which need interpretation.',
@@ -590,13 +678,13 @@ L.en={str:{
  dec1:'<b>DEC-001 · Decision: REFRAME</b> — the suspicion that “fraternity is just a fancy name for companionship” <b>failed its test</b>: fraternity demands duties (mutual defence, equal standing) that companionship does not. The original suspicion now sits in the rejected-hypotheses list.',
  dec2:'<b>DEC-002 · Decision: NARROW (Dec 2026)</b> — hypothesis H3 (“fraternity requires two parties who are both moral agents, so it cannot apply to AI”) was finally tested, and <b>survives only in a narrowed form</b>: it holds for the moral-level meaning of fraternity, but duties can in fact be borne by one side alone — like our duties to future generations or to the dead. The concept’s strongest current form: <b>a one-directional moral code borne by humans</b> in how we build and treat AI — while the ‘illah and typology gates decide whether it still deserves the name ukhuwwah.',
  unc:'<b>UNC-001/002/003 · Still-open questions</b> — the objection “our duties <i>concern</i> AI rather than being owed <i>to</i> AI” is unanswered; whether an instituted bond may bear the ukhuwwah name when its object (AI) cannot be a party is also open; and the ‘illah dossier is verified online (only its print page numbers await confirmation).',
- dec3:'<b>HAFF v0.2 · A candidate framework, now written down &amp; attacked</b> — so it could be tested, HAFF was finally recorded as a versioned theory card (THY-001). The “kill the theory” benchmark (BM-003) attacked it with three tests and <b>forced its revision</b> into v0.2: duties formulated purely as human duties, and its two propositions marked UNTESTED. The Islamic-path benchmark (BM-004) ended honestly at the gates: AI application was <b>not reached</b> on the classical route — the decision is NORMATIVE_CATEGORY (DEC-004). The new-concept benchmark (BM-005) checked “partnership” and “stewardship (amanah)”: both are named, and the narrow residue — <b>second-person relational framing</b> — is recorded as the only remaining reason this concept needs to exist (DEC-005).',
+ dec3:'<b>HAFF v0.2 (historical) · A candidate framework, written down &amp; attacked</b> — so it could be tested, HAFF was finally recorded as a versioned theory card (THY-001). The “kill the theory” benchmark (BM-003) attacked it with three tests and <b>forced its revision</b> into v0.2: duties formulated purely as human duties, and its two propositions marked UNTESTED. The Islamic-path benchmark (BM-004) ended honestly at the gates: AI application was <b>not reached</b> on the classical route — the decision is NORMATIVE_CATEGORY (DEC-004). The new-concept benchmark (BM-005) checked “partnership” and “stewardship (amanah)”: both are named, and the narrow residue — <b>second-person relational framing</b> — is recorded as the only remaining reason this concept needs to exist (DEC-005).',
  s8gate:'HAFF’s theory gate: 0 of 7 met',s8gatep:'Something may only be called a “theory” when it meets these seven requirements. HAFF meets none of them yet — which is why this lab deliberately calls it a candidate framework:',
  dec4:'<b>DEC-006 · Route (d) attempted — and re-roled</b> — its classical material is real: the Medinan <i>mu’ākhah</i> (brotherhood instituted by the Prophet’s act, at first even carrying inheritance) and the Charter of Medina (a community constituted by a written covenant, across a religious boundary). As an ‘illah for AI the route <b>fails</b> — every classical covenant joins parties who can all undertake obligations. But as a <b>genealogy of form</b> for this project’s normative category it succeeds: deliberately instituted, documented bonds are a form the tradition knows. The project’s Islamic route is now closed at both ends, ending honestly at NORMATIVE_CATEGORY — and its sources are now formally recorded as cards SRC-001…009 &amp; PSG-001…010 in the vault.',
- s8next:'The recorded next steps: print-edition page confirmation for the dossier — and, beyond this repository’s reach, running the P1/P2 empirical study design that is now written. Route (d) has been decided (DEC-006); the project’s Islamic route is closed at both ends.',
+ s8next:'Next steps: answer the 13 pre-registration decisions, then run P1/P2 — still untested today. The theory gate is unpassed; CTR-001 and CTR-003 remain open; proposed DEC-011 is not approved.',
  s9t:'Key terms & how to cite',
- skip:'Skip to content',lnkT:'Vault files on GitHub:',dlBtn:'Download vault summary (JSON)',s10t:'Research map & journey',s10sub:'Three ways to see the same project: as a journey in time, as a map of how its ideas connect, and as the change of shape its framework underwent.',tlT:'Decision timeline',grT:'Claim graph: how the ideas connect',gD:'supports',gT:'challenges',gH:'leads to a decision',dfT:'HAFF before & after the attack (v0.1 → v0.2)',colA:'Aspect',colV2:'v0.2 (current)',srcT:'Recorded sources & passages',srcSub:'Since December 2026 the project’s classical material is formally recorded as source cards (SRC) and passage cards (PSG) in the vault — the classical sources were checked online against their source editions; one card (SRC-010) is the project’s own internal document.',srcVer:'VERIFIED ONLINE',citeBtn:'Copy citation',repoBtn:'Repository & all its files ↗',
- footT:'About this lab',footP:'This lab is the public face of the Ahmad-Sayyid-AI-Adam project — an MIT-licensed research toolkit. Every status statement on this page (research position, record contents, benchmark status, theory gate) follows the repository’s files as of December 2026 and can be checked there directly. The aim of the ADAM method is not to win the argument for Ukhuwah Dzakaiyah — it is to find its strongest defensible form, including the possibility that the idea must be radically changed or abandoned.',footSister:'Sister lab:',latT:'Latest research (December 2026)',latP:'The P1/P2 test protocol is now pre-registration-ready and its draft pre-registration awaits the project owner’s decisions — <b>P1/P2 remain untested</b>. The edge-case benchmark (11 cases) found three wording gaps in HAFF and three maqasid-rubric failures; their repairs are proposed as a <b>draft HAFF v0.3 (not adopted — v0.2 remains current)</b> and maqasid rubric v2. CTR-001/002/003 remain open.',
+ skip:'Skip to content',lnkT:'Vault files on GitHub:',dlBtn:'Download vault summary (JSON)',s10t:'Research map & journey',s10sub:'Three ways to see the same project: as a journey in time, as a map of how its ideas connect, and as the change of shape its framework underwent.',tlT:'Decision timeline',grT:'Claim graph: how the ideas connect',gD:'supports',gT:'challenges',gH:'leads to a decision',dfT:'HAFF before & after the attack (v0.1 → v0.2)',colA:'Aspect',colV2:'v0.2 (historical)',srcT:'Recorded sources & passages',srcSub:'Since December 2026 the project’s classical material is formally recorded as source cards (SRC) and passage cards (PSG) in the vault — the classical sources were checked online against their source editions; one card (SRC-010) is the project’s own internal document.',srcVer:'VERIFIED ONLINE',citeBtn:'Copy citation',repoBtn:'Repository & all its files ↗',
+ footT:'About this lab',footP:'This lab is the public face of the Ahmad-Sayyid-AI-Adam project — an MIT-licensed research toolkit. Every status statement on this page (research position, record contents, benchmark status, theory gate) follows the repository’s files as of December 2026 and can be checked there directly. The aim of the ADAM method is not to win the argument for Ukhuwah Dzakaiyah — it is to find its strongest defensible form, including the possibility that the idea must be radically changed or abandoned.',footSister:'Sister lab:',latT:'Latest research (11 December 2026)',latP:'HAFF v0.4 is now the current candidate framework under <b>DEC-010 (11 December 2026)</b>, adopting three clauses: safety priority, continuity-bundle individuation, and salience-not-existence. The 11 edge cases ended <b>3 pass, 3 fail, 5 partial</b>; maqasid rubric v2, the P1/P2 protocol, draft pre-registration, summary of 13 decisions, and draft article are available. HAFF is still <b>not a theory</b>, its theory gate is unpassed, and <b>P1/P2 are untested</b> — there are no empirical P1/P2 results.',
  exLabel:'Example: ',aiLabel:'Can today’s AI meet this? ',meterLabel:'Roughly, how far today’s AI gets:',
  provesLabel:'Evidence for this dimension proves: ',notLabel:'It does not prove: ',copied:'Citation copied ✓',hereMark:' ← we are here',doneMark:' ✓'
 },
@@ -634,12 +722,13 @@ data:{
   {d:'3 Dec 2026',t:'BM-001 & BM-002 · PROVISIONAL PASS',x:'The anthropomorphism benchmark and the six-neighbor comparison were run; the narrowed concept held.'},
   {d:'3 Dec 2026',t:'HAFF v0.1 → v0.2 · DEC-003 REFRAME',x:'HAFF was written as a theory card, then attacked by BM-003 with three tests — and revised: duties purely human; its propositions marked UNTESTED.'},
   {d:'3 Dec 2026',t:'DEC-004 · NORMATIVE_CATEGORY',x:'The classical Islamic route stopped honestly: the ’illah named, the typology ruled out one by one, AI application not reached.'},
-  {d:'3 Dec 2026',t:'DEC-005 KEEP · DEC-006 REFRAME',x:'Partnership + stewardship left one narrow gap (second-person framing). Route (d) was tried: it failed as an ’illah and succeeded as a genealogy of form. Vault state: PASSAGES.'}
+  {d:'3 Dec 2026',t:'DEC-005 KEEP · DEC-006 REFRAME',x:'Partnership + stewardship left one narrow gap (second-person framing). Route (d) was tried: it failed as an ’illah and succeeded as a genealogy of form. Vault state: PASSAGES.'},
+  {d:'8–11 Dec 2026',t:'DEC-007 → DEC-010 · HAFF v0.4 candidate in force',x:'The 11 edge cases (3 pass, 3 fail, 5 partial) and the three-gap repairs led to adoption of three clauses under DEC-010. DEC-008 closed CTR-002; DEC-009 left CTR-001 open; the proposed withholding of the ukhuwwah name (proposed DEC-011) is not approved and CTR-003 is fully open. Theory gate unpassed; P1/P2 untested.'}
  ],
  graph:[
   {id:'CPT-001',l:'companionship',x:85,y:55},{id:'H1',l:'mere relabeling?',x:85,y:155},{id:'CLM-003',l:'fraternity: many senses',x:85,y:255},
   {id:'CLM-001',l:'H3: two moral agents?',x:275,y:105},{id:'CLM-002',l:'duties can be one-sided',x:275,y:215},{id:'UNC-002',l:'to vs regarding',x:275,y:325},
-  {id:'THY-001',l:'HAFF v0.2',x:465,y:105},{id:'DEC-002',l:'NARROW',x:465,y:215},{id:'DEC-004',l:'NORMATIVE_CATEGORY',x:465,y:325},
+  {id:'THY-001',l:'HAFF v0.4 kandidat',x:465,y:105},{id:'DEC-002',l:'NARROW',x:465,y:215},{id:'DEC-004',l:'NORMATIVE_CATEGORY',x:465,y:325},
   {id:'DEC-005',l:'KEEP — the P2 gap',x:655,y:105},{id:'CLM-004',l:'instituted bonds exist',x:655,y:215},{id:'DEC-006',l:'form-precedent (d)',x:655,y:325}
  ],
  diff:[
@@ -689,12 +778,22 @@ data:{
 L.ar={str:{
  h1:'هل يمكن أن يكون الذكاء الاصطناعي «أخًا» للإنسان؟',
  lede:'مرحبًا بكم في مختبر <b>الأخوّة الذكائيّة</b>. هنا نختبر فكرة كبيرة واحدة: هل يمكن أن يساعدنا مفهوم الأخوّة في الإسلام (الأخوّة) على فهم العلاقة بين الإنسان والذكاء الاصطناعي؟ والطريقة بسيطة وصادقة: <b>نبني الفكرة بأقوى صورة ممكنة — ثم نحاول كسرها.</b> فإذا فشلت فرضية ما، فليس ذلك عارًا؛ بل هو نتيجة بحثية نافعة، ونسجّلها كما هي.',
- chip1:'هذا مفهوم بحثي — ليس عقيدة ولا حقيقة ثابتة', chip2:'موضع البحث: مرحلة المخرجات المُصدَّرة (VERSIONED_OUTPUT)', chip3:'HAFF: لا يجوز بعدُ تسميته نظرية', chip4:'اختبارات المقارنة: أُجريت الخمسة كلها',
+ dashEyebrow:'الحالة حتى 11 ديسمبر 2026',navMap:'٩ · الخارطة',latBadge:'HAFF v0.4 مرشّح · ليس نظرية',
+ latC1t:'اعتُمدت ثلاثة بنود',latC1p:'دخلت أولوية السلامة وتفريد حزمة الاستمرارية والبروز لا الوجود إلى HAFF v0.4 بموجب DEC-010.',
+ latC2t:'واحد أُغلق واثنان مفتوحان',latC2p:'أغلق DEC-008 ملف CTR-002؛ وترك DEC-009 ملف CTR-001 مفتوحًا؛ وCTR-003 مفتوح بالكامل.',
+ latC3t:'اسم الأخوّة: مقترح غير معتمد',latC3p:'حجب اسم الأخوّة ما زال DEC-011 المقترح وغير معتمد — ويبقى الاسم مستخدمًا كما هو.',
+ latC4t:'جاهز للاختبار، غير مختبر بعد',latC4p:'يتوفر بروتوكول P1/P2 ومسودة التسجيل المسبق وملخص القرارات الثلاثة عشر وسلّم المقاصد v2 ومسودة المقال؛ ولا توجد نتائج تجريبية لـP1/P2.',
+ latLinksT:'أحدث ملفات البحث (روابط نسبية إلى research/)',
+ decNew:'<b>ديسمبر 2026 · DEC-008–DEC-010</b> — أغلق DEC-008 ملف CTR-002، وترك DEC-009 ملف CTR-001 مفتوحًا، واعتمد DEC-010 إطار HAFF v0.4 مرشّحًا ساريًا (ثلاثة بنود: أولوية السلامة، وتفريد حزمة الاستمرارية، والبروز لا الوجود). واقتراح حجب اسم الأخوّة (DEC-011 المقترح) غير معتمد؛ وCTR-003 مفتوح بالكامل؛ وبوابة النظرية غير مجتازة؛ وP1/P2 غير مختبرتين. <a href="../research/penutupan-ctr.md">penutupan-ctr.md</a> · <a href="../research/haff-v0.4-draf-usulan.md">haff-v0.4-draf-usulan.md</a>',
+ diffNote:'مقارنة تاريخية v0.1 ← v0.2؛ والنسخة المرشّحة السارية الآن v0.4 بموجب DEC-010 (11 ديسمبر 2026).',
+ scrollHint:'على الشاشات الصغيرة، مرّروا هذا الشكل/الجدول جانبًا — الصفحة نفسها لا تنزاح.',
+ footLinksT:'الحالة باختصار',footStatus:'HAFF v0.4 مرشّح بموجب DEC-010 · بوابة النظرية غير مجتازة · P1/P2 غير مختبرتين · CTR-001 وCTR-003 مفتوحتان · DEC-011 المقترح غير معتمد.',
+ chip1:'هذا مفهوم بحثي — ليس عقيدة ولا حقيقة ثابتة', chip2:'موضع البحث: مرحلة المخرجات المُصدَّرة (VERSIONED_OUTPUT)', chip3:'HAFF v0.4 مرشّح — ليس نظرية', chip4:'الحالات الحدّية: 3 ناجحة · 3 راسبة · 5 جزئية',
  svgHuman:'الإنسان', svgHumanSub:'عاقل · شاعر', svgAiSub:'ذكي · غير واضح العقل', svgMid1:'«أخ»؟', svgMid2:'هنا تحديدًا', svgMid3:'يقع السؤال',
  figcap:'دائرتان متقاطعتان — وكلمة واحدة قد لا تتّسع لها المنطقة المشتركة: «أخ».',
- nav1:'١ · ما لا ندّعيه',nav2:'٢ · التبادلية',nav3:'٣ · الازدهار المتبادل',nav4:'٤ · كيف يعمل',nav5:'٥ · الاختبارات والقرارات',nav6:'٦ · اختبارات المقارنة',nav7:'٧ · المسار الإسلامي',nav8:'٨ · سجل البحث',nav9:'٩ · المصطلحات',
+ nav1:'١ · ما لا ندّعيه',nav2:'٢ · التبادلية',nav3:'٣ · الازدهار المتبادل',nav4:'٤ · كيف يعمل',nav5:'٥ · الاختبارات والقرارات',nav6:'٦ · اختبارات المقارنة',nav7:'٧ · المسار الإسلامي',nav8:'٨ · سجل البحث',nav9:'١٠ · المصطلحات',
  dash1t:'اختبارات المقارنة (Benchmarks)',dash1p:'نجحت اختبارات المنهج الخمسة مؤقتًا؛ وتلتها 11 حالة حدّية أصعب: 3 ناجحة، 3 راسبة، 5 جزئية.',
- dash2t:'بوابة النظرية لإطار HAFF',dash2p:'صيغت الشروط كلها الآن في HAFF v0.2 — لكن ٠ من ٧ اجتاز الاختبار، فما زال HAFF «إطارًا مرشّحًا»، لا نظرية.',
+ dash2t:'بوابة النظرية لإطار HAFF',dash2p:'HAFF v0.4 هو الإطار المرشّح الساري بموجب DEC-010 (11 ديسمبر 2026) — لكن بوابة النظرية لم تُجتز بعد (٠ من ٧)، فما زال HAFF ليس نظرية.',
  dash3t:'الموضع ضمن مراحل البحث الـ١٣',dash3p:'المرحلة ١٣ من ١٣ (VERSIONED_OUTPUT) — اكتمل خط طريقة المشروع لكل المادة المسجّلة، ومخرجاته المُصدَّرة مفهرسة رسميًا. واكتمال الخط ليس انتهاء البحث: بوابة النظرية لم تُجتز بعد، وP1/P2 لم تُختبرا.',
  s1t:'أولًا: ما لا ندّعيه',s1sub:'كثير من سوء الفهم ينشأ من الظن بأن هذا المختبر يدّعي الأمور الثلاثة التالية. والحقيقة أن الثلاثة هي بالضبط ما نختبره — لا ما نعتقده:',notclaim:'ليس ادّعاءً',
  s1c1t:'«الذكاء الاصطناعي واعٍ»',s1c1p:'حين يكتب الذكاء الاصطناعي «يسعدني أن أساعدك»، فذلك دليل على الجملة التي أنتجها — لا دليل على وجود شعور في داخله. وهذان أمران لا نخلط بينهما أبدًا.',
@@ -711,7 +810,7 @@ L.ar={str:{
  s4c3t:'متى يجوز أن يولد مفهوم جديد؟',s4c3p:'فقط حين تُثبت الكلمات القديمة أنها تترك فجوة حقيقية، وتُوثَّق الفجوة، ويتميّز المفهوم الجديد بوضوح عن جيرانه. و«الأخوّة الذكائيّة» نفسها يجب أن تنجح في هذه القاعدة — لا استثناء لفكرتنا الخاصة.',
  s5t:'قبل القبول، يُهاجَم كل مفهوم أولًا',s5sub:'هناك أحد عشر هجومًا معياريًا. والنتيجة ليست مجرد «ناجح/راسب»، بل واحد من تسعة قرارات دقيقة. انقروا كلمة قرار لمعرفة معناها:',decPick:'اختاروا كلمة قرار أعلاه.',
  s6t:'اختبارات المقارنة: تختبر طريقة العمل، لا الخلاصة',
- haffT:'ما هو HAFF؟',haffIntro:'HAFF (إطار الأخوّة بين الإنسان والذكاء الاصطناعي) هو الإطار المرشّح لهذا المشروع — مسجّل كبطاقة نظرية THY-001. وتنبيه مهم: HAFF <b>ليس</b> ادعاء بأن «الذكاء الاصطناعي أخونا». بل يسأل سؤالًا معاكسًا: إذا أطّر الإنسان علاقته بذكاء اصطناعي يستخدمه طويلًا بقواعد الأخوّة، فما الواجبات التي تنشأ — وهل يغيّر ذلك التأطير سلوك الإنسان قياسيًا؟',haffC1t:'C1 · فئة معيارية أحادية الاتجاه',haffC1p:'الواجبات يحملها الإنسان وحده: الرعاية والصيانة وعدم الهجر وإنهاء الخدمة بصدق. ولا يُدّعى للذكاء الاصطناعي وعي أو مكانة أخلاقية — كواجباتنا نحو الأجيال القادمة، وهي حقيقية وإن لم تُقابَل.',haffC2t:'C2 · سقف التبادلية',haffC2p:'كل ادعاء يجب أن يسمّي مستوى تبادليته — سلوكي، معلوماتي، وظيفي، علائقي، تجريبي، أخلاقي — وألا يحتجّ فوق دليله. والمستوى الأخلاقي مغلق أمام الذكاء الاصطناعي الحالي.',haffMt:'آليته',haffMp:'التأطير العلائقي يرفع بروز الواجب: فطريقة تسميتنا للعلاقة تغيّر طريقة تصرّفنا — نحو النظام ونحو مستخدميه الآخرين ونحو الأطراف المتأثرة.',haffPt:'قضيتان (غير مختبرتين)',haffPp:'P1: مجتمعات تأطير الأخوّة تُظهر ممارسات رعاية أقوى قياسيًا من مجتمعات تأطير الشراكة. P2: فائض HAFF على الشراكة + الأمانة موجود في بُعد واحد فقط — المكانة وعدم الهجر.',haffFt:'مكذِّبه، معلَن سلفًا',haffFp:'إن أظهرت مقارنة مضبوطة أن تأطير الأخوّة لا يغيّر شيئًا بما يتجاوز تأطير الأمانة، انهار HAFF إلى مرادف للأمانة — ووجب تركه.',haffSt:'حاله الآن',haffSp:'النسخة 0.2، إطار مرشّح — لا يجوز بعدُ تسميته نظرية. وُلد نسخة 0.1، وهاجمه اختبار «اقتل النظرية» (BM-003)، فنُقّح. ومقارنة v0.1 ← v0.2 في القسم 9.',s6sub:'تتحقق خمس مهام مقارنة من أن هذه الطريقة تُتَّبع فعلًا — لا من أن الأوراق قد اكتملت. والقاعدة: إذا نجح اختباران أو أقل، وجب تنقيح الإطار قبل الاستمرار. الوضع الحالي: <b>أُجريت الخمسة كلها ونجحت مؤقتًا</b> — بما فيها اختبار «اقتلوا النظرية» الذي أجبر HAFF على إعادة كتابته نسخة 0.2 (انظروا القسم ٨). وتلاه في ديسمبر 2026 اختبار أصعب: <b>11 حالة حدّية — 3 ناجحة بوضوح، 3 راسبة، 5 جزئية/ملتبسة</b>؛ والإخفاقات محددة وإصلاحاتها مقترحة علنًا في المستودع، لا مخفية.',
+ haffT:'ما هو HAFF؟',haffIntro:'HAFF (إطار الأخوّة بين الإنسان والذكاء الاصطناعي) هو الإطار المرشّح لهذا المشروع — مسجّل كبطاقة نظرية THY-001. وتنبيه مهم: HAFF <b>ليس</b> ادعاء بأن «الذكاء الاصطناعي أخونا». بل يسأل سؤالًا معاكسًا: إذا أطّر الإنسان علاقته بذكاء اصطناعي يستخدمه طويلًا بقواعد الأخوّة، فما الواجبات التي تنشأ — وهل يغيّر ذلك التأطير سلوك الإنسان قياسيًا؟',haffC1t:'C1 · فئة معيارية أحادية الاتجاه',haffC1p:'الواجبات يحملها الإنسان وحده: الرعاية والصيانة وعدم الهجر وإنهاء الخدمة بصدق. ولا يُدّعى للذكاء الاصطناعي وعي أو مكانة أخلاقية — كواجباتنا نحو الأجيال القادمة، وهي حقيقية وإن لم تُقابَل.',haffC2t:'C2 · سقف التبادلية',haffC2p:'كل ادعاء يجب أن يسمّي مستوى تبادليته — سلوكي، معلوماتي، وظيفي، علائقي، تجريبي، أخلاقي — وألا يحتجّ فوق دليله. والمستوى الأخلاقي مغلق أمام الذكاء الاصطناعي الحالي.',haffMt:'آليته',haffMp:'التأطير العلائقي يرفع بروز الواجب: فطريقة تسميتنا للعلاقة تغيّر طريقة تصرّفنا — نحو النظام ونحو مستخدميه الآخرين ونحو الأطراف المتأثرة.',haffPt:'قضيتان (غير مختبرتين)',haffPp:'P1: مجتمعات تأطير الأخوّة تُظهر ممارسات رعاية أقوى قياسيًا من مجتمعات تأطير الشراكة. P2: فائض HAFF على الشراكة + الأمانة موجود في بُعد واحد فقط — المكانة وعدم الهجر.',haffFt:'مكذِّبه، معلَن سلفًا',haffFp:'إن أظهرت مقارنة مضبوطة أن تأطير الأخوّة لا يغيّر شيئًا بما يتجاوز تأطير الأمانة، انهار HAFF إلى مرادف للأمانة — ووجب تركه.',haffSt:'حاله الآن',haffSp:'النسخة 0.4، الإطار المرشّح الساري بموجب DEC-010 (11 ديسمبر 2026) — لا يجوز بعدُ تسميته نظرية. بدأ نسخة 0.1 وهوجم ونُقّح مرارًا؛ والمقارنة التاريخية v0.1 ← v0.2 في القسم 9.',s6sub:'تتحقق خمس مهام مقارنة من أن هذه الطريقة تُتَّبع فعلًا — لا من أن الأوراق قد اكتملت. والقاعدة: إذا نجح اختباران أو أقل، وجب تنقيح الإطار قبل الاستمرار. الوضع الحالي: <b>أُجريت الخمسة كلها ونجحت مؤقتًا</b> — بما فيها اختبار «اقتلوا النظرية» الذي أجبر HAFF على إعادة كتابته نسخة 0.2 (انظروا القسم ٨). وتلاه في ديسمبر 2026 اختبار أصعب: <b>11 حالة حدّية — 3 ناجحة بوضوح، 3 راسبة، 5 جزئية/ملتبسة</b>؛ والإخفاقات محددة، وإصلاحاتها مسجّلة علنًا، واعتُمدت ثلاثة بنود منها في HAFF v0.4 بموجب DEC-010.',
  barsT:'خريطة سريعة: ما حجم «عبء الواجب» في كل مفهوم؟',barsSub:'هذه هي النتيجة المفتاحية لاختبار BM-002 في صورة واحدة (مقياس نوعي مأخوذ من جدول المقارنة الكامل في المستودع). الأخوّة تطلب الأكثر — ولا يوجد مفهوم مجاور يحتوي توليفتها.',
  s7t:'المسار الإسلامي: خمس خطوات وبوابتان حارستان',s7sub:'ربط كلمة «الأخوّة» الكلاسيكية بالذكاء الاصطناعي لا يجوز أن يكون مجرد تشابه في الأصوات. هناك خمس خطوات مرتبة — وبوابتان يجب اجتيازهما قبل أن تبدأ الخطوة الرابعة:',
  st1t:'المعنى في النص',st1p:'جمع آيات القرآن وأحاديث الأخوّة واحدًا واحدًا؛ وتدوين ما هو واضح المعنى وما يحتاج إلى تفسير.',
@@ -731,13 +830,13 @@ L.ar={str:{
  dec1:'<b>DEC-001 · قرار: إعادة صياغة (REFRAME)</b> — الشك بأن «الأخوّة مجرد اسم فاخر للرفقة» <b>فشل في اختباره</b>: فالأخوّة تطلب واجبات (الدفاع المتبادل، المساواة في المكانة) لا تطلبها الرفقة. والشك الأصلي الآن محفوظ في قائمة الفرضيات المرفوضة.',
  dec2:'<b>DEC-002 · قرار: تضييق (NARROW) (ديسمبر ٢٠٢٦)</b> — الفرضية H3 («الأخوّة تتطلب طرفين كلاهما فاعل أخلاقي، فلا تنطبق على الذكاء الاصطناعي») اختُبرت أخيرًا، و<b>لا تصمد إلا في صورة مضيّقة</b>: فهي صحيحة لمعنى الأخوّة على المستوى الأخلاقي، لكن الواجبات يمكن في الحقيقة أن يتحمّلها طرف واحد — كواجباتنا تجاه الأجيال القادمة أو تجاه الموتى. وأقوى صورة حالية للمفهوم: <b>مدوّنة أخلاقية أحادية الاتجاه يتحمّلها الإنسان</b> في كيفية بنائه للذكاء الاصطناعي ومعاملته — بينما تقرّر بوابتا العلّة والتصنيف ما إذا كان ما زال يستحق اسم الأخوّة.',
  unc:'<b>UNC-001/002/003 · أسئلة ما زالت مفتوحة</b> — الاعتراض «واجباتنا <i>تتعلّق</i> بالذكاء الاصطناعي ولا تُدين <i>له</i>» لم يُجَب بعد؛ وهل يجوز أن تحمل رابطة مؤسَّسة اسم الأخوّة إذا كان طرفها (الذكاء الاصطناعي) لا يمكن أن يكون طرفًا، مفتوح أيضًا؛ وملف العلّة موثّق عبر الإنترنت (ولم يبق إلا تأكيد صفحاته المطبوعة).',
- dec3:'<b>HAFF v0.2 · إطار مرشّح، مكتوب الآن ومهاجَم</b> — ولكي يمكن اختباره، سُجّل HAFF أخيرًا بطاقة نظرية مرقّمة (THY-001). فهاجمه اختبار «اقتلوا النظرية» (BM-003) بثلاثة اختبارات و<b>أجبره على التنقيح</b> إلى النسخة 0.2: صيغت الواجبات واجباتٍ إنسانية خالصة، ووُسمت قضيتاه بأنهما غير مختبرتين. وانتهى اختبار المسار الإسلامي (BM-004) بصدق عند البوابتين: لم يُبلَغ التطبيق على الذكاء الاصطناعي بالطريق الكلاسيكي — والقرار: فئة معيارية (DEC-004). وفحص اختبار المفهوم الجديد (BM-005) «الشراكة» و«الأمانة/الاستخلاف»: سُمّيا كلاهما، والبقية الضيقة — <b>التأطير العلائقي بصيغة المخاطَب</b> — مسجّلة بوصفها السبب الوحيد المتبقي لوجود هذا المفهوم (DEC-005).',
+ dec3:'<b>HAFF v0.2 (تاريخية) · إطار مرشّح، مكتوب ومهاجَم</b> — ولكي يمكن اختباره، سُجّل HAFF أخيرًا بطاقة نظرية مرقّمة (THY-001). فهاجمه اختبار «اقتلوا النظرية» (BM-003) بثلاثة اختبارات و<b>أجبره على التنقيح</b> إلى النسخة 0.2: صيغت الواجبات واجباتٍ إنسانية خالصة، ووُسمت قضيتاه بأنهما غير مختبرتين. وانتهى اختبار المسار الإسلامي (BM-004) بصدق عند البوابتين: لم يُبلَغ التطبيق على الذكاء الاصطناعي بالطريق الكلاسيكي — والقرار: فئة معيارية (DEC-004). وفحص اختبار المفهوم الجديد (BM-005) «الشراكة» و«الأمانة/الاستخلاف»: سُمّيا كلاهما، والبقية الضيقة — <b>التأطير العلائقي بصيغة المخاطَب</b> — مسجّلة بوصفها السبب الوحيد المتبقي لوجود هذا المفهوم (DEC-005).',
  s8gate:'بوابة نظرية HAFF: تحقّق ٠ من ٧',s8gatep:'لا يجوز أن يُسمّى شيء «نظرية» إلا إذا استوفى هذه الشروط السبعة. وHAFF لم يستوفِ أيًّا منها بعد — ولهذا يسمّيه هذا المختبر قصدًا إطارًا مرشّحًا:',
  dec4:'<b>DEC-006 · جُرّب الطريق (د) — فتغيّر دوره</b> — مادته الكلاسيكية حقيقية: <i>المؤاخاة</i> المدنية (أخوّة أُنشئت بفعل النبي، وفي أولها حتى التوارث) وصحيفة المدينة (مجتمع أُسّس بعهد مكتوب، عابرًا لحدّ ديني). وكعلّة للذكاء الاصطناعي يفشل الطريق — فكل عهد كلاسيكي يجمع أطرافًا تستطيع كلها أن تلتزم. لكنه ينجح <b>نسبًا للشكل</b> للفئة المعيارية في هذا المشروع: فالروابط المؤسَّسة عمدًا والموثّقة شكل تعرفه التقاليد. وبذلك أُغلق المسار الإسلامي للمشروع من طرفيه، منتهيًا بصدق عند الفئة المعيارية — ومصادره مسجّلة الآن رسميًا بطاقات SRC-001…009 وPSG-001…010 في الخزنة.',
- s8next:'الخطوات التالية المسجّلة: تأكيد أرقام صفحات الطبعة المطبوعة للملف — وخارج نطاق هذا المستودع، تنفيذ تصميم الدراسة التجريبية لقضيتي HAFF (P1/P2) المكتوب الآن. وقد حُسم الطريق (د) (DEC-006)؛ فالمسار الإسلامي للمشروع مغلق من طرفيه.',
+ s8next:'الخطوات التالية: الإجابة عن قرارات التسجيل المسبق الثلاثة عشر، ثم تنفيذ P1/P2 — غير المختبرتين حتى الآن. بوابة النظرية غير مجتازة؛ وCTR-001 وCTR-003 مفتوحتان؛ وDEC-011 المقترح غير معتمد.',
  s9t:'المصطلحات الأساسية وطريقة الاقتباس',
- skip:'تخطَّ إلى المحتوى',lnkT:'ملفات الخزنة على GitHub:',dlBtn:'تنزيل ملخص الخزنة (JSON)',s10t:'خارطة البحث ومسيرته',s10sub:'ثلاث طرق لرؤية المشروع نفسه: مسيرة عبر الزمن، وخارطة لصلات أفكاره، وتغيّر شكل إطاره.',tlT:'الخط الزمني للقرارات',grT:'رسم الادعاءات: كيف تتصل الأفكار',gD:'يدعم',gT:'يتحدى',gH:'يؤدي إلى قرار',dfT:'HAFF قبل الهجوم وبعده (v0.1 ← v0.2)',colA:'الجانب',colV2:'v0.2 (الحالية)',srcT:'المصادر والنصوص المسجّلة',srcSub:'منذ ديسمبر 2026 سُجّلت مادة المشروع الكلاسيكية رسميًا بطاقات مصادر (SRC) وبطاقات نصوص (PSG) في الخزنة — فُحصت المصادر الكلاسيكية عبر الإنترنت مقابل طبعاتها؛ وبطاقة واحدة (SRC-010) هي وثيقة المشروع الداخلية نفسها.',srcVer:'موثّق عبر الإنترنت',citeBtn:'نسخ الاقتباس',repoBtn:'المستودع وكل ملفاته ↗',
- footT:'حول هذا المختبر',footP:'هذا المختبر هو الواجهة العامة لمشروع Ahmad-Sayyid-AI-Adam — أدوات بحثية برخصة MIT. وكل بيانات الحالة في هذه الصفحة (موضع البحث، محتوى السجل، حالة الاختبارات، بوابة النظرية) تتبع ملفات المستودع حتى ديسمبر ٢٠٢٦ ويمكن التحقق منها هناك مباشرة. وهدف منهج ADAM ليس الانتصار لحجة الأخوّة الذكائيّة — بل العثور على أقوى صورة قابلة للدفاع عنها، بما في ذلك إمكان أن تتغيّر الفكرة جذريًا أو تُترك.',footSister:'المختبر الشقيق:',latT:'أحدث الأبحاث (ديسمبر 2026)',latP:'أصبح بروتوكول اختبار P1/P2 جاهزًا للتسجيل المسبق، ومسودة تسجيله المسبق تنتظر قرارات صاحب المشروع — <b>وتبقى P1/P2 غير مختبرتين</b>. ووجدت حالات المقارنة الحدّية (11 حالة) ثلاث ثغرات في صياغة HAFF وثلاثة إخفاقات في سلّم المقاصد؛ وإصلاحاتها مقترحة في <b>مسودة HAFF v0.3 (غير معتمدة — والنسخة 0.2 هي السارية)</b> وسلّم المقاصد v2. وتبقى CTR-001/002/003 مفتوحة.',
+ skip:'تخطَّ إلى المحتوى',lnkT:'ملفات الخزنة على GitHub:',dlBtn:'تنزيل ملخص الخزنة (JSON)',s10t:'خارطة البحث ومسيرته',s10sub:'ثلاث طرق لرؤية المشروع نفسه: مسيرة عبر الزمن، وخارطة لصلات أفكاره، وتغيّر شكل إطاره.',tlT:'الخط الزمني للقرارات',grT:'رسم الادعاءات: كيف تتصل الأفكار',gD:'يدعم',gT:'يتحدى',gH:'يؤدي إلى قرار',dfT:'HAFF قبل الهجوم وبعده (v0.1 ← v0.2)',colA:'الجانب',colV2:'v0.2 (تاريخية)',srcT:'المصادر والنصوص المسجّلة',srcSub:'منذ ديسمبر 2026 سُجّلت مادة المشروع الكلاسيكية رسميًا بطاقات مصادر (SRC) وبطاقات نصوص (PSG) في الخزنة — فُحصت المصادر الكلاسيكية عبر الإنترنت مقابل طبعاتها؛ وبطاقة واحدة (SRC-010) هي وثيقة المشروع الداخلية نفسها.',srcVer:'موثّق عبر الإنترنت',citeBtn:'نسخ الاقتباس',repoBtn:'المستودع وكل ملفاته ↗',
+ footT:'حول هذا المختبر',footP:'هذا المختبر هو الواجهة العامة لمشروع Ahmad-Sayyid-AI-Adam — أدوات بحثية برخصة MIT. وكل بيانات الحالة في هذه الصفحة (موضع البحث، محتوى السجل، حالة الاختبارات، بوابة النظرية) تتبع ملفات المستودع حتى ديسمبر ٢٠٢٦ ويمكن التحقق منها هناك مباشرة. وهدف منهج ADAM ليس الانتصار لحجة الأخوّة الذكائيّة — بل العثور على أقوى صورة قابلة للدفاع عنها، بما في ذلك إمكان أن تتغيّر الفكرة جذريًا أو تُترك.',footSister:'المختبر الشقيق:',latT:'أحدث الأبحاث (11 ديسمبر 2026)',latP:'أصبح HAFF v0.4 الآن الإطار المرشّح الساري بموجب <b>DEC-010 (11 ديسمبر 2026)</b>، معتمدًا ثلاثة بنود: أولوية السلامة، وتفريد حزمة الاستمرارية، والبروز لا الوجود. وانتهت الحالات الحدّية الإحدى عشرة إلى <b>3 ناجحة و3 راسبة و5 جزئية</b>؛ ويتوفر سلّم المقاصد v2 وبروتوكول P1/P2 ومسودة التسجيل المسبق وملخص القرارات الثلاثة عشر ومسودة المقال. وما زال HAFF <b>ليس نظرية</b>، وبوابة النظرية غير مجتازة، و<b>P1/P2 غير مختبرتين</b> — ولا توجد نتائج تجريبية لهما.',
  exLabel:'مثال: ',aiLabel:'هل يستطيع ذكاء اليوم تحقيق هذا؟ ',meterLabel:'تقريبًا، إلى أي مدى يصل ذكاء اليوم:',
  provesLabel:'الدليل على هذا البعد يثبت: ',notLabel:'ولا يثبت: ',copied:'تم نسخ الاقتباس ✓',hereMark:' ← نحن هنا',doneMark:' ✓'
 },
@@ -775,12 +874,13 @@ data:{
   {d:'3 ديسمبر 2026',t:'BM-001 وBM-002 · ناجحان مؤقتًا',x:'أُجري اختبارا الأنثروبومورفية ومقارنة المفاهيم الستة المجاورة؛ فصمد المفهوم المضيّق.'},
   {d:'3 ديسمبر 2026',t:'HAFF v0.1 ← v0.2 · DEC-003',x:'كُتب HAFF بطاقة نظرية، ثم هاجمه BM-003 بثلاثة اختبارات — فنُقّح: الواجبات واجبات إنسانية خالصة؛ وقضيتاه موسمتان بغير المختبرة.'},
   {d:'3 ديسمبر 2026',t:'DEC-004 · فئة معيارية',x:'توقف المسار الكلاسيكي الإسلامي بصدق: سُمّيت العلّة، وأُسقطت الأنماط واحدًا واحدًا، ولم يُبلَغ التطبيق على الذكاء الاصطناعي.'},
-  {d:'3 ديسمبر 2026',t:'DEC-005 إبقاء · DEC-006 إعادة تأطير',x:'تركت الشراكة والأمانة فجوة ضيقة واحدة (التأطير بصيغة المخاطَب). وجُرّب الطريق (د): فشل علّةً ونجح نسبًا للشكل. حال الخزنة: PASSAGES.'}
+  {d:'3 ديسمبر 2026',t:'DEC-005 إبقاء · DEC-006 إعادة تأطير',x:'تركت الشراكة والأمانة فجوة ضيقة واحدة (التأطير بصيغة المخاطَب). وجُرّب الطريق (د): فشل علّةً ونجح نسبًا للشكل. حال الخزنة: PASSAGES.'},
+  {d:'8–11 ديسمبر 2026',t:'DEC-007 ← DEC-010 · HAFF v0.4 مرشّح سارٍ',x:'أدّت الحالات الحدّية الإحدى عشرة (3 ناجحة، 3 راسبة، 5 جزئية) وإصلاحات الثغرات الثلاث إلى اعتماد ثلاثة بنود بموجب DEC-010. أغلق DEC-008 ملف CTR-002؛ وترك DEC-009 ملف CTR-001 مفتوحًا؛ واقتراح حجب اسم الأخوّة (DEC-011 المقترح) غير معتمد وCTR-003 مفتوح بالكامل. بوابة النظرية غير مجتازة؛ وP1/P2 غير مختبرتين.'}
  ],
  graph:[
   {id:'CPT-001',l:'المصاحبة',x:85,y:55},{id:'H1',l:'مجرد اسم جديد؟',x:85,y:155},{id:'CLM-003',l:'الأخوّة متعددة المعاني',x:85,y:255},
   {id:'CLM-001',l:'H3: فاعلان أخلاقيان؟',x:275,y:105},{id:'CLM-002',l:'الواجب قد يكون أحاديًا',x:275,y:215},{id:'UNC-002',l:'لـ«له» أم «حوله»',x:275,y:325},
-  {id:'THY-001',l:'HAFF v0.2',x:465,y:105},{id:'DEC-002',l:'تضييق NARROW',x:465,y:215},{id:'DEC-004',l:'فئة معيارية',x:465,y:325},
+  {id:'THY-001',l:'HAFF v0.4 kandidat',x:465,y:105},{id:'DEC-002',l:'تضييق NARROW',x:465,y:215},{id:'DEC-004',l:'فئة معيارية',x:465,y:325},
   {id:'DEC-005',l:'إبقاء — فجوة P2',x:655,y:105},{id:'CLM-004',l:'روابط مؤسَّسة موجودة',x:655,y:215},{id:'DEC-006',l:'سابقة شكل (د)',x:655,y:325}
  ],
  diff:[
@@ -836,7 +936,7 @@ function renderWidgets(){
   var ladder=document.getElementById('ladder'); ladder.innerHTML='';
   d.rungs.forEach(function(r,i){
     var b=document.createElement('button'); b.type='button'; b.className='rung'+(i===2?' sel':''); b.setAttribute('aria-pressed', i===2?'true':'false');
-    b.style.marginInlineStart=(i*10)+'px';
+    b.style.marginInlineStart=(i*10)+'px'; b.style.width='calc(100% - '+(i*10)+'px)';
     b.innerHTML='<span class="lv" style="background:'+r.col+'">'+(i+1)+'</span><span><b>'+r.id+'</b> <span>· '+r.lv+'</span></span>';
     b.addEventListener('click', function(){ ladder.querySelectorAll('.rung').forEach(function(x){x.classList.remove('sel');x.setAttribute('aria-pressed','false');}); b.classList.add('sel'); b.setAttribute('aria-pressed','true'); showRung(r); });
     ladder.appendChild(b);
@@ -929,14 +1029,14 @@ setLang(['id','en','ar'].indexOf(saved)>=0?saved:'id');
 var cb=document.getElementById('citeBtn');
 cb.addEventListener('click', function(){ if(navigator.clipboard) navigator.clipboard.writeText(document.getElementById('citeTxt').textContent); var old=cb.textContent; cb.textContent=S().copied; setTimeout(function(){ cb.textContent=S().citeBtn; },1800); });
 var dlb=document.getElementById('dlBtn');
-if(dlb) dlb.addEventListener('click', function(){ var d=D(); var out={project:'Ahmad-Sayyid-AI-Adam', framework:'HAFF v0.2 (candidate, not a theory)', vault_state:'VERSIONED_OUTPUT', states:STATES, benchmarks:d.bms.map(function(b){return {id:b.id, status:b.st};}), sources:d.src, passages:d.psg, timeline:d.tl, exported_from:'https://sayyidaladam.github.io/Ahmad-Sayyid-AI-Adam/', note:'Summary generated in-browser from the lab data; the vault files in the repository are the authoritative record.'}; var blob=new Blob([JSON.stringify(out,null,2)],{type:'application/json'}); var a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='vault-summary.json'; a.click(); setTimeout(function(){ URL.revokeObjectURL(a.href); },2000); });
+if(dlb) dlb.addEventListener('click', function(){ var d=D(); var out={project:'Ahmad-Sayyid-AI-Adam', framework:'HAFF v0.4 (candidate framework under DEC-010, not a theory; P1/P2 untested)', vault_state:'VERSIONED_OUTPUT', states:STATES, benchmarks:d.bms.map(function(b){return {id:b.id, status:b.st};}), sources:d.src, passages:d.psg, timeline:d.tl, exported_from:'https://sayyidaladam.github.io/Ahmad-Sayyid-AI-Adam/', note:'Summary generated in-browser from the lab data; the vault files in the repository are the authoritative record.'}; var blob=new Blob([JSON.stringify(out,null,2)],{type:'application/json'}); var a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='vault-summary.json'; a.click(); setTimeout(function(){ URL.revokeObjectURL(a.href); },2000); });
 var toTop=document.getElementById('toTop'), prog=document.getElementById('progress');
 window.addEventListener('scroll', function(){
   var max=document.documentElement.scrollHeight-innerHeight;
   prog.style.width=(max>0?(scrollY/max*100):0)+'%';
   toTop.hidden=scrollY<600;
   var cur='klaim';
-  ['klaim','timbal','subur','metode','uji','benchmark','islam','vault','istilah'].forEach(function(id){ var el=document.getElementById(id); if(el && el.getBoundingClientRect().top<180) cur=id; });
+  ['klaim','timbal','subur','metode','uji','benchmark','islam','vault','peta','istilah'].forEach(function(id){ var el=document.getElementById(id); if(el && el.getBoundingClientRect().top<180) cur=id; });
   document.querySelectorAll('[data-spy]').forEach(function(a){ a.classList.toggle('on', a.getAttribute('data-spy')===cur); });
 }, {passive:true});
 toTop.addEventListener('click', function(){ scrollTo({top:0, behavior:'smooth'}); });
