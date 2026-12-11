@@ -15,7 +15,7 @@ Status: **draf instrumen lengkap, belum diuji**, 11 Desember 2026. Berkas ini me
 - **Pengacakan urutan butir:** keenam butir duty-of-care index ditampilkan dalam urutan acak per peserta; keempat butir atribusi kewajiban diacak (butir lantai kewajiban dan motivasi salience tercampur, label pengelompokan tidak ditampilkan); keempat dimensi manipulation check diacak. Butir interpretasi salinan-identik urutannya tetap (sesuatu berakhir → justifikasi → ritual) karena butirnya berjenjang. Vignette tidak diacak isinya.
 - **Skala utama:** 7 poin untuk index, atribusi, interpretasi, dan manipulation check, dengan jangkar persis di §0.1. Semua butir wajib dijawab kecuali demografi sensitif (agama) yang boleh dilewati.
 - **Pencatatan waktu:** platform wajib mencatat waktu per halaman; waktu total dan waktu halaman vignette dipakai untuk kriteria eksklusi ambang per bahasa hasil uji keterbacaan (Keputusan 8a). Gagal attention check = eksklusi terkunci.
-- **Estimasi waktu pengerjaan:** ±10–15 menit (vignette ±2 menit; index, atribusi, interpretasi, manipulation check ±5 menit; kovariat ±3–5 menit). Angka ini estimasi draf; angka yang dilaporkan ke peserta dan ambang eksklusi final berasal dari uji keterbacaan.
+- **Estimasi waktu pengerjaan:** ±10–15 menit (vignette ±2 menit; index, atribusi, interpretasi, manipulation check ±5 menit; kovariat ±3–5 menit, termasuk blok IDAQ 15 butir ±2 menit). Angka ini estimasi draf; angka yang dilaporkan ke peserta dan ambang eksklusi final berasal dari uji keterbacaan.
 - **Anonimitas:** tidak ada nama, email, atau identitas langsung yang dikumpulkan di instrumen ini. Sumber rekrutmen dicatat lewat kode tautan per kanal, bukan lewat identitas peserta.
 
 ### 0.1 Jangkar skala (persis, ditampilkan di tiap blok butir)
@@ -280,7 +280,7 @@ Petunjuk peserta **[USULAN BUTIR]** — ID: "Menurut Anda, seberapa kuat skenari
 
 ## 8. Attention check dan kovariat terkunci
 
-Kovariat terkunci: pemakaian AI sebelumnya, kecenderungan antropomorfisme (IDAQ-short), usia, sektor, negara/bahasa, sumber rekrutmen. Religiositas eksploratori terpisah. Usia sudah ditanyakan di penyaringan dan dipakai ulang; negara/bahasa dan sumber rekrutmen dicatat dari versi instrumen dan kode tautan kanal, bukan ditanyakan ulang. Gagal attention check = eksklusi terkunci.
+Kovariat terkunci: pemakaian AI sebelumnya, kecenderungan antropomorfisme (IDAQ 15 butir antropomorfik, Waytz dkk. 2010, skala 0–10; butir IDAQ-NA tidak diadministrasikan), usia, sektor, negara/bahasa, sumber rekrutmen. Religiositas eksploratori terpisah. Usia sudah ditanyakan di penyaringan dan dipakai ulang; negara/bahasa dan sumber rekrutmen dicatat dari versi instrumen dan kode tautan kanal, bukan ditanyakan ulang. Gagal attention check = eksklusi terkunci.
 
 ### 8.1 Attention check **[USULAN BUTIR]**
 
@@ -296,13 +296,19 @@ Ditempatkan di antara butir kovariat, skala persetujuan 7 poin yang sama.
 - AR: «منذ متى تستخدم أدوات الذكاء الاصطناعي في الدراسة/العمل؟» [أقل من 6 أشهر / 6–12 شهرًا / سنة إلى سنتين / أكثر من سنتين]؛ «في أسبوع معتاد، كم مرة تستخدمها؟» [كل يوم / عدّة مرات / مرة واحدة / نادرًا].
 - EN: "How long have you used AI tools for study/work?" [less than 6 months / 6–12 months / 1–2 years / more than 2 years]; "In a typical week, how often do you use them?" [every day / several times / once / rarely].
 
-### 8.3 Kecenderungan antropomorfisme (IDAQ-short)
+### 8.3 Kecenderungan antropomorfisme (IDAQ, 15 butir)
 
-Dokumen terkunci menetapkan kovariat ini sebagai IDAQ-short; naskah resmi butirnya dan terjemahan tervalidasinya **belum ada di repo** dan tidak dikarang di sini sebagai IDAQ. Sebelum unggah, butir IDAQ-short resmi (dengan izin/penggunaan sesuai ketentuan instrumennya) dan versi Arab/Inggris/Indonesia yang ditinjau ahli harus menggantikan slot ini. Sebagai penanda tempat, enam slot berikut dirumuskan sebagai usulan butir antropomorfisme umum — **bukan IDAQ, tidak boleh dilaporkan sebagai IDAQ** — skala persetujuan 7 poin:
+Kovariat ini diukur dengan Individual Differences in Anthropomorphism Questionnaire (Waytz, Cacioppo & Epley, 2010), 15 butir antropomorfik, skala 0–10. Butir IDAQ-NA tidak diadministrasikan; penyimpangan ini dinyatakan di pra-registrasi (amandemen redaksi IDAQ, 2026-12-11 — sebutan lama "IDAQ-short" tidak menunjuk instrumen resmi dan tidak dipakai lagi). Enam butir usulan antropomorfisme umum yang semula menjadi penanda tempat slot ini sudah dikeluarkan dan tidak dipakai.
 
-- ID **[USULAN BUTIR — bukan IDAQ]**: (1) "Sistem AI seperti Nara bisa memiliki niat sendiri." (2) "Sistem AI bisa merasakan sesuatu ketika dimatikan." (3) "Saya cenderung berbicara kepada asisten AI seperti kepada manusia." (4) "Sistem AI bisa memiliki kepribadian." (5) "Menghapus sistem AI lama terasa seperti kehilangan seseorang." (6) "Sistem AI memahami saya, bukan sekadar memproses kata."
-- AR **[بند مقترح — ليس IDAQ]**: (1) «يمكن لنظام ذكاء اصطناعي مثل «نارا» أن تكون له نوايا خاصة.» (2) «يمكن لنظام الذكاء الاصطناعي أن يشعر بشيء عند إيقافه.» (3) «أميل إلى مخاطبة المساعد الذكي كما أخاطب إنسانًا.» (4) «يمكن لنظام الذكاء الاصطناعي أن تكون له شخصية.» (5) «يبدو حذف نظام ذكاء اصطناعي قديم وكأنه فقدان لشخص ما.» (6) «يفهمني نظام الذكاء الاصطناعي، ولا يكتفي بمعالجة الكلمات.»
-- EN **[PROPOSED ITEM — not IDAQ]**: (1) "An AI system like Nara can have intentions of its own." (2) "An AI system can feel something when it is switched off." (3) "I tend to talk to AI assistants the way I talk to a person." (4) "An AI system can have a personality." (5) "Deleting an old AI system feels like losing someone." (6) "An AI system understands me, rather than merely processing words."
+**[BUNYI BUTIR IDAQ — ditempel di sini sesudah izin tertulis penulis/penerbit.]** Bunyi butir Inggris mengikuti Table 4 artikel asli; sebelum izin tertulis pemakaian, penerjemahan, dan lampiran publik diperoleh, bunyi lengkapnya tidak diposting di berkas ini dan hanya dirujuk lewat artikel asli (Waytz dkk., 2010, DOI 10.1177/1745691610369336; naskah penulis di PMC4021380). Versi Indonesia dan Arab adalah terjemahan baru proyek ini, wajib ditinjau ahli dan di-back-translate sebelum unggah, belum tervalidasi psikometrik; reliabilitas per bahasa dilaporkan dari data studi ini.
+
+Instruksi peserta:
+
+- ID: "Sejauh mana menurut Anda hal-hal berikut memiliki sifat seperti manusia? Nilai tiap butir dari 0 (tidak sama sekali) sampai 10 (sangat)."
+- AR: «إلى أي مدى ترى أن ما يلي يمتلك صفات شبيهة بصفات الإنسان؟ قيّم كل بند من 0 (إطلاقًا) إلى 10 (إلى حدٍّ كبير).»
+- EN: "To what extent do the following have humanlike qualities? Rate each item from 0 (not at all) to 10 (very much)."
+
+Skor: rata-rata 15 butir; subskala hewan (5 butir) dan non-hewan (10 butir) dilaporkan eksploratori. Urutan butir diacak per peserta di dalam blok ini. Beban waktu blok ini ±2 menit, di dalam estimasi total instrumen ±10–15 menit.
 
 ### 8.4 Demografi dan sektor **[USULAN BUTIR]**
 
@@ -356,7 +362,7 @@ Debrief terkunci menyatakan studi tentang sikap dan praktik yang dinilai manusia
 
 1. Peninjauan penutur asli/ahli + back-translation untuk seluruh versi Arab dan Inggris, termasuk jangkar skala.
 2. Uji keterbacaan per bahasa; estimasi waktu 10–15 menit dan ambang eksklusi final berasal dari uji itu, bukan dari berkas ini.
-3. Butir IDAQ-short resmi beserta terjemahannya menggantikan slot usulan §8.3; selama belum, kovariat antropomorfisme tidak boleh dilaporkan sebagai IDAQ.
+3. Izin tertulis pemakaian, penerjemahan, dan lampiran publik butir IDAQ 15 butir dari penulis/penerbit, lalu bunyi butir ditempel ke §8.3 beserta terjemahan Indonesia dan Arab yang ditinjau ahli dan di-back-translate; selama izin belum ada, bunyi butir tidak diposting dan hanya dirujuk lewat artikel asli.
 4. Isian [NAMA KOLABORATOR — Ahmad] dan [AFILIASI/ETIK — Ahmad] di lembar persetujuan, mengikuti susunan kolaborasi dan jalur etik Keputusan 5.
 5. Persetujuan Ahmad/kolaborator atas semua butir bertanda [USULAN BUTIR], termasuk butir manipulation check komitmen tertulis yang memerlukan amandemen pra-registrasi.
 6. Amandemen eksplisit pra-registrasi dari dua bahasa menjadi tiga bahasa (populasi tiap bahasa, pembagian N, faktor bahasa dalam analisis) sebelum instrumen ini dilampirkan dan diunggah.
