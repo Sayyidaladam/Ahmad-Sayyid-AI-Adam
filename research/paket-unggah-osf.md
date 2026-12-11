@@ -45,7 +45,7 @@ Pemetaan berikut mengikuti struktur umum templat **OSF Preregistration** (Study 
 | Analysis Plan — Statistical models | §7 ANOVA + kontras terencana, bahasa faktor tetap tiga taraf, kovariat antropomorfisme penyesuai | Kontras interaksi dimensi × lengan adalah uji P2 yang sebenarnya. |
 | Analysis Plan — Inference criteria | §6 kriteria lulus/gagal P1, P2 cara (a)/(b), DEC-006, PRD-001; §7 koreksi Holm atas keluarga kontras terencana | Keluarga Holm = kontras gabungan terencana; per bahasa dan interaksi di luar keluarga, eksploratori. |
 | Analysis Plan — Data exclusion | §4 gagal attention check; waktu pengerjaan di bawah ambang detik final per bahasa dari uji keterbacaan | Angka ambang per bahasa wajib terisi sebelum unggah (§5 butir 3); tanpa angka ini kolom tidak boleh diajukan. |
-| Analysis Plan — Missing data | Belum dirumuskan eksplisit di dokumen terkunci | **Celah pengisian:** Ahmad/kolaborator menetapkan sebelum unggah (mis. butir wajib dijawab kecuali religiositas; perlakuan respons parsial) dan menuliskannya di dokumen terkunci, bukan hanya di kolom OSF. |
+| Analysis Plan — Missing data | §7 aturan missing data/respons parsial (amandemen 2026-12-11): prorata index ≥4/6 butir dan ≥2/3 per subskala, prorata IDAQ ≥12/15, tanpa imputasi primer, sensitivitas complete-case | Celah tertutup sebagai usulan terkunci sebelum unggah; konfirmasi kolaborator atas aturan ini masih masuk daftar sisa §5 butir 6. |
 | Analysis Plan — Exploratory analysis | §5, §7 religiositas eksploratori, hasil per bahasa, interaksi lengan × bahasa, subskala IDAQ | Semuanya dinyatakan eksploratori di muka. |
 | Other | §8 ancaman validitas; §9 pelaporan hasil ke repo; penundaan Design C (§7); catatan ketegangan desain kepala dokumen | Keterbatasan ditempel utuh, bukan disingkat menjadi tidak terlihat. |
 | Lampiran (files) | §10 materi terlampir | Lihat daftar dan status §3 paket ini. |
@@ -87,8 +87,8 @@ Mengikuti daftar sisa dokumen terkunci, ditambah celah pengisian yang ditemukan 
 3. Tiga uji keterbacaan per bahasa di luar sampel dan angka ambang eksklusi waktu (detik) per bahasa (Keputusan 8a).
 4. Naskah vignette final kelima lengan tiga bahasa sesudah tinjauan dan uji keterbacaan (Keputusan 13a).
 5. Izin tertulis IDAQ dan terjemahan ID/AR tertinjau ahli + back-translation; atau, bila izin tidak diperoleh, keputusan eksplisit mengunggah hanya dengan rujukan artikel asli sesuai §10 dokumen terkunci.
-6. Penetapan perlakuan missing data/respons parsial di dokumen terkunci (celah kolom Analysis Plan, §2 paket ini).
-7. Persetujuan Ahmad/kolaborator atas butir [USULAN BUTIR] instrumen, termasuk butir manipulation check komitmen tertulis yang memerlukan amandemen pra-registrasi bila dipakai; penyelarasan catatan kepala instrumen/vignette soal amandemen tiga bahasa.
+6. Konfirmasi kolaborator pendamping atas aturan missing data/respons parsial §7 dokumen terkunci (amandemen 2026-12-11); aturannya sudah dirumuskan dan terkunci sebelum unggah, perubahan hanya lewat amandemen bertanggal sebelum unggah.
+7. Persetujuan Ahmad/kolaborator atas butir [USULAN BUTIR] instrumen, termasuk butir manipulation check komitmen tertulis yang memerlukan amandemen pra-registrasi bila dipakai. (Penyelarasan catatan kepala instrumen/vignette soal amandemen tiga bahasa Opsi A, IDAQ 15 butir, dan keluarga Holm PR1–PR3 sudah dilakukan 2026-12-11.)
 8. Skrip analisis terkunci sejauh memungkinkan, atau pernyataan eksplisit ketiadaannya.
 
 ## 6. Checklist unggah langkah demi langkah
