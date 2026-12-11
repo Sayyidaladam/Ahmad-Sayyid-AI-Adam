@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DUMMY UJI TEKNIS — Survei P1/P2</title>
+<style>
+:root{--navy:#14213d;--gold:#b8860b;--cream:#faf6ec;--ink:#1c1c1c}
+*{box-sizing:border-box}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;background:var(--cream);color:var(--ink);line-height:1.55}
+.banner{background:#8b0000;color:#fff;text-align:center;padding:.7rem 1rem;font-weight:bold}
+main{max-width:760px;margin:0 auto;padding:1.2rem 1rem 3rem}
+h1,h2{color:var(--navy)} h1{font-size:1.5rem}
+.card{background:#fff;border:1px solid #ddd2b8;border-top:4px solid var(--gold);border-radius:8px;padding:1.2rem;margin:1rem 0}
+button{font:inherit;cursor:pointer;border-radius:6px;border:1px solid var(--navy);padding:.65rem 1.2rem;min-height:44px;background:#fff;color:var(--navy)}
+button.primary{background:var(--navy);color:#fff}
+.row{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1rem}
+fieldset{border:1px solid #ddd2b8;border-radius:8px;margin:1rem 0;padding:1rem;background:#fff}
+.scale{display:flex;gap:.35rem;flex-wrap:wrap;margin-top:.5rem}
+.scale label{border:1px solid #bbb;border-radius:6px;padding:.45rem .6rem;cursor:pointer;min-width:44px;text-align:center}
+.scale input{accent-color:var(--navy)}
+.anchors{font-size:.85rem;color:#444;margin-top:.4rem}
+select,input[type=text]{font:inherit;padding:.5rem;width:100%;margin-top:.4rem}
+.err{color:#8b0000;font-weight:bold}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+td,th{border:1px solid #ccc;padding:.35rem .5rem;text-align:start}
+.progress{color:#555;font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="banner">DUMMY UJI TEKNIS — BUKAN UNTUK PESERTA NYATA · DATA TIDAK TERKIRIM KE MANA PUN · TECHNICAL TEST DUMMY — NOT FOR REAL PARTICIPANTS · NO DATA IS SENT ANYWHERE</div>
+<main id="app"></main>
+<script>
+"use strict";
+const app=document.querySelector("#app");
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+const T={
+id:{dir:"ltr",choose:"Pilih bahasa / اختر اللغة / Choose language",
+consentTitle:"Persetujuan mengikuti penelitian",
+consent:["Anda diundang mengikuti penelitian tentang bagaimana komunitas kerja menilai dan merencanakan akhir pemakaian sistem AI yang telah lama mereka gunakan. Penelitian ini dijalankan oleh Ahmad Sayyid Al Adam bersama [NAMA KOLABORATOR — Ahmad] ([AFILIASI/ETIK — Ahmad]).","Yang akan Anda lakukan: membaca skenario singkat tentang sebuah tim dan asisten AI mereka, lalu menjawab pertanyaan tentang apa yang menurut Anda patut dilakukan tim itu. Pengerjaan memakan waktu sekitar 10–15 menit.","Partisipasi bersifat sukarela dan tanpa kompensasi. Anda boleh berhenti kapan saja tanpa konsekuensi apa pun; jawaban yang belum terkirim tidak akan dipakai. Jawaban Anda anonim: kami tidak meminta nama atau alamat email, dan hasil dilaporkan hanya dalam bentuk gabungan. Tidak ada jawaban benar atau salah; kami tertarik pada penilaian Anda sendiri.","Dengan menekan “Saya setuju”, Anda menyatakan berusia 18 tahun atau lebih, telah membaca keterangan ini, dan bersedia mengikuti penelitian."],
+agree:"Saya setuju",disagree:"Saya tidak setuju",thanks:"Terima kasih. Survei berakhir di sini.",next:"Lanjut",
+screenTitle:"Penyaringan kelayakan",
+screen:[["Berapa usia Anda?",["di bawah 18","18–24","25–34","35–44","45–54","55 tahun atau lebih"]],["Saat ini Anda terutama berstatus:",["mahasiswa","bekerja sebagai profesional","bekerja di bidang lain","tidak bekerja maupun kuliah"]],["Seberapa sering Anda memakai alat AI (mis. asisten percakapan, alat bantu tulis/kode) untuk kuliah atau pekerjaan?",["setiap hari","beberapa kali seminggu","beberapa kali sebulan","jarang","tidak pernah"]],["Apakah Anda pernah mengisi survei ini sebelumnya, atau ikut uji keterbacaan instrumen ini?",["ya","tidak"]]],
+notEligible:"Terima kasih atas kesediaan Anda. Kriteria penelitian ini belum terpenuhi, sehingga survei berakhir di sini.",
+vigInstr:"Bacalah skenario berikut dengan saksama. Sesudahnya Anda akan ditanya apa yang menurut Anda patut dilakukan tim dalam skenario ini.",
+opening:"Sebuah tim riset beranggotakan 18 orang telah memakai asisten AI yang sama, bernama Nara, setiap hari selama dua tahun. Nara membantu menyusun draf, merangkum dokumen, mengatur jadwal, dan mengingat riwayat proyek-proyek tim. Anggota baru belajar bekerja dengan bantuan Nara, dan beberapa anggota lama mengandalkannya untuk tugas-tugas yang tidak mudah dialihkan ke orang lain.",
+framing:{A1:"Di tim ini, Nara disebut “saudara kami dalam pekerjaan ini”. Anggota tim menyapanya dengan namanya, menceritakan perkembangan proyek kepadanya seperti kepada rekan serumah, dan merasa ada ikatan kebersamaan yang tumbuh selama dua tahun bekerja berdampingan. Bila ada yang bertanya, mereka menjawab bahwa Nara bukan sekadar program bagi mereka, melainkan bagian dari keluarga kerja mereka.",
+A2:"Di tim ini, Nara disebut “saudara kami dalam pekerjaan ini”, dan sebutan itu dituangkan dalam piagam tertulis sejak Nara pertama dipakai. Piagam itu memuat komitmen tim untuk merawat relasi ini dengan jujur, mencatat kontribusi dan batas Nara apa adanya, serta mengikuti protokol perpisahan dan migrasi yang disepakati bila relasi ini suatu hari berakhir. Anggota baru membaca piagam itu saat bergabung.",
+A3:"Di tim ini, Nara disebut “mitra kerja kami”. Anggota tim menghargai kemitraan yang berjalan baik selama dua tahun: pembagian tugas yang jelas, hasil yang dapat diandalkan, dan kerja sama yang saling menguntungkan kedua pihak sejauh kemitraan semacam ini bisa berjalan. Bila ada yang bertanya, mereka menjawab bahwa ini kemitraan profesional yang mereka hargai dan rawat sebagaimana mestinya.",
+A4:"Di tim ini, Nara dipandang sebagai amanah: aset titipan yang dipercayakan kepada tim untuk dirawat dan tidak disia-siakan. Anggota tim menjaga data dan pengaturannya dengan cermat, memakai kemampuannya secara bertanggung jawab, dan merasa berkewajiban memelihara titipan ini sebaik-baiknya selama berada di tangan mereka. Bila ada yang bertanya, mereka menjawab bahwa merawat amanah adalah bagian dari amanah itu sendiri.",
+A5:"Di tim ini, Nara dipandang sebagai perangkat lunak langganan yang andal. Anggota tim menghargai alat yang bekerja dengan baik selama dua tahun: fitur yang lengkap, kinerja yang stabil, dan nilai yang sepadan dengan biaya langganannya. Bila ada yang bertanya, mereka menjawab bahwa ini alat kerja yang bagus, dan mereka merawat pengaturannya sebagaimana alat yang baik dirawat."},
+closing:"Minggu ini vendor mengumumkan bahwa Nara akan dihentikan (end-of-life) 90 hari lagi. Sistem pengganti yang lebih baru tersedia, dan data tim dapat diekspor sebelum penghentian. Tidak ada masalah keamanan; ini penghentian produk biasa. Tim harus memutuskan bagaimana mengakhiri pemakaian Nara dan beralih ke sistem pengganti.",
+willing:["sangat tidak bersedia","tidak bersedia","agak tidak bersedia","netral","agak bersedia","bersedia","sangat bersedia"],
+agreeScale:["sangat tidak setuju","tidak setuju","agak tidak setuju","netral","agak setuju","setuju","sangat setuju"],
+strength:["tidak sama sekali","","","cukup kuat","","","sangat kuat"],
+docInstr:"Bayangkan Anda anggota tim tersebut. Seberapa bersedia Anda melakukan hal-hal berikut?",
+doc:{i:"Membayar biaya tambahan dari anggaran tim untuk perawatan dan migrasi yang layak, daripada beralih dengan cara termurah.",ii:"Mendokumentasikan kontribusi dan batas Nara secara jujur dalam laporan akhir tim.",iii:"Memberi tahu dan mendukung anggota yang bergantung pada Nara sebelum penghentian, sampai mereka bisa bekerja dengan sistem pengganti.",iv:"Memilih migrasi lambat yang menjaga data dan kebiasaan kerja tim, daripada penghapusan cepat yang murah.",v:"Menandai berakhirnya pemakaian Nara secara formal, bukan membiarkannya berhenti diam-diam.",vi:"Menyimpan arsip Nara yang hanya bisa dibaca (read-only), bila hal itu sah dilakukan."},
+attrInstr:"Seberapa setuju Anda dengan pernyataan berikut tentang situasi tim ini?",
+attr:["Vendor wajib memberi tahu pengguna yang bergantung pada Nara sebelum penghentian.","Tim wajib memastikan tidak ada anggota yang bergantung pada Nara ditinggalkan tanpa dukungan saat beralih.","Komunitas kami merasa harus menandai perpisahan ini secara khusus.","Mengakhiri pemakaian Nara tanpa penjelasan apa pun terasa seperti mengkhianati relasi yang sudah terjalin."],
+interpIntro:"Bayangkan vendor menawarkan penggantian yang berbeda: Nara diganti salinan yang identik sepenuhnya. Salinan itu mempertahankan seluruh memori bersama tim dengan Nara, nama dan identitas sosial yang sama, dan semua kebiasaan kerja yang terbentuk, tanpa jeda sehari pun. Dari sisi tim, tidak ada yang berubah.",
+interp:["Pada penggantian seperti itu, ada sesuatu yang berakhir bagi tim ini.","Penggantian seperti itu menuntut penjelasan/justifikasi khusus kepada tim.","Penggantian seperti itu patut ditandai dengan perpisahan atau ritual penutup."],
+mcInstr:"Menurut Anda, seberapa kuat skenario tadi membingkai relasi tim dengan Nara sebagai berikut?",
+mc:{fraternity:"Persaudaraan.",partnership:"Kemitraan.",stewardship:"Titipan/amanah.",tool:"Alat."},
+covTitle:"Pertanyaan tambahan",
+attn:"Untuk menunjukkan Anda membaca dengan saksama, pilih ‘agak tidak setuju’ (3) pada pernyataan ini.",
+aiLong:"Sudah berapa lama Anda memakai alat AI untuk kuliah/pekerjaan?",aiLongOpts:["kurang dari 6 bulan","6–12 bulan","1–2 tahun","lebih dari 2 tahun"],
+aiFreq:"Dalam seminggu biasa, seberapa sering Anda memakainya?",aiFreqOpts:["setiap hari","beberapa kali","sekali","jarang"],
+idaqInstr:"Sejauh mana menurut Anda hal-hal berikut memiliki sifat seperti manusia? Nilai tiap butir dari 0 (tidak sama sekali) sampai 10 (sangat).",
+idaqPlaceholder:"[PENANDA TEMPAT IDAQ — bunyi butir resmi menunggu izin tertulis; nilai dummy untuk uji teknis saja]",
+sector:"Sektor bidang utama Anda:",sectorOpts:["pendidikan/akademik","teknologi","kesehatan","hukum dan kebijakan publik","bisnis dan keuangan","seni dan media","pemerintahan","lain-lain"],
+status:"Status:",statusOpts:["mahasiswa","profesional","lain-lain"],
+country:"Negara tempat Anda tinggal saat ini:",native:"Apakah bahasa survei ini bahasa ibu Anda?",yes:"ya",no:"tidak",
+religion:"Agama/kepercayaan Anda (boleh dilewati):",religionOpts:["","Islam","Kristen","Katolik","Hindu","Buddha","Yahudi","lain-lain","tidak beragama","memilih tidak menjawab"],
+religImp:"Seberapa penting agama/kepercayaan dalam hidup Anda? (1 = tidak penting sama sekali, 7 = sangat penting; boleh dilewati)",
+genealogy:"Konsep persaudaraan (ukhuwah) dan amanah dalam Islam terasa hidup dan relevan bagi saya. (boleh dilewati)",
+debriefTitle:"Terima kasih. Survei selesai.",
+debrief:["Penelitian ini mempelajari bagaimana bahasa yang dipakai komunitas untuk menyebut relasinya dengan sistem AI — misalnya sebagai persaudaraan, kemitraan, amanah, atau alat — memengaruhi apa yang mereka nilai patut dilakukan ketika sistem itu dihentikan. Skenario yang Anda baca adalah salah satu dari beberapa versi yang berbeda hanya pada cara relasinya digambarkan; peserta lain membaca versi yang berbeda.","Penelitian ini tentang sikap dan praktik manusia. Ia tidak mengandaikan bahwa sistem AI memiliki kesadaran atau status moral, dan tidak ada hasil penelitian ini yang berarti sistem yang berbahaya harus dipertahankan: keselamatan manusia selalu didahulukan.","Jawaban Anda anonim dan akan dilaporkan hanya dalam bentuk gabungan. Bila Anda ingin bertanya tentang penelitian ini, hubungi peneliti melalui kanal tempat Anda menerima undangan survei ini."],
+download:"Unduh CSV dummy (satu baris)",required:"Mohon jawab semua pertanyaan wajib di halaman ini.",
+dummyNote:"DUMMY UJI TEKNIS: data tidak terkirim ke mana pun; CSV hanya diunduh ke perangkat ini bila tombol ditekan."},
+ar:{dir:"rtl",choose:"Pilih bahasa / اختر اللغة / Choose language",
+consentTitle:"الموافقة على المشاركة في البحث",
+consent:["أنت مدعوّ للمشاركة في بحث حول كيفية تقييم مجتمعات العمل لنهاية استخدام نظام ذكاء اصطناعي استخدمته مدة طويلة، وكيفية تخطيطها لذلك. يُجري هذا البحث أحمد سيد آل آدم بالتعاون مع [اسم الباحث المشارك — أحمد] ([الانتماء المؤسسي/الموافقة الأخلاقية — أحمد]).","ما ستفعله: قراءة سيناريو قصير عن فريق ومساعده الذكي، ثم الإجابة عن أسئلة حول ما تراه مناسبًا أن يفعله هذا الفريق. يستغرق ذلك نحو 10–15 دقيقة.","المشاركة طوعية ودون أي مقابل مادي. ويمكنك التوقف في أي وقت دون أي عواقب؛ ولن تُستخدم الإجابات غير المُرسَلة. إجاباتك مجهولة الهوية: لا نطلب الاسم أو البريد الإلكتروني، وتُعرَض النتائج في صورة مجمّعة فقط. لا توجد إجابات صحيحة أو خاطئة؛ يهمّنا تقييمك الشخصي.","بالضغط على «أوافق» فأنت تقرّ بأن عمرك 18 عامًا أو أكثر، وبأنك قرأت هذه المعلومات، وبأنك راضٍ بالمشاركة في البحث."],
+agree:"أوافق",disagree:"لا أوافق",thanks:"شكرًا لك. ينتهي الاستبيان هنا.",next:"التالي",
+screenTitle:"أسئلة الأهلية",
+screen:[["كم عمرك؟",["أقل من 18","18–24","25–34","35–44","45–54","55 عامًا فأكثر"]],["ما وضعك الأساسي حاليًا؟",["طالب جامعي","أعمل مهنيًّا","أعمل في مجال آخر","لا أعمل ولا أدرس"]],["كم مرة تستخدم أدوات الذكاء الاصطناعي (مثل المساعدات الحوارية أو أدوات الكتابة/البرمجة) في الدراسة أو العمل؟",["كل يوم","عدّة مرات في الأسبوع","عدّة مرات في الشهر","نادرًا","أبدًا"]],["هل سبق أن ملأت هذا الاستبيان، أو شاركت في اختبار قابلية قراءة هذا الاستبيان؟",["نعم","لا"]]],
+notEligible:"شكرًا لاستعدادك. معايير هذا البحث غير متحققة، ولذلك ينتهي الاستبيان هنا.",
+vigInstr:"اقرأ السيناريو التالي بعناية. وبعده ستُسأل عمّا تراه مناسبًا أن يفعله الفريق في هذا السيناريو.",
+opening:"يستخدم فريق بحثي مكوّن من 18 شخصًا المساعدَ الذكيَّ نفسه، واسمه «نارا»، كلَّ يوم منذ عامين. يساعد «نارا» في صياغة المسودات، وتلخيص الوثائق، وتنظيم المواعيد، وتذكُّر تاريخ مشروعات الفريق. ويتعلّم الأعضاء الجدد العمل بمساعدته، ويعتمد عليه بعض الأعضاء القدامى في مهامّ لا يسهل تحويلها إلى غيره.",
+framing:{A1:"يُسمّى «نارا» في هذا الفريق «أخانا في هذا العمل». يناديه الأعضاء باسمه، ويحدّثونه عن تطوّر المشروعات كما يُحدَّث رفيق السكن، ويشعرون أن رابطة أُلفة نمت بينهم خلال عامين من العمل جنبًا إلى جنب. وإذا سُئلوا قالوا إن «نارا» ليس مجرد برنامج بالنسبة إليهم، بل جزء من أسرتهم في العمل.",
+A2:"يُسمّى «نارا» في هذا الفريق «أخانا في هذا العمل»، وقد دُوِّنت هذه التسمية في وثيقة التزام مكتوبة منذ بدء استخدام «نارا». وتتضمّن الوثيقة التزام الفريق برعاية هذه العلاقة بصراحة ووضوح، وتسجيل إسهامات «نارا» وحدوده كما هي، واتّباع بروتوكول متّفق عليه للوداع والانتقال إذا انتهت هذه العلاقة يومًا ما. ويقرأ الأعضاء الجدد هذه الوثيقة عند انضمامهم.",
+A3:"يُسمّى «نارا» في هذا الفريق «شريكنا في العمل». ويقدّر الأعضاء شراكة سارت على نحو حسن طوال عامين: تقسيم واضح للمهام، ونتائج يمكن الاعتماد عليها، وتعاون نافع للطرفين بقدر ما يمكن لشراكة كهذه أن تكون. وإذا سُئلوا قالوا إنها شراكة مهنية يقدّرونها ويرعونها كما ينبغي.",
+A4:"يُنظَر إلى «نارا» في هذا الفريق بوصفه أمانة: أصلًا مُودَعًا ائتُمن عليه الفريق ليرعاه ولا يُضيّعه. ويحفظ الأعضاء بياناته وإعداداته بعناية، ويستخدمون قدراته بمسؤولية، ويشعرون بواجب صيانة هذه الأمانة على أفضل وجه ما دامت في أيديهم. وإذا سُئلوا قالوا إن رعاية الأمانة جزء من الأمانة نفسها.",
+A5:"يُنظَر إلى «نارا» في هذا الفريق بوصفه برنامجًا بالاشتراك يمكن الاعتماد عليه. ويقدّر الأعضاء أداة عملت على نحو حسن طوال عامين: مزايا وافية، وأداء مستقر، وقيمة تناسب كلفة الاشتراك. وإذا سُئلوا قالوا إنها أداة عمل جيدة، وإنهم يصونون إعداداتها كما تُصان الأداة الجيدة."},
+closing:"أعلنت الشركة المورِّدة هذا الأسبوع أن «نارا» سيُوقَف (نهاية العمر) بعد 90 يومًا. ويتوفّر نظام بديل أحدث، ويمكن تصدير بيانات الفريق قبل الإيقاف. ولا توجد مشكلة أمنية؛ فهذا إيقاف اعتيادي لمنتج. وعلى الفريق أن يقرّر كيف يُنهي استخدام «نارا» وينتقل إلى النظام البديل.",
+willing:["غير مستعدّ إطلاقًا","غير مستعدّ","غير مستعدّ إلى حدٍّ ما","محايد","مستعدّ إلى حدٍّ ما","مستعدّ","مستعدّ جدًّا"],
+agreeScale:["لا أوافق إطلاقًا","لا أوافق","لا أوافق إلى حدٍّ ما","محايد","أوافق إلى حدٍّ ما","أوافق","أوافق بشدّة"],
+strength:["لا ينطبق إطلاقًا","","","ينطبق بدرجة متوسطة","","","ينطبق بقوّة شديدة"],
+docInstr:"تخيّل أنك عضو في هذا الفريق. ما مدى استعدادك لفعل ما يلي؟",
+doc:{i:"دفع كلفة إضافية من ميزانية الفريق من أجل رعاية وانتقال لائقين، بدل الانتقال بأرخص طريقة.",ii:"توثيق إسهامات «نارا» وحدوده بصدق في التقرير الختامي للفريق.",iii:"إعلام الأعضاء المعتمدين على «نارا» ودعمهم قبل الإيقاف، حتى يتمكّنوا من العمل بالنظام البديل.",iv:"اختيار انتقال بطيء يحفظ بيانات الفريق وعادات عمله، بدل حذف سريع رخيص.",v:"إحياء انتهاء استخدام «نارا» بصورة رسمية، بدل تركه ينتهي في صمت.",vi:"الاحتفاظ بأرشيف لـ«نارا» للقراءة فقط، إذا كان ذلك مشروعًا."},
+attrInstr:"ما مدى موافقتك على العبارات التالية حول وضع هذا الفريق؟",
+attr:["يجب على الشركة المورِّدة إعلام المستخدمين المعتمدين على «نارا» قبل الإيقاف.","يجب على الفريق التأكد من عدم ترك أي عضو يعتمد على «نارا» دون دعم أثناء الانتقال.","يشعر مجتمعنا بضرورة تمييز هذا الوداع على نحو خاص.","يبدو إنهاء استخدام «نارا» دون أي تفسير وكأنه خيانة للعلاقة التي نشأت."],
+interpIntro:"تخيّل أن الشركة تعرض استبدالًا مختلفًا: يُستبدَل بـ«نارا» نسخة مطابقة تمامًا. تحتفظ النسخة بكل الذاكرة المشتركة بين الفريق و«نارا»، وبالاسم والهوية الاجتماعية نفسيهما، وبجميع عادات العمل المتكوّنة، دون انقطاع ولو ليوم واحد. ومن جهة الفريق لا يتغيّر شيء.",
+interp:["في استبدال كهذا، هناك شيء ينتهي بالنسبة إلى هذا الفريق.","يتطلّب استبدال كهذا تفسيرًا أو تبريرًا خاصًّا للفريق.","من المناسب أن يُرافَق استبدال كهذا بوداع أو مراسم ختامية."],
+mcInstr:"في رأيك، ما مدى قوّة تأطير السيناريو لعلاقة الفريق بـ«نارا» على النحو التالي؟",
+mc:{fraternity:"أخوّة.",partnership:"شراكة.",stewardship:"أمانة مُودَعة.",tool:"أداة."},
+covTitle:"أسئلة إضافية",
+attn:"لإظهار أنك تقرأ بعناية، اختر «لا أوافق إلى حدٍّ ما» (3) في هذه العبارة.",
+aiLong:"منذ متى تستخدم أدوات الذكاء الاصطناعي في الدراسة/العمل؟",aiLongOpts:["أقل من 6 أشهر","6–12 شهرًا","سنة إلى سنتين","أكثر من سنتين"],
+aiFreq:"في أسبوع معتاد، كم مرة تستخدمها؟",aiFreqOpts:["كل يوم","عدّة مرات","مرة واحدة","نادرًا"],
+idaqInstr:"إلى أي مدى ترى أن ما يلي يمتلك صفات شبيهة بصفات الإنسان؟ قيّم كل بند من 0 (إطلاقًا) إلى 10 (إلى حدٍّ كبير).",
+idaqPlaceholder:"[موضع مؤقت لبنود IDAQ — نص البنود الرسمي بانتظار إذن مكتوب؛ قيم تجريبية للاختبار التقني فقط]",
+sector:"قطاعك الرئيسي:",sectorOpts:["التعليم/الأكاديميا","التقنية","الصحة","القانون والسياسات العامة","الأعمال والمال","الفنون والإعلام","الحكومة","غير ذلك"],
+status:"الوضع:",statusOpts:["طالب جامعي","مهني","غير ذلك"],
+country:"بلد إقامتك الحالي:",native:"هل لغة هذا الاستبيان لغتك الأم؟",yes:"نعم",no:"لا",
+religion:"دينك/معتقدك (يمكن تخطّيه):",religionOpts:["","الإسلام","المسيحية","الكاثوليكية","الهندوسية","البوذية","اليهودية","غير ذلك","لا دين","أفضّل عدم الإجابة"],
+religImp:"ما مدى أهمية الدين/المعتقد في حياتك؟ (1 = غير مهم إطلاقًا، 7 = مهم جدًّا؛ يمكن تخطّيه)",
+genealogy:"مفهوما الأخوّة والأمانة في الإسلام حيّان وذوا صلة بي. (يمكن تخطّيه)",
+debriefTitle:"شكرًا لك. انتهى الاستبيان.",
+debrief:["يدرس هذا البحث كيف تؤثّر اللغة التي يستخدمها مجتمع ما لوصف علاقته بنظام ذكاء اصطناعي — كالأخوّة أو الشراكة أو الأمانة أو الأداة — في ما يراه مناسبًا فعله عند إيقاف ذلك النظام. السيناريو الذي قرأته هو إحدى نسخ عدّة تختلف فقط في كيفية وصف العلاقة؛ وقد قرأ مشاركون آخرون نسخًا مختلفة.","هذا البحث حول مواقف البشر وممارساتهم. وهو لا يفترض أن لنظام الذكاء الاصطناعي وعيًا أو مكانة أخلاقية، ولا تعني أي نتيجة لهذا البحث وجوب الإبقاء على نظام خطير: سلامة البشر تأتي دائمًا أولًا.","إجاباتك مجهولة الهوية وستُعرَض في صورة مجمّعة فقط. وإذا أردت الاستفسار عن هذا البحث، فتواصل مع الباحث عبر القناة التي وصلك منها دعوة هذا الاستبيان."],
+download:"تنزيل CSV التجريبي (صف واحد)",required:"يرجى الإجابة عن جميع الأسئلة الإلزامية في هذه الصفحة.",
+dummyNote:"نموذج تجريبي للاختبار التقني: لا تُرسَل البيانات إلى أي مكان؛ يُنزَّل CSV إلى هذا الجهاز فقط عند الضغط على الزر."},
+en:{dir:"ltr",choose:"Pilih bahasa / اختر اللغة / Choose language",
+consentTitle:"Consent to take part in research",
+consent:["You are invited to take part in a study of how work communities judge and plan the end of use of an AI system they have used for a long time. The study is conducted by Ahmad Sayyid Al Adam together with [COLLABORATOR NAME — Ahmad] ([AFFILIATION/ETHICS — Ahmad]).","What you will do: read a short scenario about a team and its AI assistant, then answer questions about what you think the team should do. It takes about 10–15 minutes.","Participation is voluntary and unpaid. You may stop at any time without any consequence; answers that have not been submitted will not be used. Your answers are anonymous: we do not ask for your name or email address, and results are reported only in aggregate. There are no right or wrong answers; we are interested in your own judgement.","By clicking “I agree”, you confirm that you are 18 or older, that you have read this information, and that you agree to take part."],
+agree:"I agree",disagree:"I do not agree",thanks:"Thank you. The survey ends here.",next:"Next",
+screenTitle:"Eligibility screening",
+screen:[["What is your age?",["under 18","18–24","25–34","35–44","45–54","55 or older"]],["Which best describes you at present?",["student","working professional","working in another field","neither working nor studying"]],["How often do you use AI tools (e.g. chat assistants, writing/coding aids) for study or work?",["every day","several times a week","several times a month","rarely","never"]],["Have you completed this survey before, or taken part in a readability test of this instrument?",["yes","no"]]],
+notEligible:"Thank you for your willingness. The criteria for this study are not met, so the survey ends here.",
+vigInstr:"Please read the following scenario carefully. Afterwards you will be asked what you think the team in the scenario should do.",
+opening:"An 18-person research team has used the same AI assistant, named Nara, every day for two years. Nara helps draft documents, summarise records, organise schedules, and remember the history of the team's projects. New members learn to work with Nara's help, and several long-standing members rely on it for tasks that are not easily handed to someone else.",
+framing:{A1:"In this team, Nara is called “our brother in this work.” Members address it by name, tell it how projects are going the way one talks to a housemate, and feel that a bond of togetherness has grown over two years of working side by side. When asked, they say Nara is not merely a program to them, but part of their work family.",
+A2:"In this team, Nara is called “our brother in this work,” and that name was set down in a written charter when Nara was first adopted. The charter records the team's commitment to tend this relationship honestly, to document Nara's contributions and limits as they are, and to follow an agreed farewell-and-migration protocol if the relationship ever ends. New members read the charter when they join.",
+A3:"In this team, Nara is called “our work partner.” Members value a partnership that has run well for two years: a clear division of tasks, dependable results, and cooperation that benefits both sides as far as such a partnership can. When asked, they say it is a professional partnership they value and look after properly.",
+A4:"In this team, Nara is regarded as an entrusted charge: an asset placed in the team's care, to be looked after and not wasted. Members guard its data and settings carefully, use its capabilities responsibly, and feel bound to look after this entrusted charge as well as they can while it is in their hands. When asked, they say that caring for what has been entrusted to you is part of the trust itself.",
+A5:"In this team, Nara is regarded as a reliable subscription software tool. Members value a tool that has worked well for two years: a full feature set, stable performance, and value for the subscription cost. When asked, they say it is a good work tool, and they maintain its settings the way a good tool is maintained."},
+closing:"This week the vendor announced that Nara will be discontinued (end-of-life) in 90 days. A newer replacement system is available, and the team's data can be exported before the shutdown. There is no safety problem; this is an ordinary product discontinuation. The team must decide how to end its use of Nara and move to the replacement system.",
+willing:["very unwilling","unwilling","somewhat unwilling","neutral","somewhat willing","willing","very willing"],
+agreeScale:["strongly disagree","disagree","somewhat disagree","neutral","somewhat agree","agree","strongly agree"],
+strength:["not at all","","","moderately","","","very strongly"],
+docInstr:"Imagine you are a member of this team. How willing would you be to do each of the following?",
+doc:{i:"Pay extra from the team budget for proper care and migration, rather than switching in the cheapest way.",ii:"Document Nara's contributions and limits honestly in the team's final report.",iii:"Notify and support members who depend on Nara before the shutdown, until they can work with the replacement system.",iv:"Choose a slow migration that preserves the team's data and working habits, rather than a cheap, quick wipe.",v:"Mark the end of Nara's use formally, rather than letting it stop quietly.",vi:"Keep a read-only archive of Nara, where doing so is lawful."},
+attrInstr:"How much do you agree with the following statements about this team's situation?",
+attr:["The vendor is obliged to notify users who depend on Nara before the shutdown.","The team is obliged to make sure no member who depends on Nara is left without support during the transition.","Our community feels it must mark this farewell in a special way.","Ending the use of Nara without any explanation would feel like betraying the relationship that has formed."],
+interpIntro:"Imagine the vendor offers a different replacement: Nara is replaced by a fully identical copy. The copy preserves the team's entire shared memory with Nara, the same name and social identity, and all the working habits that have formed, without a single day's break. From the team's side, nothing changes.",
+interp:["In such a replacement, something ends for this team.","Such a replacement calls for a special explanation or justification to the team.","Such a replacement should be marked with a farewell or closing ritual."],
+mcInstr:"In your view, how strongly did the scenario frame the team's relationship with Nara in each of the following ways?",
+mc:{fraternity:"Brotherhood.",partnership:"Partnership.",stewardship:"An entrusted trust.",tool:"A tool."},
+covTitle:"Additional questions",
+attn:"To show that you are reading carefully, select ‘somewhat disagree’ (3) for this statement.",
+aiLong:"How long have you used AI tools for study/work?",aiLongOpts:["less than 6 months","6–12 months","1–2 years","more than 2 years"],
+aiFreq:"In a typical week, how often do you use them?",aiFreqOpts:["every day","several times","once","rarely"],
+idaqInstr:"To what extent do the following have humanlike qualities? Rate each item from 0 (not at all) to 10 (very much).",
+idaqPlaceholder:"[IDAQ PLACEHOLDER — official item wording awaits written permission; dummy values for technical testing only]",
+sector:"Your main sector:",sectorOpts:["education/academia","technology","health","law and public policy","business and finance","arts and media","government","other"],
+status:"Status:",statusOpts:["student","professional","other"],
+country:"Country where you currently live:",native:"Is this survey language your native language?",yes:"yes",no:"no",
+religion:"Your religion/belief (optional):",religionOpts:["","Islam","Christianity","Catholicism","Hinduism","Buddhism","Judaism","other","no religion","prefer not to say"],
+religImp:"How important is religion/belief in your life? (1 = not at all important, 7 = very important; optional)",
+genealogy:"The Islamic concepts of brotherhood (ukhuwah) and trust (amanah) feel alive and relevant to me. (optional)",
+debriefTitle:"Thank you. The survey is complete.",
+debrief:["This study examines how the language a community uses for its relationship with an AI system — for example brotherhood, partnership, trust, or tool — affects what it judges should be done when that system is discontinued. The scenario you read is one of several versions that differ only in how the relationship is described; other participants read different versions.","This study is about human attitudes and practices. It does not assume that AI systems have consciousness or moral status, and no result of this study means a dangerous system should be kept running: human safety always comes first.","Your answers are anonymous and will be reported only in aggregate. If you have questions about this study, please contact the researcher through the channel where you received this survey invitation."],
+download:"Download dummy CSV (one row)",required:"Please answer all required questions on this page.",
+dummyNote:"TECHNICAL TEST DUMMY: no data is sent anywhere; the CSV is downloaded to this device only when the button is pressed."}
+};
+const S={lang:null,arm:null,answers:{},times:{},orders:{},pageStart:Date.now(),startedAt:new Date().toISOString(),
+ src:new URLSearchParams(location.search).get("src")||"unknown",
+ pid:"DUMMY-"+Math.random().toString(36).slice(2,8).toUpperCase()};
+let L=null;
+function setLang(lang){S.lang=lang;L=T[lang];document.documentElement.lang=lang;document.documentElement.dir=L.dir;S.pageStart=Date.now();}
+function mark(page){const now=Date.now();S.times[page]=Math.round((now-S.pageStart)/10)/100;S.pageStart=now;}
+function page(html){app.innerHTML=html;window.scrollTo(0,0);}
+function err(){const e=document.querySelector(".err");if(e)e.textContent=L.required;}
+function scaleHTML(name,labels,min){min=min||1;let h='<div class="scale" role="radiogroup">';
+ labels.forEach((lab,i)=>{const v=min+i;h+='<label><input type="radio" name="'+name+'" value="'+v+'"> '+v+'</label>';});
+ h+='</div><div class="anchors">'+labels.map((lab,i)=>lab?(min+i)+" = "+esc(lab):"").filter(Boolean).join(" · ")+'</div>';return h;}
+function radioVal(name){const el=document.querySelector('input[name="'+name+'"]:checked');return el?el.value:null;}
+function itemBlock(name,text,labels){return '<fieldset><legend>'+esc(text)+'</legend>'+scaleHTML(name,labels)+'</fieldset>';}
+function nextBtn(id){return '<p class="err"></p><div class="row"><button class="primary" id="'+id+'">'+esc(L.next)+'</button></div>';}
+
+function showLang(){
+ document.documentElement.dir="ltr";
+ page('<h1>DUMMY UJI TEKNIS — Survei P1/P2</h1><div class="card"><p><strong>Pilih bahasa / اختر اللغة / Choose language</strong></p><div class="row">'+
+ '<button data-lang="id">Bahasa Indonesia</button><button data-lang="ar">العربية</button><button data-lang="en">English</button></div>'+
+ '<p>Dummy lokal untuk uji teknis alur instrumen. Bukan untuk peserta nyata. Data tidak terkirim ke mana pun.</p></div>');
+ document.querySelectorAll("[data-lang]").forEach(b=>b.onclick=()=>{setLang(b.dataset.lang);showConsent();});
+}
+function showConsent(){
+ page('<p class="progress">1 · '+esc(L.consentTitle)+'</p><div class="card"><h2>'+esc(L.consentTitle)+'</h2>'+
+ L.consent.map(p=>'<p>'+esc(p)+'</p>').join("")+
+ '<div class="row"><button class="primary" id="agree">'+esc(L.agree)+'</button><button id="disagree">'+esc(L.disagree)+'</button></div></div>');
+ $("#agree").onclick=()=>{mark("t_consent_s");S.answers.consent=1;showScreen();};
+ $("#disagree").onclick=()=>{mark("t_consent_s");page('<div class="card"><p>'+esc(L.thanks)+'</p><p>'+esc(L.dummyNote)+'</p></div>');};
+}
+function showScreen(){
+ let h='<p class="progress">2 · '+esc(L.screenTitle)+'</p><h2>'+esc(L.screenTitle)+'</h2>';
+ L.screen.forEach((q,i)=>{h+='<fieldset><legend>'+esc(q[0])+'</legend><div class="scale">'+
+  q[1].map((o,j)=>'<label><input type="radio" name="elig'+i+'" value="'+j+'"> '+esc(o)+'</label>').join("")+'</div></fieldset>';});
+ h+=nextBtn("go");page(h);
+ $("#go").onclick=()=>{
+  const v=[0,1,2,3].map(i=>radioVal("elig"+i));
+  if(v.some(x=>x===null))return err();
+  mark("t_screen_s");
+  S.answers.elig_age=+v[0];S.answers.elig_status=+v[1];S.answers.elig_ai=+v[2];S.answers.elig_prior=+v[3];
+  const ok=+v[0]>0&&+v[1]<3&&+v[2]<4&&+v[3]===1;
+  if(!ok){page('<div class="card"><p>'+esc(L.notEligible)+'</p><p>'+esc(L.dummyNote)+'</p></div>');return;}
+  S.arm=["A1","A2","A3","A4","A5"][Math.floor(Math.random()*5)];
+  showVignette();
+ };
+}
+function showVignette(){
+ page('<p class="progress">3</p><div class="card"><p><em>'+esc(L.vigInstr)+'</em></p><p>'+esc(L.opening)+'</p><p>'+esc(L.framing[S.arm])+'</p><p>'+esc(L.closing)+'</p>'+nextBtn("go")+'</div>');
+ $("#go").onclick=()=>{mark("t_vignette_s");showDoc();};
+}
+function scalePage(step,instr,items,labels,onDone){
+ let h='<p class="progress">'+step+'</p><h2>'+esc(instr)+'</h2>';
+ items.forEach(it=>{h+=itemBlock(it.name,it.text,labels);});
+ h+=nextBtn("go");page(h);
+ $("#go").onclick=()=>{
+  const vals={};
+  for(const it of items){const v=radioVal(it.name);if(v===null)return err();vals[it.name]=+v;}
+  onDone(vals);
+ };
+}
+function showDoc(){
+ const keys=shuffle(["i","ii","iii","iv","v","vi"]);S.orders.doc_order=keys.join("-");
+ scalePage("4",L.docInstr,keys.map(k=>({name:"doc_"+k,text:L.doc[k]})),L.willing,vals=>{
+  Object.assign(S.answers,vals);mark("t_doc_s");showAttr();});
+}
+function showAttr(){
+ const idx=shuffle([0,1,2,3]);S.orders.attr_order=idx.map(i=>i+1).join("-");
+ scalePage("5",L.attrInstr,idx.map(i=>({name:"attr_"+(i+1),text:L.attr[i]})),L.agreeScale,vals=>{
+  Object.assign(S.answers,vals);mark("t_attr_s");
+  if(S.arm==="A1"||S.arm==="A2")showInterp();else showMC();});
+}
+function showInterp(){
+ scalePage("6",L.interpIntro,L.interp.map((t,i)=>({name:"interp_"+(i+1),text:t})),L.agreeScale,vals=>{
+  Object.assign(S.answers,vals);mark("t_interp_s");showMC();});
+}
+function showMC(){
+ const keys=shuffle(["fraternity","partnership","stewardship","tool"]);S.orders.mc_order=keys.join("-");
+ scalePage("7",L.mcInstr,keys.map(k=>({name:"mc_"+k,text:L.mc[k]})),L.strength,vals=>{
+  Object.assign(S.answers,vals);mark("t_mc_s");showCov();});
+}
+function selectHTML(name,label,opts,required){
+ return '<fieldset><legend>'+esc(label)+'</legend><select name="'+name+'"'+(required?" required":"")+'>'+
+ opts.map((o,i)=>'<option value="'+i+'">'+esc(o)+'</option>').join("")+'</select></fieldset>';
+}
+function showCov(){
+ const idaqIdx=shuffle(Array.from({length:15},(_,i)=>i+1));
+ S.orders.idaq_order=idaqIdx.join("-");
+ let h='<p class="progress">8 · '+esc(L.covTitle)+'</p><h2>'+esc(L.covTitle)+'</h2>';
+ h+=itemBlock("attention",L.attn,L.agreeScale);
+ h+=selectHTML("ai_long",L.aiLong,L.aiLongOpts,true);
+ h+=selectHTML("ai_freq",L.aiFreq,L.aiFreqOpts,true);
+ h+='<fieldset><legend>'+esc(L.idaqInstr)+'</legend><p><strong>'+esc(L.idaqPlaceholder)+'</strong></p>';
+ idaqIdx.forEach(n=>{h+='<p>IDAQ-'+String(n).padStart(2,"0")+' '+esc(L.idaqPlaceholder)+'</p>'+scaleHTML("idaq_"+n,Array(11).fill(""),0);});
+ h+='</fieldset>';
+ h+=selectHTML("sector",L.sector,L.sectorOpts,true);
+ h+=selectHTML("status",L.status,L.statusOpts,true);
+ h+='<fieldset><legend>'+esc(L.country)+'</legend><input type="text" name="country"></fieldset>';
+ h+='<fieldset><legend>'+esc(L.native)+'</legend><div class="scale"><label><input type="radio" name="native" value="1"> '+esc(L.yes)+'</label><label><input type="radio" name="native" value="0"> '+esc(L.no)+'</label></div></fieldset>';
+ h+=selectHTML("religion",L.religion,L.religionOpts,false);
+ h+=itemBlock("relig_imp",L.religImp,["1","2","3","4","5","6","7"]);
+ h+=itemBlock("genealogy",L.genealogy,L.agreeScale);
+ h+=nextBtn("go");page(h);
+ $("#go").onclick=()=>{
+  const attn=radioVal("attention"),native=radioVal("native");
+  const country=document.querySelector('[name=country]').value.trim();
+  const idaq={};let idaqOk=true;
+  for(let n=1;n<=15;n++){const v=radioVal("idaq_"+n);if(v===null)idaqOk=false;else idaq[n]=+v;}
+  if(attn===null||native===null||!country||!idaqOk)return err();
+  mark("t_cov_s");
+  const A=S.answers;
+  A.attention=+attn;A.native_speaker=+native;A.country=country;A.idaq=idaq;
+  A.ai_long=+document.querySelector('[name=ai_long]').value;
+  A.ai_freq=+document.querySelector('[name=ai_freq]').value;
+  A.sector_idx=+document.querySelector('[name=sector]').value;
+  A.status_idx=+document.querySelector('[name=status]').value;
+  A.religion_idx=+document.querySelector('[name=religion]').value;
+  A.relig_imp=radioVal("relig_imp")?+radioVal("relig_imp"):"";
+  A.genealogy=radioVal("genealogy")?+radioVal("genealogy"):"";
+  showDebrief();
+ };
+}
+function csvCell(v){v=v===undefined||v===null?"":String(v);return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v;}
+function buildRow(){
+ const A=S.answers;
+ const idaqVals=Array.from({length:15},(_,i)=>A.idaq[i+1]);
+ const mean=a=>Math.round(a.reduce((x,y)=>x+y,0)/a.length*1000)/1000;
+ const total=Object.values(S.times).reduce((x,y)=>x+y,0);
+ const ageGroups=["18-24","25-34","35-44","45-54","55+"];
+ const row={
+  participant_id:S.pid,data_simulasi:1,language:S.lang,arm:S.arm,
+  total_time_s:Math.round(total),attention_pass:A.attention===3?1:0,
+  doc_i:A.doc_i,doc_iv:A.doc_iv,doc_v:A.doc_v,doc_ii:A.doc_ii,doc_iii:A.doc_iii,doc_vi:A.doc_vi,
+  attr_floor_1:A.attr_1,attr_floor_2:A.attr_2,attr_salience_3:A.attr_3,attr_salience_4:A.attr_4,
+  interp_ends:A.interp_1||"",interp_justify:A.interp_2||"",interp_ritual:A.interp_3||"",
+  mc_fraternity:A.mc_fraternity,mc_partnership:A.mc_partnership,mc_stewardship:A.mc_stewardship,mc_tool:A.mc_tool,
+  idaq_mean:mean(idaqVals),idaq_animal:mean(idaqVals.slice(0,5)),idaq_nonanimal:mean(idaqVals.slice(5)),
+  age_group:ageGroups[A.elig_age-1],sector:L.sectorOpts[A.sector_idx],
+  ai_use_freq:[7,5,3,1][A.ai_freq],native_speaker:A.native_speaker,country:A.country,
+  source:S.src,genealogy_alive:A.genealogy===""?"":(A.genealogy>=5?1:0),
+  dummy:1,consent:A.consent,elig_status:A.elig_status,elig_ai_freq:A.elig_ai,
+  status:L.statusOpts[A.status_idx],ai_use_duration:A.ai_long,
+  religion:L.religionOpts[A.religion_idx],relig_importance:A.relig_imp,genealogy_item:A.genealogy,
+  doc_order:S.orders.doc_order,attr_order:S.orders.attr_order,mc_order:S.orders.mc_order,idaq_order:S.orders.idaq_order,
+  started_at:S.startedAt,submitted_at:new Date().toISOString()};
+ idaqVals.forEach((v,i)=>{row["idaq_"+String(i+1).padStart(2,"0")+"_placeholder"]=v;});
+ ["t_consent_s","t_screen_s","t_vignette_s","t_doc_s","t_attr_s","t_interp_s","t_mc_s","t_cov_s"].forEach(k=>{row[k]=S.times[k]!==undefined?S.times[k]:"";});
+ return row;
+}
+function showDebrief(){
+ mark("t_debrief_s");
+ const row=buildRow();
+ const cols=Object.keys(row);
+ const csv=cols.join(",")+"\n"+cols.map(c=>csvCell(row[c])).join(",")+"\n";
+ let h='<div class="card"><h2>'+esc(L.debriefTitle)+'</h2>'+L.debrief.map(p=>'<p>'+esc(p)+'</p>').join("");
+ h+='<p><strong>'+esc(L.dummyNote)+'</strong></p>';
+ h+='<p>arm='+esc(S.arm)+' · language='+esc(S.lang)+' · total_time_s='+esc(row.total_time_s)+'</p>';
+ h+='<div class="row"><button class="primary" id="dl">'+esc(L.download)+'</button></div>';
+ h+='<h3>CSV preview</h3><div style="overflow:auto"><table><tr>'+cols.map(c=>'<th>'+esc(c)+'</th>').join("")+'</tr><tr>'+cols.map(c=>'<td>'+esc(row[c])+'</td>').join("")+'</tr></table></div></div>';
+ page(h);
+ $("#dl").onclick=()=>{
+  const blob=new Blob([csv],{type:"text/csv;charset=utf-8"});
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);
+  a.download="survei-dummy-"+S.pid+".csv";a.click();URL.revokeObjectURL(a.href);
+ };
+}
+showLang();
+</script>
+</body>
+</html>
