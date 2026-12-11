@@ -54,17 +54,18 @@ html[lang="ar"] .hero h1{max-width:none}
 .chip.gold{background:var(--goldb);color:#241a02;border-color:var(--goldb)}
 .herofig{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.2);border-radius:22px;padding:20px 20px 14px;box-shadow:0 24px 54px rgba(0,0,0,.28);backdrop-filter:blur(6px)}
 .herofig figcaption{font-size:13.5px;line-height:1.55;color:#d3daea;text-align:center;margin-top:8px}
-/* sticky nav: one scrollable row, never a tall wrapped block on phones */
+/* sticky nav: desktop nav wraps beside a always-visible language bar; phones keep one scrollable row */
 .stickybar{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--card) 92%,transparent);border-bottom:1px solid var(--line);box-shadow:0 6px 22px rgba(17,28,51,.08);backdrop-filter:blur(10px)}
-.stickybar .in{max-width:var(--wrap);margin:0 auto;padding:7px 24px;display:flex;gap:4px;align-items:center;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.stickybar .in{max-width:var(--wrap);margin:0 auto;padding:7px 24px;display:flex;gap:4px;align-items:center;overflow-x:visible}
 .stickybar .in::-webkit-scrollbar{display:none}
-.stickybar nav{display:flex;gap:4px;align-items:center;flex:none}
-.stickybar a{font-size:13.5px;font-weight:650;text-decoration:none;padding:10px 11px;min-height:44px;display:inline-flex;align-items:center;border-radius:999px;color:var(--soft);white-space:nowrap}
+.stickybar nav{display:flex;gap:2px;align-items:center;flex:1 1 auto;flex-wrap:wrap;min-width:0}
+.stickybar a{font-size:13px;font-weight:650;text-decoration:none;padding:9px 9px;min-height:44px;display:inline-flex;align-items:center;border-radius:999px;color:var(--soft);white-space:nowrap}
 .stickybar a:hover{background:var(--card2);color:var(--ink)}
 .stickybar a.on{background:var(--navy);color:#fff}
 .langbar{margin-inline-start:auto;display:flex;gap:4px;flex:none;padding-inline-start:10px}
-.langbar button{border:1px solid var(--line);background:var(--card2);color:var(--ink);border-radius:999px;padding:10px 13px;min-height:44px;font:inherit;font-size:13px;font-weight:750;cursor:pointer}
+.langbar button{border:1px solid var(--line);background:var(--card2);color:var(--ink);border-radius:999px;padding:9px 11px;min-height:44px;font:inherit;font-size:12.5px;white-space:nowrap;font-weight:750;cursor:pointer}
 .langbar button[aria-pressed="true"]{background:var(--goldb);color:#241a02;border-color:var(--gold)}
+@media(max-width:900px){.stickybar .in{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.stickybar nav{flex:none;flex-wrap:nowrap}}
 #progress{height:3px;background:linear-gradient(90deg,var(--goldb),var(--teal));width:0}
 /* dashboard */
 .dashwrap{margin:30px 0 2px}
@@ -213,7 +214,7 @@ footer a{color:#b9cdf2}
 <header class="hero">
   <div class="wrap hero-in">
     <div>
-      <div class="wordmark">AHMAD-SAYYID-AI-ADAM · SKILL RISET</div>
+      <div class="wordmark">AHMAD-SAYYID-AI-ADAM · <span data-i18n="wordmarkSkill">SKILL RISET</span></div>
       <h1 data-i18n="h1">Bisakah AI menjadi “saudara” bagi manusia?</h1>
       <p class="lede" data-i18n-html="lede">Selamat datang di lab <b>Ukhuwah Dzakaiyah</b>. Di sini kami menguji satu gagasan besar: dapatkah konsep <i>persaudaraan</i> dalam Islam (ukhuwwah) dipakai untuk memahami hubungan manusia dengan AI? Cara kerjanya sederhana dan jujur: <b>kami bangun gagasan ini sekuat mungkin — lalu kami coba patahkan.</b> Kalau sebuah hipotesis gagal, itu bukan aib. Itu hasil riset yang berguna, dan kami catat apa adanya.</p>
       <div class="chips">
@@ -474,7 +475,7 @@ var L={
 id:{str:{
  h1:'Bisakah AI menjadi “saudara” bagi manusia?',
  lede:'Selamat datang di lab <b>Ukhuwah Dzakaiyah</b>. Di sini kami menguji satu gagasan besar: dapatkah konsep <i>persaudaraan</i> dalam Islam (ukhuwwah) dipakai untuk memahami hubungan manusia dengan AI? Cara kerjanya sederhana dan jujur: <b>kami bangun gagasan ini sekuat mungkin — lalu kami coba patahkan.</b> Kalau sebuah hipotesis gagal, itu bukan aib. Itu hasil riset yang berguna, dan kami catat apa adanya.',
- dashEyebrow:'Status per 11 Desember 2026',navMap:'9 · Peta',latBadge:'HAFF v0.4 KANDIDAT · BUKAN TEORI',
+ wordmarkSkill:'SKILL RISET',graphHaff:'HAFF v0.4 kandidat',dashEyebrow:'Status per 11 Desember 2026',navMap:'9 · Peta',latBadge:'HAFF v0.4 KANDIDAT · BUKAN TEORI',
  latC1t:'Tiga klausul diadopsi',latC1p:'Prioritas keselamatan, individuasi bundel kontinuitas, dan salience-bukan-eksistensi masuk ke HAFF v0.4 per DEC-010.',
  latC2t:'Satu ditutup, dua terbuka',latC2p:'DEC-008 menutup CTR-002; DEC-009 membiarkan CTR-001 tetap terbuka; CTR-003 terbuka penuh.',
  latC3t:'Nama ukhuwwah: usulan, belum disetujui',latC3p:'Penahanan nama ukhuwwah masih usulan DEC-011 dan belum disetujui — nama itu tetap dipakai apa adanya.',
@@ -626,7 +627,7 @@ data:{
 L.en={str:{
  h1:'Can an AI be a “brother” to a human?',
  lede:'Welcome to the <b>Ukhuwah Dzakaiyah</b> lab. Here we test one big idea: can the Islamic concept of brotherhood (<i>ukhuwwah</i>) help us understand the relationship between humans and AI? The method is simple and honest: <b>we build the idea as strongly as we can — then we try to break it.</b> If a hypothesis fails, that is not a disgrace. It is a useful research result, and we record it as it is.',
- dashEyebrow:'Status as of 11 December 2026',navMap:'9 · Map',latBadge:'HAFF v0.4 CANDIDATE · NOT A THEORY',
+ wordmarkSkill:'RESEARCH SKILL',graphHaff:'HAFF v0.4 candidate',dashEyebrow:'Status as of 11 December 2026',navMap:'9 · Map',latBadge:'HAFF v0.4 CANDIDATE · NOT A THEORY',
  latC1t:'Three clauses adopted',latC1p:'Safety priority, continuity-bundle individuation, and salience-not-existence entered HAFF v0.4 under DEC-010.',
  latC2t:'One closed, two open',latC2p:'DEC-008 closed CTR-002; DEC-009 left CTR-001 open; CTR-003 is fully open.',
  latC3t:'The ukhuwwah name: proposed, not approved',latC3p:'Withholding the ukhuwwah name remains proposed DEC-011 and is not approved — the name stays in use as-is.',
@@ -728,7 +729,7 @@ data:{
  graph:[
   {id:'CPT-001',l:'companionship',x:85,y:55},{id:'H1',l:'mere relabeling?',x:85,y:155},{id:'CLM-003',l:'fraternity: many senses',x:85,y:255},
   {id:'CLM-001',l:'H3: two moral agents?',x:275,y:105},{id:'CLM-002',l:'duties can be one-sided',x:275,y:215},{id:'UNC-002',l:'to vs regarding',x:275,y:325},
-  {id:'THY-001',l:'HAFF v0.4 kandidat',x:465,y:105},{id:'DEC-002',l:'NARROW',x:465,y:215},{id:'DEC-004',l:'NORMATIVE_CATEGORY',x:465,y:325},
+  {id:'THY-001',l:'HAFF v0.4 candidate',x:465,y:105},{id:'DEC-002',l:'NARROW',x:465,y:215},{id:'DEC-004',l:'NORMATIVE_CATEGORY',x:465,y:325},
   {id:'DEC-005',l:'KEEP — the P2 gap',x:655,y:105},{id:'CLM-004',l:'instituted bonds exist',x:655,y:215},{id:'DEC-006',l:'form-precedent (d)',x:655,y:325}
  ],
  diff:[
@@ -778,7 +779,7 @@ data:{
 L.ar={str:{
  h1:'هل يمكن أن يكون الذكاء الاصطناعي «أخًا» للإنسان؟',
  lede:'مرحبًا بكم في مختبر <b>الأخوّة الذكائيّة</b>. هنا نختبر فكرة كبيرة واحدة: هل يمكن أن يساعدنا مفهوم الأخوّة في الإسلام (الأخوّة) على فهم العلاقة بين الإنسان والذكاء الاصطناعي؟ والطريقة بسيطة وصادقة: <b>نبني الفكرة بأقوى صورة ممكنة — ثم نحاول كسرها.</b> فإذا فشلت فرضية ما، فليس ذلك عارًا؛ بل هو نتيجة بحثية نافعة، ونسجّلها كما هي.',
- dashEyebrow:'الحالة حتى 11 ديسمبر 2026',navMap:'٩ · الخارطة',latBadge:'HAFF v0.4 مرشّح · ليس نظرية',
+ wordmarkSkill:'مهارة بحثية',graphHaff:'HAFF v0.4 مرشّح',dashEyebrow:'الحالة حتى 11 ديسمبر 2026',navMap:'٩ · الخارطة',latBadge:'HAFF v0.4 مرشّح · ليس نظرية',
  latC1t:'اعتُمدت ثلاثة بنود',latC1p:'دخلت أولوية السلامة وتفريد حزمة الاستمرارية والبروز لا الوجود إلى HAFF v0.4 بموجب DEC-010.',
  latC2t:'واحد أُغلق واثنان مفتوحان',latC2p:'أغلق DEC-008 ملف CTR-002؛ وترك DEC-009 ملف CTR-001 مفتوحًا؛ وCTR-003 مفتوح بالكامل.',
  latC3t:'اسم الأخوّة: مقترح غير معتمد',latC3p:'حجب اسم الأخوّة ما زال DEC-011 المقترح وغير معتمد — ويبقى الاسم مستخدمًا كما هو.',
@@ -880,7 +881,7 @@ data:{
  graph:[
   {id:'CPT-001',l:'المصاحبة',x:85,y:55},{id:'H1',l:'مجرد اسم جديد؟',x:85,y:155},{id:'CLM-003',l:'الأخوّة متعددة المعاني',x:85,y:255},
   {id:'CLM-001',l:'H3: فاعلان أخلاقيان؟',x:275,y:105},{id:'CLM-002',l:'الواجب قد يكون أحاديًا',x:275,y:215},{id:'UNC-002',l:'لـ«له» أم «حوله»',x:275,y:325},
-  {id:'THY-001',l:'HAFF v0.4 kandidat',x:465,y:105},{id:'DEC-002',l:'تضييق NARROW',x:465,y:215},{id:'DEC-004',l:'فئة معيارية',x:465,y:325},
+  {id:'THY-001',l:'HAFF v0.4 مرشّح',x:465,y:105},{id:'DEC-002',l:'تضييق NARROW',x:465,y:215},{id:'DEC-004',l:'فئة معيارية',x:465,y:325},
   {id:'DEC-005',l:'إبقاء — فجوة P2',x:655,y:105},{id:'CLM-004',l:'روابط مؤسَّسة موجودة',x:655,y:215},{id:'DEC-006',l:'سابقة شكل (د)',x:655,y:325}
  ],
  diff:[
@@ -963,7 +964,7 @@ function renderWidgets(){
     d.graph.forEach(function(n){ var gp=document.createElementNS(NS,'g');
       var r=document.createElementNS(NS,'rect'); r.setAttribute('x',n.x-76); r.setAttribute('y',n.y-23); r.setAttribute('width',152); r.setAttribute('height',46); r.setAttribute('rx',11); r.setAttribute('style','fill:var(--card);stroke:var(--line);stroke-width:1.4'); gp.appendChild(r);
       var t1=document.createElementNS(NS,'text'); t1.setAttribute('x',n.x); t1.setAttribute('y',n.y-3); t1.setAttribute('text-anchor','middle'); t1.setAttribute('style','fill:var(--gold);font:700 12.5px monospace'); t1.textContent=n.id; gp.appendChild(t1);
-      var t2=document.createElementNS(NS,'text'); t2.setAttribute('x',n.x); t2.setAttribute('y',n.y+14); t2.setAttribute('text-anchor','middle'); t2.setAttribute('style','fill:var(--ink);font:600 11px sans-serif'); t2.textContent=n.l; gp.appendChild(t2);
+      var t2=document.createElementNS(NS,'text'); t2.setAttribute('x',n.x); t2.setAttribute('y',n.y+14); t2.setAttribute('text-anchor','middle'); t2.setAttribute('style','fill:var(--ink);font:600 11px sans-serif'); if(n.id==='THY-001'){ t2.setAttribute('data-i18n-svg','graphHaff'); t2.textContent=s.graphHaff; } else { t2.textContent=n.l; } gp.appendChild(t2);
       g.appendChild(gp); }); }
   /* HAFF diff */
   var db=document.getElementById('diffBody'); if(db){ db.innerHTML=''; d.diff.forEach(function(r){ var tr=document.createElement('tr'); var a=document.createElement('td'); a.className='a'; a.textContent=r.a; var v1=document.createElement('td'); v1.textContent=r.v1; var v2=document.createElement('td'); v2.className='v2'; v2.textContent=r.v2; tr.appendChild(a); tr.appendChild(v1); tr.appendChild(v2); db.appendChild(tr); }); }
