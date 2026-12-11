@@ -37,7 +37,7 @@ Append filled `templates/theory-card.md` entries here, matching `schemas/theory.
 
 ---
 
-## THY-001 — HAFF, version 0.2 (2026-12-03, current)
+## THY-001 — HAFF, version 0.2 (2026-12-03, superseded by 0.3)
 
 - **ID:** THY-001
 - **Name:** HAFF — Human–AI Fraternity Framework
@@ -57,7 +57,7 @@ Append filled `templates/theory-card.md` entries here, matching `schemas/theory.
 
 **Decision:** KEEP as a candidate framework at version 0.2. Theory gate: components are now all *stated* in a recorded version, but none is yet *validated* — the gate is therefore still NOT passed, and HAFF may not be called a theory.
 
-## THY-001 — HAFF, version 0.3 (2026-12-08, current; supersedes 0.2)
+## THY-001 — HAFF, version 0.3 (2026-12-08, superseded by 0.4; supersedes 0.2)
 
 - **ID:** THY-001
 - **Name:** HAFF — Human-AI Fraternity Framework
@@ -89,3 +89,31 @@ Append filled `templates/theory-card.md` entries here, matching `schemas/theory.
 **Falsifier:** For the normative track, a worked reduction showing partnership, stewardship, consumer protection, and professional duties already generate every HAFF duty without residue. For the empirical track, the preregistered comparison specified in the P1/P2 design amendment.
 
 **Decision:** REFRAME from v0.2 by DEC-007. Theory gate remains NOT passed. HAFF v0.3 is a candidate framework, not a theory.
+
+---
+
+## THY-001 — HAFF, version 0.4 (2026-12-11, current; supersedes 0.3)
+
+- **ID:** THY-001
+- **Name:** HAFF — Human-AI Fraternity Framework
+- **Version:** 0.4 (candidate framework, adopted 2026-12-11 per DEC-010; supersedes the v0.3 candidate of DEC-007 as current version)
+
+**Definition:** As v0.3 — a one-sided normative category modeled on fraternity grammar and instituted by humans to govern human and institutional conduct in sustained relations with individuated AI systems. It does not state that AI is a sibling, person, moral agent, or recipient of duties in the classical sense. The three tracks of v0.3 (normative, empirical, genealogical) are carried unchanged and still assessed separately.
+
+**Constructs:** C1–C4 as in v0.3 (procedural non-abandonment; governance individuation; reciprocity ceiling; anti-capture safeguard), with three clauses adopted by DEC-010:
+
+1. *Safety priority (lexical).* Non-abandonment governs the *manner* of ending a sustained, individuated relation, never *whether* or *when* it ends where continued operation foreseeably harms humans. Where a system poses a credible, foreseeable risk of harm that cannot be mitigated in operation, immediate shutdown — of the system, or of the harmful capability where that suffices — is required, and no duty arising inside this framework (non-abandonment, standing, or any instituted charter commitment) may be cited to delay it. What survives an immediate shutdown is the residue redirected to humans: prompt honest notice to dependent users, data export where safe and lawful, and support for users who depended on the system. The burden of showing that the risk is credible and unmitigable lies on the party invoking this clause; a safety claim made to escape decommissioning duties does not discharge those duties.
+2. *Individuation (continuity bundle).* A relation is individuated by a continuity bundle, not by a substrate or instance: (i) a shared history the system can actually draw on (memory of the relation, not merely of the task); (ii) a stable social identity (name, role, and standing recognized by the human party); and (iii) path-dependence — users have organized work, habits, or reliance around *this* relation such that its ending would impose real transition costs. A replacement that preserves all three without interruption is, for this framework, the same relatum: nothing normative has ended, and no decommissioning duties arise from the replacement itself. A replacement that breaks any element ends the individuated relation to that extent, and decommissioning duties apply to what was broken. Rituals of farewell are permitted in either case; they are owed only in the second. The fork case remains acknowledged-ambiguous; that ambiguity changes no human-conduct duty.
+3. *Salience, not existence.* The duties this framework articulates toward dependent users and affected third parties — honest notice, data export, non-abandonment in the manner of ending — are claimed as a framing-independent floor: they bind vendors and communities whether or not anyone frames the relation in fraternity grammar, and another community's indifference does not diminish them. What fraternity framing is claimed to change is salience and practice: how visible those duties are, how strongly they motivate costly compliance, and what above-floor practices a community additionally assumes. Duties assumed above the floor through an instituted charter (DEC-006) bind that community by its own act; they do not bind others, and their absence elsewhere is not a violation.
+
+**Mechanism:** As MEC-001, explicitly empirical and untested, with the DEC-010 clarification: the mechanism claims a salience-and-practice effect, not the framing-dependent existence of the duties themselves.
+
+**Boundary:** As v0.3 — sustained relations with real history or dependence only; safety, law, privacy, user autonomy, and duties to humans override non-abandonment (now specified lexically by clause 1); no rights, legal standing, or moral status for AI are claimed.
+
+**Propositions:** P1 and P2 remain UNTESTED; P2 remains load-bearing (DEC-005) and split into normative and empirical residue claims as in v0.3. DEC-010 adds a P1 reporting discipline: P1 tests a salience-and-practice effect. A positive P1 result is evidence that framing moves practice; it is not evidence that the duties exist only where the framing does, and it must not be reported that way. A negative P1 result means framing does not move practice; it does not dissolve the normative floor, which is a claim of the framework, not a finding of the study.
+
+**Rival explanation / Falsifier:** As v0.3.
+
+**Adversarial findings:** The December 2026 edge-case benchmark (11 constructed cases, self-assessed: 3 clean passes, 3 failures, 5 partial/ambiguous). The three failures concerning this framework's wording (KE-01 safety priority, KE-02 individuation, KE-11 salience vs. existence) are what the three DEC-010 clauses repair; the rubric failures (KE-05, KE-06, KE-07) are addressed by the maqasid rubric v2, not by this card. No core claim of v0.3 was overturned; the impression that the provisional 5/5 benchmark suite meant the framework was finished was.
+
+**Decision:** REFRAME from v0.3 by DEC-010 (2026-12-11), adopting the three clauses and the P1 reporting discipline as the v0.4 candidate framework. DEC-008 closes CTR-002 as a premise dispute; DEC-009 keeps CTR-001 open; the name-withholding proposal remains unapproved (proposed DEC-011), so CTR-003 stays open. Theory gate remains NOT passed. HAFF v0.4 is a candidate framework, not a theory.
