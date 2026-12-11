@@ -1,8 +1,8 @@
-# Protokol Uji P1/P2 — HAFF v0.3 kandidat
+# Protokol Uji P1/P2 — HAFF v0.4 kandidat
 
-> **Catatan koreksi (11 Des 2026):** berkas ini awalnya menyebut HAFF v0.2 sebagai versi berlaku karena dibuat dari klon lokal yang tertinggal di DEC-006. Status yang benar: HAFF v0.3 kandidat berlaku per DEC-007 (2026-12-08); perbaikan yang diusulkan masuk versi berikutnya (draf v0.4). Substansi berkas tidak berubah.
+> **Catatan koreksi (11 Des 2026):** berkas ini awalnya menyebut HAFF v0.2 sebagai versi berlaku karena dibuat dari klon lokal yang tertinggal di DEC-006. Status yang benar: HAFF v0.4 kandidat berlaku per DEC-007 (2026-12-08); perbaikan yang diusulkan masuk versi berikutnya sesudah v0.4. Substansi berkas tidak berubah.
 
-Status: protokol siap pra-registrasi, 11 Desember 2026. Dokumen ini mengoperasionalkan desain yang sudah ada di repo (`research/p1p2-study-design.md`, Design A + lengan stewardship Design B + lengan instituted DEC-006) menjadi protokol yang bisa dijalankan dan didaftarkan sebelum data dikumpulkan. Ia tidak mengganti desain itu; bila ada perbedaan redaksi, bunyi proposisi di `vault/propositions.md` dan THY-001 v0.3 kandidat yang berlaku (DEC-007).
+Status: protokol siap pra-registrasi, 11 Desember 2026. Dokumen ini mengoperasionalkan desain yang sudah ada di repo (`research/p1p2-study-design.md`, Design A + lengan stewardship Design B + lengan instituted DEC-006) menjadi protokol yang bisa dijalankan dan didaftarkan sebelum data dikumpulkan. Ia tidak mengganti desain itu; bila ada perbedaan redaksi, bunyi proposisi di `vault/propositions.md` dan THY-001 v0.3 kandidat yang berlaku (DEC-007). Tiga klausul v0.4 (prioritas keselamatan leksikal, individuasi bundel kontinuitas, salience-bukan-eksistensi + disiplin pelaporan P1) berlaku sejak DEC-010; prasyarat pra-registrasi di sisi kerangka terpenuhi, keputusan desain yang tersisa (kondisi salinan-identik, pemisahan item atribusi kewajiban) tetap ditandai [KEPUTUSAN AHMAD] sebelum dikunci.
 
 ## 1. Proposisi yang diuji (bunyi persis repo)
 
@@ -56,7 +56,7 @@ Catatan kejujuran desain: A4 di desain repo semula adalah Design B terpisah; pro
 **P1 gagal** bila A1/A2 tidak berbeda dari A3, atau berbeda hanya sejauh A4 (stewardship) juga berbeda — artinya framing apa pun yang hangat bekerja, bukan fraternity grammar secara khusus.
 **P2 didukung** bila keunggulan fraternity atas A3 dan A4 terkonsentrasi di subskala non-abandonment dan tidak ada pada item perawatan murni (A4 ≈ A1/A2 di perawatan murni, A4 < A1/A2 di non-abandonment).
 **P2 gagal** dalam dua cara yang sama-sama menggugurkan bunyi sekarang: (a) tidak ada pemisahan di mana pun — HAFF tidak menambah apa-apa, falsifier DEC-005 menyala, status SYNONYM of stewardship; (b) pemisahan merata di semua item — residu ada tetapi bukan khusus non-abandonment, deskripsi diri kerangka salah dan harus direvisi sebelum klaim apa pun diteruskan.
-**Refinement DEC-006 didukung** bila A2 > A1 pada subskala non-abandonment; bila A2 = A1, refinement instituted gugur sebagai dekorasi dan tidak masuk versi berikutnya (draf v0.4).
+**Refinement DEC-006 didukung** bila A2 > A1 pada subskala non-abandonment; bila A2 = A1, refinement instituted gugur sebagai dekorasi dan tidak masuk versi berikutnya sesudah v0.4.
 **PRD-001 gagal** bila peserta fraternity memperlakukan end-of-life sebagai akhir kontrak rutin pada tingkat yang sama dengan peserta partnership — ini menggugurkan klaim mekanisme MEC-001 pada kasusnya yang paling menguntungkan.
 
 Hasil campuran dilaporkan sebagai campuran. Tidak ada pembacaan ulang subskala setelah data terlihat untuk menyelamatkan P2.
@@ -77,7 +77,7 @@ Hasil campuran dilaporkan sebagai campuran. Tidak ada pembacaan ulang subskala s
 - Hasil apa pun — termasuk nol dan gagal — dicatat sebagai kartu bukti baru dan entri CHANGELOG versi berikutnya, mengikuti aturan repo: jangan menimpa entri lama (`core/versioning.md`).
 - P1 didukung → MEC-001 memperoleh dukungan empiris pertama; syarat theory gate "propositions tested" terpenuhi sebagian. HAFF tetap belum boleh disebut teori sampai seluruh gate SKILL.md terpenuhi dan divalidasi, bukan sekadar dinyatakan.
 - P2 didukung → DEC-005 KEEP terkonfirmasi bukti. P2 gagal cara (a) → DEC-005 ditinjau ulang dan SYNONYM dicatat. P2 gagal cara (b) → THY-001 direvisi versi baru dengan residu yang digambarkan ulang, dan P2 lama ditandai gagal sebagaimana dirumuskan.
-- A2 > A1 → refinement instituted masuk versi berikutnya (draf v0.4); A2 = A1 → refinement dibuang dan DEC-006 dicatat tidak terdukung pada sisi empirisnya (sisi genealogi bentuknya tidak ikut gugur).
+- A2 > A1 → refinement instituted masuk versi berikutnya sesudah v0.4; A2 = A1 → refinement dibuang dan DEC-006 dicatat tidak terdukung pada sisi empirisnya (sisi genealogi bentuknya tidak ikut gugur).
 - Status UNTESTED pada PRP-001/PRP-002 hanya berubah oleh data studi ini atau studi setara yang didaftarkan; diskusi, benchmark, dan uji rubrik tidak mengubahnya.
 
 ## 8. Ancaman validitas

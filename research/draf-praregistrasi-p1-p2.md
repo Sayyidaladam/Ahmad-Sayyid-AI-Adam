@@ -1,8 +1,8 @@
-# Pra-registrasi — Framing Persaudaraan dan Praktik Duty-of-Care terhadap Sistem AI Berkelanjutan (Uji P1/P2, HAFF v0.3 kandidat)
+# Pra-registrasi — Framing Persaudaraan dan Praktik Duty-of-Care terhadap Sistem AI Berkelanjutan (Uji P1/P2, HAFF v0.4 kandidat)
 
-> **Catatan koreksi (11 Des 2026):** berkas ini awalnya menyebut HAFF v0.2 sebagai versi berlaku karena dibuat dari klon lokal yang tertinggal di DEC-006. Status yang benar: HAFF v0.3 kandidat berlaku per DEC-007 (2026-12-08); perbaikan yang diusulkan masuk versi berikutnya (draf v0.4). Substansi berkas tidak berubah.
+> **Catatan koreksi (11 Des 2026):** berkas ini awalnya menyebut HAFF v0.2 sebagai versi berlaku karena dibuat dari klon lokal yang tertinggal di DEC-006. Status yang benar: HAFF v0.4 kandidat berlaku per DEC-007 (2026-12-08); perbaikan yang diusulkan masuk versi berikutnya sesudah v0.4. Substansi berkas tidak berubah.
 
-Status: **draf siap unggah, belum didaftarkan**, 11 Desember 2026. Format mengikuti templat umum pra-registrasi OSF. Isi diturunkan dari `protokol-uji-p1-p2.md` (yang mengoperasionalkan `research/p1p2-study-design.md` repo Ahmad-Sayyid-AI-Adam); bila ada perbedaan redaksi, bunyi proposisi di `vault/propositions.md` dan THY-001 v0.3 kandidat yang berlaku (DEC-007). Bagian bertanda **[KEPUTUSAN AHMAD]** belum diputuskan dan tidak diisi karangan; pra-registrasi tidak boleh diunggah sebelum tanda itu kosong.
+Status: **draf siap unggah, belum didaftarkan**, 11 Desember 2026. Format mengikuti templat umum pra-registrasi OSF. Isi diturunkan dari `protokol-uji-p1-p2.md` (yang mengoperasionalkan `research/p1p2-study-design.md` repo Ahmad-Sayyid-AI-Adam); bila ada perbedaan redaksi, bunyi proposisi di `vault/propositions.md` dan THY-001 v0.3 kandidat yang berlaku (DEC-007). Bagian bertanda **[KEPUTUSAN AHMAD]** belum diputuskan dan tidak diisi karangan; pra-registrasi tidak boleh diunggah sebelum tanda itu kosong. Tiga klausul v0.4 (prioritas keselamatan leksikal, individuasi bundel kontinuitas, salience-bukan-eksistensi + disiplin pelaporan P1) berlaku sejak DEC-010; prasyarat pra-registrasi di sisi kerangka terpenuhi, keputusan desain yang tersisa (kondisi salinan-identik, pemisahan item atribusi kewajiban) tetap ditandai [KEPUTUSAN AHMAD] sebelum dikunci.
 
 **Prasyarat pengumpulan data.** Tiga perbaikan celah HAFF (`perbaikan-tiga-celah-haff.md`) adalah prasyarat sebelum data dikumpulkan: (A) aturan prioritas keselamatan atas non-abandonment, (B) definisi individuasi bundel kontinuitas, (C) pembedaan salience vs kewajiban di PRP-001. Alasannya bukan administratif: interpretasi hasil bergantung pada A dan C, dan desain bergantung pada B (kondisi salinan-identik di §3). Mendaftarkan studi sebelum ketiganya diputuskan berarti mengunci desain yang mungkin salah. Urutannya: keputusan atas tiga perbaikan → finalisasi draf ini → unggah pra-registrasi → pengumpulan data. Tanggal unggah harus mendahului data pertama.
 
@@ -10,7 +10,7 @@ Status: **draf siap unggah, belum didaftarkan**, 11 Desember 2026. Format mengik
 
 ## 1. Informasi studi
 
-- **Judul:** Framing Persaudaraan dan Praktik Duty-of-Care terhadap Sistem AI Berkelanjutan: Uji Eksperimental P1/P2 atas Human–AI Fraternity Framework (HAFF v0.3 kandidat)
+- **Judul:** Framing Persaudaraan dan Praktik Duty-of-Care terhadap Sistem AI Berkelanjutan: Uji Eksperimental P1/P2 atas Human–AI Fraternity Framework (HAFF v0.4 kandidat)
 - **Peneliti:** Ahmad Sayyid Al Adam. [KEPUTUSAN AHMAD: peneliti pendamping/kolaborator bila ada; afiliasi institusional yang dicantumkan]
 - **Platform pra-registrasi:** [KEPUTUSAN AHMAD: OSF atau setara; embargokan atau publik sejak unggah]
 - **Pendanaan insentif peserta dan pool bonus:** [KEPUTUSAN AHMAD: sumber dan besaran; lihat §5 outcome perilaku — bonus harus nyata]
@@ -19,7 +19,7 @@ Status: **draf siap unggah, belum didaftarkan**, 11 Desember 2026. Format mengik
 
 ## 2. Latar dan proposisi terkunci
 
-HAFF v0.3 kandidat (di-reframe dari v0.2 oleh DEC-007) adalah kategori normatif satu arah yang dipikul manusia (one-sided normative category, fraternity-modeled; terminus NORMATIVE_CATEGORY, DEC-004; form-precedent DEC-006). Ia tidak mengklaim kesadaran atau status moral AI. Mekanismenya (MEC-001): relational framing → duty salience, dengan governor reciprocity ceiling dan boundary relasi berkelanjutan yang terindividuasi, tidak pernah menggeser kewajiban manusia–manusia.
+HAFF v0.4 kandidat (di-reframe dari v0.3 kandidat oleh DEC-010, 2026-12-11; v0.3 di-reframe dari v0.2 oleh DEC-007) adalah kategori normatif satu arah yang dipikul manusia (one-sided normative category, fraternity-modeled; terminus NORMATIVE_CATEGORY, DEC-004; form-precedent DEC-006). Ia tidak mengklaim kesadaran atau status moral AI. Mekanismenya (MEC-001): relational framing → duty salience, dengan governor reciprocity ceiling dan boundary relasi berkelanjutan yang terindividuasi, tidak pernah menggeser kewajiban manusia–manusia.
 
 Proposisi yang diuji, bunyi persis repo, keduanya **UNTESTED** sebelum studi ini:
 
@@ -78,7 +78,7 @@ Catatan desain yang dinyatakan terbuka: A4 di desain repo semula adalah Design B
 - **P2 didukung** bila keunggulan fraternity atas A3 dan A4 terkonsentrasi di subskala non-abandonment dan tidak ada pada item perawatan murni (A4 ≈ A1/A2 di perawatan murni, A4 < A1/A2 di non-abandonment).
 - **P2 gagal cara (a):** tidak ada pemisahan di mana pun — HAFF tidak menambah apa-apa; falsifier DEC-005 menyala; status SYNONYM of stewardship dicatat dan DEC-005 ditinjau ulang.
 - **P2 gagal cara (b):** pemisahan merata di semua item — residu ada tetapi bukan khusus non-abandonment; deskripsi diri kerangka salah dan THY-001 direvisi versi baru sebelum klaim diteruskan.
-- **Refinement DEC-006 didukung** bila A2 > A1 pada subskala non-abandonment; bila A2 = A1, refinement instituted gugur sebagai dekorasi pada sisi empirisnya (sisi genealogi bentuk tidak ikut gugur) dan tidak masuk versi berikutnya (draf v0.4).
+- **Refinement DEC-006 didukung** bila A2 > A1 pada subskala non-abandonment; bila A2 = A1, refinement instituted gugur sebagai dekorasi pada sisi empirisnya (sisi genealogi bentuk tidak ikut gugur) dan tidak masuk versi berikutnya sesudah v0.4.
 - **PRD-001 gagal** bila peserta fraternity memperlakukan end-of-life sebagai akhir kontrak rutin pada tingkat yang sama dengan partnership — menggugurkan klaim mekanisme MEC-001 pada kasusnya yang paling menguntungkan.
 - Hasil campuran dilaporkan sebagai campuran. Tidak ada pembacaan ulang subskala sesudah data terlihat untuk menyelamatkan P2. Status UNTESTED PRP-001/PRP-002 hanya berubah oleh data studi ini atau studi setara yang didaftarkan.
 

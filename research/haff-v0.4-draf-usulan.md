@@ -1,18 +1,18 @@
-# HAFF v0.4 — Draf Usulan (Belum Diadopsi)
+# HAFF v0.4 — Rumusan Teradopsi (DEC-010)
 
 > **Catatan koreksi (11 Des 2026):** berkas ini sebelumnya terbit sebagai `haff-v0.3-draf-usulan.md` karena dibuat dari klon lokal yang tertinggal di DEC-006. Nama itu bertabrakan dengan HAFF v0.3 yang sudah ada lewat DEC-007 (2026-12-08), sehingga berkas diganti namanya menjadi draf usulan v0.4 dan klausulnya ditandai [v0.4]. Isi klausul tidak berubah.
 
-Status: **draf usulan**, 11 Desember 2026. Berkas ini merumuskan amandemen atas HAFF v0.3 kandidat (di-reframe dari v0.2 oleh DEC-007, 2026-12-08) bila tiga perbaikan celah dari benchmark kasus tepi ([perbaikan-tiga-celah-haff.md](perbaikan-tiga-celah-haff.md)) diadopsi sebagai versi berikutnya, v0.4. **HAFF v0.3 kandidat adalah versi yang berlaku** (`vault/theories.md`, THY-001; DEC-007); tidak ada bunyi di berkas ini yang mengubah klaim inti v0.3, mencatat keputusan baru, atau menutup CTR mana pun. Usulan keputusan DEC-008/009/010 di [penutupan-ctr.md](penutupan-ctr.md) tetap usulan menunggu pemilik proyek. P1/P2 tetap **belum teruji**; gerbang teori tetap **belum lulus**; HAFF tetap tidak boleh disebut teori.
+Status: **diadopsi**, 11 Desember 2026. Tiga klausul [v0.4] di berkas ini diadopsi lewat DEC-010 (2026-12-11) sebagai HAFF **v0.4 kandidat, versi yang berlaku**; v0.3 kandidat (DEC-007) dan v0.2 kini versi sejarah. P1/P2 tetap **belum teruji**; gerbang teori tetap **belum lulus**; HAFF tetap tidak boleh disebut teori.
 
 Bunyi kartu di bawah mengikuti format kartu teori repo dan ditulis dalam bahasa Inggris seperti entri THY-001, supaya bila diadopsi bisa dimasukkan sebagai entri versi baru tanpa menimpa v0.3 maupun teks v0.2 yang dipertahankan sebagai sejarah (mengikuti `core/versioning.md`). Tanda **[v0.4]** menandai bunyi baru; sisanya dibawa dari rumusan v0.2/v0.3 apa adanya.
 
 ---
 
-## THY-001 — HAFF, version 0.4 (DRAFT PROPOSAL, not adopted)
+## THY-001 — HAFF, version 0.4 (candidate framework, adopted by DEC-010, 2026-12-11)
 
 - **ID:** THY-001
 - **Name:** HAFF — Human–AI Fraternity Framework
-- **Version:** 0.4 (draft proposal, 2026-12-11; current version is the v0.3 candidate framework per DEC-007, 2026-12-08)
+- **Version:** 0.4 (candidate framework, adopted 2026-12-11 per DEC-010; supersedes the v0.3 candidate of DEC-007 as current version)
 
 **Constructs:** C1 and C2 as in 0.2. C1: *one-sided normative category (fraternity-modeled)* — obligation borne by the human party alone, modeled on fraternity's normative grammar (non-abandonment, standing, mutual-defense analogues redirected as human duties) without presupposing AI moral agency. C2: *reciprocity ceiling* — every claim must name its reciprocity level and may not argue above its evidence; the moral level is closed to current AI by default (DEC-002).
 
@@ -32,13 +32,13 @@ Bunyi kartu di bawah mengikuti format kartu teori repo dan ditulis dalam bahasa 
 
 **Adversarial findings:** As in 0.2 (BM-003, BM-004/DEC-004, BM-005/DEC-005), plus the December 2026 edge-case benchmark ([benchmark-kasus-tepi.md](benchmark-kasus-tepi.md)): 11 constructed cases, 3 clean passes, 3 failures, 5 partial/ambiguous, self-assessed. The three failures that concern this framework's wording (KE-01, KE-02, KE-11) are what the **[v0.4]** clauses above repair; the rubric failures (KE-05, KE-06, KE-07) are addressed by the maqasid rubric v2 proposal, not by this card. No core claim of v0.2 was overturned by the edge cases; the impression that the provisional 5/5 benchmark suite meant the framework was finished was.
 
-**Decision:** None. This draft records no decision. Adoption — as HAFF v0.4, as amendments to THY-001/PRP-001/MEC-001, or not at all — is the project owner's, as are proposed DEC-008/009/010. Until then, **the v0.3 candidate framework (DEC-007) is the current version**, the theory gate is **not passed**, and HAFF may not be called a theory.
+**Decision:** DEC-010 (2026-12-11) adopts the three [v0.4] clauses and the P1 reporting discipline as the v0.4 candidate framework. The theory gate is **not passed**, and HAFF may not be called a theory.
 
 ---
 
 ## Yang berubah dari v0.3 kandidat, ringkas
 
-| Bagian | v0.3 kandidat (rumusan v0.2) | Draf v0.4 |
+| Bagian | v0.3 kandidat (rumusan v0.2) | v0.4 kandidat (DEC-010) |
 |---|---|---|
 | Boundary | relasi berkelanjutan-terindividuasi; tidak menggeser kewajiban manusia–manusia | + prioritas keselamatan leksikal, definisi individuasi bundel kontinuitas, lantai kewajiban tidak bergantung framing |
 | Mekanisme | framing → duty salience | sama, + penegasan efek salience-dan-praktik |

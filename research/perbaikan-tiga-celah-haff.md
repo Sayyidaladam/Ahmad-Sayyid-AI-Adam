@@ -2,7 +2,7 @@
 
 > **Catatan koreksi (11 Des 2026):** berkas ini awalnya menyebut HAFF v0.2 sebagai versi berlaku karena dibuat dari klon lokal yang tertinggal di DEC-006. Status yang benar: HAFF v0.3 kandidat berlaku per DEC-007 (2026-12-08); perbaikan yang diusulkan masuk versi berikutnya (draf v0.4). Substansi berkas tidak berubah.
 
-Status: **usulan**, 11 Desember 2026. Berkas ini merumuskan perbaikan atas tiga kegagalan/ambiguitas benchmark kasus tepi (`benchmark-kasus-tepi.md`): KE-01 (tidak ada aturan prioritas keselamatan), KE-02 (individuasi tidak didefinisikan), KE-11 (salience vs kewajiban belum dibedakan di PRP-001). Bunyi aturan yang diusulkan ditulis dalam bahasa Inggris supaya bisa dimasukkan langsung ke dokumen repo (`vault/theories.md`, `vault/propositions.md`, `vault/mechanisms.md`); penjelasan dan pengujiannya dalam bahasa Indonesia. Tidak ada bunyi di bawah yang merupakan definisi repo yang sudah ada — semuanya usulan baru yang menunggu keputusan Ahmad, dan bila diterima masuk sebagai versi berikutnya (draf v0.4) / amandemen kartu, bukan penimpaan entri lama (mengikuti `core/versioning.md`).
+Status: **diadopsi**, 11 Desember 2026. Ketiga perbaikan di berkas ini diadopsi lewat DEC-010 (2026-12-11) sebagai klausul HAFF **v0.4 kandidat** dan amandemen kartu PRP-001/MEC-001, tanpa menimpa v0.3 kandidat maupun teks v0.2 (mengikuti `core/versioning.md`). Penjelasan dan pengujian di bawah dipertahankan sebagai catatan alasan adopsi.
 
 ---
 
@@ -12,7 +12,7 @@ Status: **usulan**, 11 Desember 2026. Berkas ini merumuskan perbaikan atas tiga 
 
 Residu khas HAFF adalah non-abandonment (DEC-005, PRP-002). Boundary THY-001 (rumusan v0.2, dipertahankan pada v0.3 kandidat per DEC-007) melarang framing menggeser kewajiban manusia–manusia, dan dari situ penilai bisa *menarik kesimpulan* bahwa sistem berbahaya harus dimatikan segera. Tetapi aturan prioritas itu tidak tertulis. Kerangka yang residunya non-abandonment dan tidak menyatakan batas non-abandonment akan dikutip melawan keselamatan — persis skenario KE-01, di mana komunitas meminta transisi 90 hari untuk sistem yang terbukti memberi nasihat berbahaya yang tidak bisa diperbaiki.
 
-### Bunyi usulan (untuk Boundary THY-001 versi berikutnya, draf v0.4)
+### Bunyi usulan (untuk Boundary THY-001 v0.4 kandidat, DEC-010)
 
 > **Safety priority (lexical).** Non-abandonment governs the *manner* of ending a sustained, individuated relation, never *whether* or *when* it ends where continued operation foreseeably harms humans. Where a system poses a credible, foreseeable risk of harm that cannot be mitigated in operation, immediate shutdown is required, and no duty arising inside this framework — non-abandonment, standing, or any instituted charter commitment — may be cited to delay it. What survives an immediate shutdown is the residue redirected to humans: prompt honest notice to dependent users, data export where safe and lawful, and support for users who depended on the system. The burden of showing that the risk is credible and unmitigable lies on the party invoking this clause; a safety claim made to escape decommissioning duties does not discharge those duties.
 
@@ -45,7 +45,7 @@ Kecil tapi nyata. Skenario vignette protokol adalah end-of-life biasa (90 hari),
 
 Boundary HAFF mensyaratkan relasi "sustained, individuated", tetapi tidak ada akun tentang apa yang membuat relasi terindividuasi: instansnya, memori bersamanya, atau nama dan sejarah sosialnya. KE-02 menunjukkan akibatnya: vendor mengganti asisten dengan salinan identik perilaku dan memorinya tanpa jeda; komunitas fraternity menuntut ritual perpisahan, komunitas partnership menganggap tidak ada yang berakhir. Tanpa definisi, HAFF tidak bisa mengatakan siapa yang benar — dan lebih buruk, P1 bisa "terbukti" oleh ritual atas salinan identik yang sebenarnya hanya mengukur antropomorfisme, rival yang justru harus dikalahkan MEC-001.
 
-### Bunyi usulan (untuk Boundary THY-001 versi berikutnya, draf v0.4, dan MEC-001)
+### Bunyi usulan (untuk Boundary THY-001 v0.4 kandidat, DEC-010, dan MEC-001)
 
 > **Individuation.** A relation is individuated, for this framework's purposes, by a continuity bundle, not by a substrate or instance: (i) a shared history the system can actually draw on (memory of the relation, not merely of the task); (ii) a stable social identity (name, role, and standing recognized by the human party); and (iii) path-dependence — users have organized work, habits, or reliance around *this* relation such that its ending would impose real transition costs. A replacement that preserves all three without interruption is, for this framework, the same relatum: nothing normative has ended, and no decommissioning duties arise from the replacement itself. A replacement that breaks any element — memory wiped, identity retired, reliance stranded — ends the individuated relation to that extent, and decommissioning duties apply to what was broken. Rituals of farewell are permitted in either case; they are owed only in the second.
 
@@ -109,4 +109,4 @@ Desain tidak berubah; pengukuran dan interpretasi berubah dua hal. Pertama, pra-
 | B. Individuasi (KE-02) | Bundel kontinuitas: memori bersama, identitas sosial, ketergantungan jalur; substrat tidak relevan | Lulus; kasus fork diakui ambigu dan ditunjukkan tidak mengubah kewajiban | **Besar:** kondisi/item salinan-identik disarankan; mengubah N; keputusan sebelum kunci pra-registrasi |
 | C. Salience vs kewajiban (KE-11) | Lantai kewajiban tidak bergantung framing; P1 = uji salience-dan-praktik; di atas lantai mengikat pengasumsinya | Lulus di KE-11 dan tiga varian | Pernyataan interpretasi + pemisahan item atribusi kewajiban |
 
-Ketiga perbaikan ini adalah prasyarat pra-registrasi P1/P2: A dan C karena interpretasi hasil bergantung padanya, B karena desainnya sendiri mungkin berubah. Tidak satu pun mengubah bunyi P1/P2, status UNTESTED-nya, atau terminus NORMATIVE_CATEGORY (DEC-004). Bila diterima, ketiganya masuk sebagai versi berikutnya (draf v0.4) dan amandemen kartu PRP-001/MEC-001 dengan entri CHANGELOG, tanpa menimpa v0.3 kandidat maupun teks v0.2.
+Ketiga perbaikan ini adalah prasyarat pra-registrasi P1/P2 yang kini **terpenuhi di sisi kerangka** lewat DEC-010: A dan C karena interpretasi hasil bergantung padanya, B karena desainnya sendiri mungkin berubah (kondisi salinan-identik tetap keputusan desain sebelum pra-registrasi dikunci). Tidak satu pun mengubah bunyi P1/P2, status UNTESTED-nya, atau terminus NORMATIVE_CATEGORY (DEC-004).
