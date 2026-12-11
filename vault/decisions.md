@@ -6,7 +6,7 @@ Append filled `templates/decision-card.md` entries here, matching `schemas/decis
 
 ## Decision index (DECISION state, VER-034)
 
-Seven decisions are recorded in this file, using four of the nine decision words in `schemas/decision.yaml`:
+Nine decisions are recorded in this file, using four of the nine decision words in `schemas/decision.yaml`:
 
 | ID | Word | Object |
 |---|---|---|
@@ -17,6 +17,8 @@ Seven decisions are recorded in this file, using four of the nine decision words
 | DEC-005 | KEEP | the narrowed concept kept, conditional on PRP-002 |
 | DEC-006 | REFRAME | route (d) reclassified from candidate 'illah to form-precedent |
 | DEC-007 | REFRAME | HAFF v0.2 reframed as v0.3 after audit; normative, empirical, and genealogical tracks separated |
+| DEC-008 | NARROW | CLOSE CTR-002 as a premise dispute (2026-12-11) |
+| DEC-009 | KEEP | CTR-001 open; HAFF's independence from it recorded (2026-12-11) |
 
 No decision in this file is a claim that the research is settled: DEC-005 is explicitly conditional on an untested proposition, DEC-007 does not validate HAFF v0.3, and the theory gate remains unpassed (see THY-001 v0.3).
 
