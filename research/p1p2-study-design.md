@@ -1,5 +1,7 @@
 # Study design — testing HAFF's propositions P1 and P2
 
+> **Penanda tergantikan (2026-12-11):** berkas ini **tergantikan** oleh [`praregistrasi-p1-p2-terkunci.md`](praregistrasi-p1-p2-terkunci.md) dan bukan lagi dokumen yang berlaku. Bunyi bonus/IDAQ-short/keputusan terbuka di bawah adalah rancangan awal; desain yang berlaku: lima lengan, tiga bahasa Indonesia/Arab/Inggris Opsi A N total ≈875, tanpa outcome bonus (Keputusan 4c), IDAQ 15 butir skala 0–10, keluarga Holm primer PR1–PR3. Substansi historis berkas ini tidak diubah.
+
 **Status: DESIGN ONLY (2026-12-03, VER-022). Not run, not pre-registered, no data collected.** This document exists so that HAFF v0.2's two untested propositions (THY-001) and DEC-005's accepted falsifier have a concrete, runnable test attached to them instead of remaining slogans. It is written for the project owner's use (e.g., as the empirical arm of a thesis or PhD proposal).
 
 ## The propositions under test

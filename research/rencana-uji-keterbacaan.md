@@ -84,4 +84,4 @@ Sumber rekrutmen: … | Peserta dikeluarkan dari sampel utama: ya
 - Atau: tidak ada revisi material; naskah yang diuji adalah naskah yang dilampirkan.
 ```
 
-Lampiran ini, bersama naskah vignette final tiga bahasa dan catatan kesetaraan makna, menutup butir 3 dan 4 daftar "Sisa sebelum unggah" dokumen pra-registrasi — sesudah amandemen dua bahasa menjadi tiga bahasa disetujui Ahmad. Tanpa lampiran hasil uji dan angka ambang per bahasa, pra-registrasi tidak diunggah.
+Lampiran ini, bersama naskah vignette final tiga bahasa dan catatan kesetaraan makna, menutup butir 3 dan 4 daftar "Sisa sebelum unggah" dokumen pra-registrasi — amandemen dua bahasa menjadi tiga bahasa sudah disetujui Ahmad dan diterapkan ke dokumen terkunci (2026-12-11). Tanpa lampiran hasil uji dan angka ambang per bahasa, pra-registrasi tidak diunggah.

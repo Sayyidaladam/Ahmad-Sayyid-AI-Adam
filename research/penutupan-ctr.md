@@ -2,9 +2,7 @@
 
 > **Catatan koreksi (11 Des 2026):** berkas ini awalnya dibuat dari klon lokal yang tertinggal di DEC-006, sehingga usulan keputusannya bernomor DEC-007/008/009 — bertabrakan dengan DEC-007 yang sudah tercatat di `vault/decisions.md` (2026-12-08, reframe HAFF v0.2 menjadi v0.3 kandidat). Penomoran usulan digeser menjadi DEC-008/009/010 pada 11 Des 2026, dan rujukan status versi disesuaikan ke v0.3 kandidat per DEC-007. Substansi bedah CTR tidak berubah.
 
-> Status 11 Des 2026: DEC-008 dan DEC-009 disetujui Ahmad dan tercatat di vault/decisions.md. Usulan DEC-010 (penahanan nama ukhuwwah) TIDAK disetujui pada keputusan ini dan tetap usulan terbuka; CTR-003 tetap terbuka penuh.
-
-> **Catatan status baru (2026-12-11):** Nomor DEC-010 telah dipakai untuk adopsi HAFF v0.4 kandidat (disetujui Ahmad pada 2026-12-11, tercatat di `vault/decisions.md`). Usulan penahanan nama ukhuwwah yang semula diusulkan sebagai DEC-010 tidak disetujui, tidak memesan nomor, digeser menjadi usulan DEC-011, dan tetap belum disetujui. Rujukan DEC-010 untuk penahanan nama di berkas ini dibaca sebagai usulan DEC-011. Isi bedah di bawah tidak diubah.
+> **Catatan status (2026-12-11):** DEC-008 (tutup CTR-002) dan DEC-009 (CTR-001 tetap terbuka) disetujui Ahmad dan tercatat di `vault/decisions.md`. Usulan penahanan nama ukhuwwah **tidak disetujui**, tidak memesan nomor, dan digeser menjadi **usulan DEC-011** (tetap belum disetujui); nomor DEC-010 dipakai untuk adopsi HAFF v0.4 kandidat. Rujukan DEC-010 untuk penahanan nama di berkas ini dibaca sebagai usulan DEC-011. CTR-003 tetap terbuka. Isi bedah di bawah tidak diubah.
 
 Sumber: kartu kontroversi di `vault/controversies.md` (VER-029), CLM-001/CLM-002, UNC-002/UNC-003, DEC-002 s.d. DEC-007. Berkas ini membedah ketiganya dan mengusulkan bunyi keputusan; ia tidak mencatat keputusan apa pun ke repo. Keputusan tetap milik Ahmad dan, bila diambil, dicatat sebagai entri DEC baru tanpa menimpa yang lama.
 

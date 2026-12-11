@@ -87,6 +87,8 @@ Ganti butir kedua §7 ("Negara/bahasa masuk model …") menjadi:
 > - Bahasa instrumen masuk model sebagai faktor tetap yang dinyatakan di muka (tiga taraf: Indonesia, Arab, Inggris), bersama stratifikasi randomisasi per bahasa. Hasil gabungan adalah analisis utama untuk kontras terencana; hasil per bahasa dilaporkan terpisah di sampingnya, lengkap dengan ukuran efek dan interval kepercayaan per bahasa, dan tidak diratakan diam-diam. Interaksi lengan × bahasa dilaporkan apa adanya; statusnya mengikuti pilihan N di §4 — pada Opsi A eksploratori dan tidak diklaim sebagai uji terkonfirmasi, pada Opsi B sesuai penetapan sebelum unggah. Negara domisili tidak masuk model utama (sampel per negara tidak dirancang dan tidak diklaim mewakili negara mana pun); distribusinya dilaporkan deskriptif per bahasa.
 > - Keluarga kontras yang masuk koreksi Holm tidak berubah oleh amandemen ini: kontras terencana gabungan pada butir pertama bagian ini. Analisis per bahasa dan interaksi berada di luar keluarga itu dan dinyatakan eksploratori, kecuali penetapan lain sebelum unggah pada Opsi B — dan bila dinyatakan terkonfirmasi, keluarga Holm-nya diperluas dan ditulis eksplisit sebelum unggah, bukan sesudah data.
 
+> Catatan penunjuk (2026-12-11): bunyi keluarga Holm di atas adalah bunyi pada saat amandemen tiga bahasa ditulis dan kini tergantikan amandemen keluarga primer PR1–PR3 di dokumen terkunci; berkas ini catatan amandemen historis.
+
 ### 2.9 §8 Ancaman validitas — cakupan budaya dan bahasa, dan waktu rekrutmen
 
 Ganti butir "Cakupan budaya dan bahasa" menjadi:

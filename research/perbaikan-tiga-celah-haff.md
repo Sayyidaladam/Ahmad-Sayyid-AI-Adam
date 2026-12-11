@@ -1,6 +1,6 @@
 # Perbaikan Tiga Celah HAFF — Usulan Siap Masuk Repo
 
-> **Catatan koreksi (11 Des 2026):** berkas ini awalnya menyebut HAFF v0.2 sebagai versi berlaku karena dibuat dari klon lokal yang tertinggal di DEC-006. Status yang benar: HAFF v0.3 kandidat berlaku per DEC-007 (2026-12-08); perbaikan yang diusulkan masuk versi berikutnya (draf v0.4). Substansi berkas tidak berubah.
+> **Catatan koreksi (11 Des 2026):** berkas ini awalnya menyebut HAFF v0.2 sebagai versi berlaku karena dibuat dari klon lokal yang tertinggal di DEC-006. Status yang benar: perbaikan di berkas ini diadopsi lewat DEC-010 (2026-12-11) sebagai klausul HAFF v0.4 kandidat yang kini berlaku (sebelumnya v0.3 kandidat per DEC-007, 2026-12-08); lihat baris status di bawah. Substansi berkas tidak berubah.
 
 Status: **diadopsi**, 11 Desember 2026. Ketiga perbaikan di berkas ini diadopsi lewat DEC-010 (2026-12-11) sebagai klausul HAFF **v0.4 kandidat** dan amandemen kartu PRP-001/MEC-001, tanpa menimpa v0.3 kandidat maupun teks v0.2 (mengikuti `core/versioning.md`). Penjelasan dan pengujian di bawah dipertahankan sebagai catatan alasan adopsi.
 
@@ -83,7 +83,7 @@ P1 dirumuskan tentang praktik komunitas ("duty-of-care practices"), dan mekanism
 Keputusan yang terkandung:
 
 1. **Lantai kewajiban tidak bergantung framing.** Ini yang membuat HAFF lebih dari etika lokal dan konsisten dengan KE-03/KE-09, di mana kewajiban terhadap pengguna bergantung bekerja paling bersih dibaca sebagai kewajiban antar-manusia. Komunitas B yang tidak peduli tidak mengurangi kewajiban vendor; ia hanya menunjukkan salience yang rendah — yang justru adalah fenomena yang P1 prediksi.
-2. **P1 dibaca sempit secara eksplisit.** Yang diuji studi adalah efek framing terhadap salience dan praktik (index, alokasi bonus), bukan keberadaan kewajiban. Ini melindungi hasil positif dari pembacaan berlebihan dan hasil negatif dari pembacaan yang salah arah: P1 gagal berarti framing tidak menggerakkan praktik, bukan berarti kewajiban lantainya tidak ada — kewajiban lantai adalah klaim normatif kerangka, bukan temuan empiris studi.
+2. **P1 dibaca sempit secara eksplisit.** Yang diuji studi adalah efek framing terhadap salience dan praktik (index; penyebutan alokasi bonus di sini historis — outcome bonus dicabut Keputusan 4c, 2026-12-11), bukan keberadaan kewajiban. Ini melindungi hasil positif dari pembacaan berlebihan dan hasil negatif dari pembacaan yang salah arah: P1 gagal berarti framing tidak menggerakkan praktik, bukan berarti kewajiban lantainya tidak ada — kewajiban lantai adalah klaim normatif kerangka, bukan temuan empiris studi.
 3. **Di atas lantai adalah asumsi sukarela yang mengikat pengasumsinya.** Piagam terinstitusi (DEC-006) menciptakan kewajiban tambahan bagi komunitas yang mengadopsinya, lewat tindakannya sendiri. Ini memberi tempat yang tepat bagi tuntutan komunitas A di KE-11: sebagian tuntutannya adalah lantai (berlaku untuk vendor terhadap semua), sebagian adalah piagamnya sendiri (mengikat A, dan vendor hanya sejauh vendor ikut menyepakati piagam itu).
 
 ### Pengujian usulan
