@@ -111,3 +111,15 @@ Produced by running the two adversarial tests that DEC-001 named as its next act
 - **Resulting position:** HAFF v0.3 separates normative, empirical, and genealogical tracks. Its operational construct is procedural non-abandonment in human governance, not moral standing for AI. Safety, law, privacy, user autonomy, and duties to humans override non-abandonment.
 - **Uncertainties:** UNC-002; UNC-003; UNC-004.
 - **Next action:** Owner naming and spelling decision for CTR-003, maqasid dossier in both directions, independent adversarial review, and a preregistered redesign of the P1/P2 study before empirical claims are made.
+
+## DEC-008 — NARROW/CLOSE CTR-002 (2026-12-11)
+
+- **Decision:** NARROW/CLOSE CTR-002.
+- **Bunyi keputusan:** Pertanyaan premis ASM-001 diputuskan dengan pembedaan: kewajiban yang objeknya bukan agen moral adalah struktur yang lazim (CLM-002 diterima pada titik ini); keterarahan kewajiban kepada objeknya adalah CTR-001 dan tetap terbuka. CTR-002 ditutup sebagai sengketa premis; tidak ada perubahan pada HAFF v0.3 kandidat (DEC-007). Bila versi kerangka kelak mengklaim kewajiban timbal balik, CTR-002 dibuka lagi otomatis, mengikuti pola CTR-004.
+- **Sumber/rujukan:** `research/penutupan-ctr.md`, disetujui Ahmad 2026-12-11.
+
+## DEC-009 — KEEP CTR-001 open; HAFF's independence from it recorded (2026-12-11)
+
+- **Decision:** KEEP CTR-001 open; HAFF's independence from it recorded.
+- **Bunyi keputusan:** Keberatan kewajiban tidak langsung belum terjawab; contoh CLM-002 dinilai ulang (wafat lemah, generasi mendatang ambigu, hewan dipersengketakan). HAFF dinyatakan tidak bergantung pada hasil CTR-001 karena kewajibannya dirumuskan sebagai norma perilaku manusia (DEC-003). Yang bergantung pada CTR-001 hanyalah apakah residu P2, bila terbukti empiris, layak dibaca sebagai keterarahan atau cukup sebagai salience; pertanyaan itu tidak diputuskan sebelum data P1/P2 ada.
+- **Sumber/rujukan:** `research/penutupan-ctr.md`, disetujui Ahmad 2026-12-11.
