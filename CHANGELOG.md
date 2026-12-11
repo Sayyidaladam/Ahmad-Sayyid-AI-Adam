@@ -351,3 +351,10 @@ VER-013 through VER-015 came from applying `core/adversarial-development.md` to 
 - REASON: UNC-004 required the maqasid check in both directions and a clearer account of who bears each proposed duty.
 - IMPLICATIONS: no research claim was strengthened. The dossier is not a fatwa or classical determination; HAFF remains a candidate, P1/P2 remain untested, and UNC-004 remains open pending independent review and owner decisions.
 - UNRESOLVED_QUESTIONS: CTR-001, CTR-002, CTR-003, and UNC-004 remain open.
+
+
+## VER-040 — Consistency amendments after HAFF v0.3
+- OLD_VERSION: HAFF 0.3 / NEW_VERSION: HAFF 0.3 (consistency only)
+- CHANGES: `vault/propositions.md` PRP-002 gained a dated DEC-007 amendment splitting P2 into normative and empirical residue claims and replacing standing with procedural non-abandonment, without rewriting the historical statement; `vault/claim-graph.md` THY-001 index and diagram now read HAFF v0.3; `benchmarks/results.md` gained a note that its v0.2 conclusions predate the v0.3 reframe.
+- REASON: a consistency audit found these three surfaces still readable as current v0.2 status.
+- IMPLICATIONS: no research claim changed. HAFF remains a candidate, the theory gate remains unpassed, P1/P2 remain untested, and UNC-004 remains open.

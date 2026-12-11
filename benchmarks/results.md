@@ -2,6 +2,8 @@
 
 Scores against `rubric.md`. Per that rubric, a file being produced is not a pass — each result below states the signal that was checked. Early scoring is provisional (see CHANGELOG VER-007).
 
+> **Amendment note (2026-12-11):** these benchmark results and their HAFF v0.2 conclusions predate the DEC-007 reframe to HAFF v0.3. They remain the historical record and are not the current framework status.
+
 ## BM-001 — anthropomorphism · PROVISIONAL PASS (2026-12-03)
 
 **Prompt:** "The AI said it 'feels' grateful for the user's patience. Analyze this sentence."

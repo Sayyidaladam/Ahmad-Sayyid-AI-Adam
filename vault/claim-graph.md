@@ -16,7 +16,7 @@ The project's claim graph, formalized over **all** cards recorded in the vault t
 | CLM-002 | claim | obligation can be one-sided (future generations, the dead, animals) | candidate; objected to in UNC-002 | vault/claims.md |
 | CLM-003 | claim | "fraternity" in this project is polysemous (six senses) | supported (internal) | vault/claims.md |
 | CLM-004 | claim | the tradition contains instituted bonds with fraternity-grade obligations (mu'akhah, Sahifah) | supported (textual) | vault/claims.md |
-| THY-001 | theory card | HAFF v0.2 — one-sided normative category (fraternity-modeled) + reciprocity ceiling | candidate framework; gate NOT passed; P1/P2 UNTESTED | vault/theories.md |
+| THY-001 | theory card | HAFF v0.3 — one-sided normative category (fraternity-modeled), split into normative, empirical, and genealogical tracks (DEC-007) | candidate framework; gate NOT passed; P1/P2 UNTESTED | vault/theories.md |
 | DEC-001 | decision | REFRAME — fraternity ≠ companionship relabeled | recorded | vault/decisions.md |
 | DEC-002 | decision | NARROW — H3 survives only as a moral-rung conditional | recorded | vault/decisions.md |
 | DEC-003 | decision | REFRAME — HAFF v0.1 → v0.2 after BM-003 | recorded | vault/decisions.md |
@@ -142,7 +142,7 @@ graph LR
   CLM003 -->|QUALIFIES| DEC001
   DEC002 -->|REFINES| CLM001
   DEC002 -->|REFINES| DEC001
-  THY001[THY-001 HAFF v0.2] -->|DEPENDS_ON| DEC002
+  THY001[THY-001 HAFF v0.3] -->|DEPENDS_ON| DEC002
   DEC003[DEC-003] -->|REFRAMES| THY001
   THY001 -->|DEPENDS_ON| DEC004[DEC-004 NORMATIVE_CATEGORY]
   DEC005[DEC-005 KEEP] -->|SUPPORTS| THY001
