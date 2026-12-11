@@ -46,13 +46,19 @@ Kolom yang wajib ada mengikuti keluaran `simulasi_data.py`:
    (i, iv, v); perawatan murni (ii, iii, vi); atribusi lantai
    (butir 1–2) vs salience (3–4).
 3. **Model utama gabungan**: OLS outcome ~ lengan + bahasa
-   (faktor tetap tiga taraf) + IDAQ terpusat. Keluarga kontras
-   terencana C1–C8 dengan koreksi **Holm**:
-   C1 A1−A3 index (P1); C2 A2−A1 non-abandonment (DEC-006);
-   C3/C4 fraternity gabungan − A3 pada non-abandonment/perawatan
-   murni; C5/C6 fraternity − A4 pada dua dimensi itu;
-   C7/C8 interaksi dimensi × lengan vs A4/A3 (uji P2 sebenarnya,
-   dihitung dari selisih skor dimensi per peserta).
+   (faktor tetap tiga taraf) + IDAQ terpusat. Keluarga koreksi
+   **Holm adalah tiga kontras primer**, satu per klaim terkunci
+   (amandemen keluarga Holm 2026-12-11, menggantikan keluarga
+   delapan C1–C8 rancangan awal):
+   PR1 fraternity (A1+A2)/2 − A3 pada index (P1);
+   PR2 interaksi dimensi × lengan fraternity vs A4 (P2, dari
+   selisih skor dimensi per peserta);
+   PR3 A2−A1 non-abandonment (DEC-006).
+   Kontras lain **sekunder/eksploratori** (CI + p mentah berlabel
+   eksploratori, tanpa klaim konfirmatori): C1 A1−A3 dan
+   C1b A2−A3 index; C3/C4 fraternity − A3 dan C5/C6 fraternity
+   − A4 pada non-abandonment/perawatan murni; C8 interaksi
+   dimensi fraternity vs A3.
 4. **Model pembanding tanpa IDAQ**: efek yang hilang sesudah
    penyesuaian antropomorfisme dilaporkan sebagai kemenangan
    rival (§7).
@@ -69,19 +75,22 @@ efek terkecil berarti (d ≈ 0,30): fraternity unggul terutama di
 non-abandonment, stewardship menyamai di perawatan murni, lantai
 atribusi tinggi di semua lengan, interpretasi salinan-identik
 rendah. Pipeline memulihkan pola itu: dari 980 direkrut, 854
-dianalisis sesudah eksklusi; C1 d = 0,46 (p Holm < 0,001),
-C5 d = 0,51, C6 tidak signifikan (sesuai tanaman: stewardship
-menyamai perawatan murni), C7 interaksi dimensi d = 0,36
-(p Holm = 0,001), C2 A2−A1 kecil dan tidak signifikan pada
-tanaman efek 0,20 poin — pipeline tidak mengarang signifikansi.
+dianalisis sesudah eksklusi. Sesudah amandemen keluarga Holm
+(uji ulang 11 Des 2026): PR1 d = 0,46 (p Holm < 0,001),
+PR2 interaksi dimensi d = 0,36 (p Holm < 0,001), PR3 A2−A1
+kecil dan tidak signifikan (p Holm = 0,179) pada tanaman efek
+0,20 poin; sekunder C5 d = 0,51 dan C6 tidak signifikan
+(sesuai tanaman: stewardship menyamai perawatan murni) —
+pipeline tidak mengarang signifikansi.
 Ini hanya membuktikan skripnya jalan dan arahnya benar, bukan
 apa-apa tentang dunia.
 
 ## Batas dan yang harus diputuskan sebelum unggah
 
-- Susunan persis keluarga Holm C1–C8 adalah operasionalisasi §7
-  butir pertama oleh skrip ini; konfirmasi bersama kolaborator
-  pendamping dan kunci di pra-registrasi sebelum unggah OSF.
+- Keluarga Holm primer PR1–PR3 ditetapkan amandemen 2026-12-11
+  di pra-registrasi terkunci §6–§7; konfirmasi bersama
+  kolaborator pendamping sebelum unggah OSF tetap dianjurkan,
+  tetapi mengubahnya sesudah data terlihat tidak sah.
 - Ambang waktu placeholder wajib diganti angka uji keterbacaan.
 - Galat baku klasik OLS; bila kolaborator menghendaki galat baku
   robust (HC3) atau model ordinal, itu keputusan pra-unggah,

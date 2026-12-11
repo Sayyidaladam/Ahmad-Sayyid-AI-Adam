@@ -9,17 +9,21 @@ Menjalankan, berurutan:
    (i, iv, v), perawatan murni (ii, iii, vi); atribusi lantai vs
    salience; interpretasi salinan-identik (A1/A2).
 3. Model utama gabungan: OLS outcome ~ lengan + bahasa (faktor
-   tetap) + IDAQ terpusat. Kontras terencana keluarga Holm:
-     C1 A1-A3 pada index            (P1)
-     C2 A2-A1 pada non-abandonment  (refinement DEC-006)
-     C3 fraternity(A1/A2)-A3 non-abandonment
+   tetap) + IDAQ terpusat. Keluarga Holm adalah tiga kontras
+   primer, satu per klaim terkunci (amandemen keluarga Holm
+   2026-12-11, menggantikan keluarga delapan C1-C8 rancangan awal
+   yang kuasanya pada d=0,30 turun ke ~0,53):
+     PR1 fraternity(A1+A2)/2-A3 pada index        (P1)
+     PR2 interaksi dimensi frat vs A4: C5-C6      (P2)
+     PR3 A2-A1 pada non-abandonment               (DEC-006)
+   Kontras lain sekunder/eksploratori, dilaporkan dengan CI dan
+   p mentah berlabel eksploratori, tanpa klaim konfirmatori:
+     C1 A1-A3 index; C1b A2-A3 index
+     C3 fraternity-A3 non-abandonment
      C4 fraternity-A3 perawatan murni
      C5 fraternity-A4 non-abandonment
      C6 fraternity-A4 perawatan murni
-     C7 interaksi dimensi: C5-C6    (uji P2 vs stewardship)
-     C8 interaksi dimensi: C3-C4    (uji P2 vs partnership)
-   Keluarga ini mengoperasionalkan §7 butir pertama; konfirmasi
-   susunan persisnya bersama kolaborator sebelum unggah OSF.
+     C8 interaksi dimensi: C3-C4    (P2 vs partnership)
 4. Model tanpa penyesuaian IDAQ sebagai pembanding (rival
    antropomorfisme: efek yang hilang sesudah penyesuaian =
    kemenangan rival, §7).
@@ -155,30 +159,51 @@ def planned_contrasts(df: pd.DataFrame, adjust: bool) -> pd.DataFrame:
     for outcome in ["doc_index", "non_abandonment", "pure_care"]:
         X, names = design(df, adjust_idaq=adjust)
         models[outcome] = OLS(X, df[outcome].to_numpy(), names)
+    # (label, keluarga, outcome, bobot lengan)
     specs = [
-        ("C1 A1-A3 index (P1)", "doc_index", {"A1": 1, "A3": -1}),
-        ("C2 A2-A1 non-abandonment (DEC-006)", "non_abandonment", {"A2": 1, "A1": -1}),
-        ("C3 frat-A3 non-abandonment", "non_abandonment", minus(FRAT, {"A3": 1})),
-        ("C4 frat-A3 perawatan murni", "pure_care", minus(FRAT, {"A3": 1})),
-        ("C5 frat-A4 non-abandonment", "non_abandonment", minus(FRAT, {"A4": 1})),
-        ("C6 frat-A4 perawatan murni", "pure_care", minus(FRAT, {"A4": 1})),
+        ("PR1 frat(A1+A2)/2-A3 index (P1)", "primer", "doc_index",
+         minus(FRAT, {"A3": 1})),
+        ("PR3 A2-A1 non-abandonment (DEC-006)", "primer",
+         "non_abandonment", {"A2": 1, "A1": -1}),
+        ("C1 A1-A3 index", "sekunder", "doc_index", {"A1": 1, "A3": -1}),
+        ("C1b A2-A3 index", "sekunder", "doc_index", {"A2": 1, "A3": -1}),
+        ("C3 frat-A3 non-abandonment", "sekunder", "non_abandonment",
+         minus(FRAT, {"A3": 1})),
+        ("C4 frat-A3 perawatan murni", "sekunder", "pure_care",
+         minus(FRAT, {"A3": 1})),
+        ("C5 frat-A4 non-abandonment", "sekunder", "non_abandonment",
+         minus(FRAT, {"A4": 1})),
+        ("C6 frat-A4 perawatan murni", "sekunder", "pure_care",
+         minus(FRAT, {"A4": 1})),
     ]
     rows = []
-    for label, outcome, spec in specs:
+    for label, keluarga, outcome, spec in specs:
         r = models[outcome].contrast(arm_weights(spec))
-        rows.append({"kontras": label, **r})
+        rows.append({"kontras": label, "keluarga": keluarga, **r})
     # Interaksi dimensi x lengan: selisih kontras antar-outcome.
     # Galat baku lewat model selisih skor per peserta (setara dan sah
     # karena kedua subskala diukur pada peserta yang sama).
     df = df.assign(dim_diff=df.non_abandonment - df.pure_care)
     X, names = design(df, adjust_idaq=adjust)
     m = OLS(X, df.dim_diff.to_numpy(), names)
-    for label, spec in [("C7 interaksi dimensi frat vs A4 (P2)", minus(FRAT, {"A4": 1})),
-                        ("C8 interaksi dimensi frat vs A3 (P2)", minus(FRAT, {"A3": 1}))]:
-        rows.append({"kontras": label, **m.contrast(arm_weights(spec))})
+    for label, keluarga, spec in [
+            ("PR2 interaksi dimensi frat vs A4 (P2)", "primer",
+             minus(FRAT, {"A4": 1})),
+            ("C8 interaksi dimensi frat vs A3", "sekunder",
+             minus(FRAT, {"A3": 1}))]:
+        rows.append({"kontras": label, "keluarga": keluarga,
+                     **m.contrast(arm_weights(spec))})
     out = pd.DataFrame(rows)
-    out["p_holm"] = holm(out.p.tolist())
-    return out
+    # Holm hanya atas keluarga primer tiga kontras (amandemen
+    # 2026-12-11); sekunder p mentah berlabel eksploratori.
+    out["p_holm_primer"] = np.nan
+    primer = out.keluarga == "primer"
+    out.loc[primer, "p_holm_primer"] = holm(out.loc[primer, "p"].tolist())
+    order = {"PR1": 0, "PR2": 1, "PR3": 2}
+    out["_urut"] = out.kontras.str.split().str[0].map(
+        lambda k: order.get(k, 3))
+    return out.sort_values(["_urut", "kontras"]).drop(columns="_urut") \
+              .reset_index(drop=True)
 
 
 def fmt(df: pd.DataFrame) -> str:
@@ -209,8 +234,10 @@ def main() -> None:
     for adjust, label in [(True, "utama: + bahasa + IDAQ"),
                           (False, "pembanding: + bahasa, tanpa IDAQ")]:
         res = planned_contrasts(df, adjust)
-        print(f"\n== Kontras terencana, model {label} (keluarga Holm) ==")
-        print(fmt(res[["kontras", "est", "se", "d", "ci_lo", "ci_hi", "p", "p_holm"]]))
+        print(f"\n== Kontras primer (Holm m=3) dan sekunder "
+              f"(eksploratori, p mentah), model {label} ==")
+        print(fmt(res[["kontras", "keluarga", "est", "se", "d",
+                       "ci_lo", "ci_hi", "p", "p_holm_primer"]]))
         res.to_csv(outdir / f"kontras_{'utama' if adjust else 'tanpa_idaq'}.csv",
                    index=False)
 
