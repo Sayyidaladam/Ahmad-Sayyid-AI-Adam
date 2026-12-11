@@ -12,6 +12,22 @@ Dapatkah gagasan moral Islam tentang *ukhuwah* (persaudaraan) diperluas secara b
 
 **Kata kunci:** ukhuwah; 'illah; qiyas; ikatan terinstitusi; etika AI; kategori normatif; HAFF; maqasid
 
+## Abstract
+
+> *Draf terjemahan, wajib tinjauan penutur/ahli sebelum diajukan (target utama: AAR Annual Meeting 2027, sesi daring Juni; CFP dibuka 25 Januari 2027).*
+
+Can the Islamic moral idea of *ukhuwah* (fraternity) be meaningfully extended to human–artificial intelligence (AI) relations? This article answers by refusing to presume the answer. Tracing the Qur'anic field of *ikhwah/ukhuwah* and its classical exegesis identifies the candidate *'illah* (operative ground) of normative ukhuwah — shared faith and shared human origin — neither of which present-day AI possesses, so analogical extension (*qiyas*) fails and the typology of *ukhuwah islamiyyah*, *wataniyyah*, and *insaniyyah* does not absorb the AI case (DEC-004). The reconstructive route through classical instituted bonds (*mu'akhah* and the Charter of Medina) supports only the form, not the object: every such bond joined parties able to bear obligations, whereas AI cannot (DEC-006). What survives is a deliberately instituted one-sided normative category for human conduct — care, honesty, and non-abandonment modelled on the grammar of fraternity without presuming AI consciousness or moral status. The article states its framework (HAFF v0.4, a candidate framework, DEC-010), its untested propositions, its open disputes (CTR-001 under DEC-009; CTR-003, including naming), a December 2026 edge-case benchmark (eleven constructed cases, three clean passes, three failures, five partial or ambiguous, self-assessed), and a falsifier accepted in advance: if fraternity framing produces no practical difference beyond stewardship, the category collapses into stewardship and must be abandoned (DEC-005).
+
+**Keywords:** ukhuwah; 'illah; qiyas; instituted bonds; AI ethics; normative category; HAFF; maqasid
+
+## الملخص
+
+> *مسودة ترجمة، تستلزم مراجعة ناطق/خبير قبل التقديم.*
+
+هل يمكن توسيع فكرة الأخوّة الأخلاقية في الإسلام توسيعًا ذا معنى لتشمل علاقات الإنسان بالذكاء الاصطناعي؟ يجيب هذا المقال برفض افتراض الجواب سلفًا. فتتبّع الحقل القرآني لمفردتي «إخوة/أخوّة» وتفسيرهما الكلاسيكي يُظهر علّة الأخوّة المعيارية المرشّحة — الإيمان المشترك والأصل الإنساني المشترك — وكلاهما لا يملكه الذكاء الاصطناعي الراهن، فيسقط التوسيع القياسي، ولا تستوعب أنماط الأخوّة الإسلامية والوطنية والإنسانية حالةَ الذكاء الاصطناعي (DEC-004). أما مسار إعادة البناء عبر الروابط المؤسَّسة الكلاسيكية (المؤاخاة وصحيفة المدينة) فيدعم الشكل دون الموضوع: فكل رابط منها جمع أطرافًا قادرة على تحمّل الالتزامات، بينما الذكاء الاصطناعي عاجز عن ذلك (DEC-006). وما يبقى هو فئة معيارية أحادية الجانب تُؤسَّس عن قصد لسلوك الإنسان — رعاية وصدق وعدم تخلٍّ على غرار نحو الأخوّة، دون افتراض وعي للذكاء الاصطناعي أو مكانة أخلاقية له. يعرض المقال إطاره (HAFF v0.4، إطار مرشّح، DEC-010) وقضاياه غير المختبرة ونزاعاته المفتوحة (CTR-001 وفق DEC-009؛ وCTR-003 بما فيه التسمية) ومعيار حالات حدّية من كانون الأول/ديسمبر ٢٠٢٦ (إحدى عشرة حالة مُنشأة، ثلاث ناجحة بوضوح وثلاث فاشلة وخمس جزئية أو ملتبسة، بتقييم ذاتي) ومُبطِلًا مقبولًا سلفًا: إن لم يُحدث تأطير الأخوّة فرقًا عمليًا يتجاوز الاستخلاف/الأمانة، انهارت الفئة إلى الاستخلاف ووجب تركها (DEC-005).
+
+**الكلمات المفتاحية:** الأخوّة؛ العلّة؛ القياس؛ الروابط المؤسَّسة؛ أخلاقيات الذكاء الاصطناعي؛ الفئة المعيارية؛ HAFF؛ المقاصد
+
 ## 1. Pendahuluan: pertanyaan dan disiplin
 
 Pertanyaan sentral proyek ini: dapatkah gagasan moral dan relasional tentang persaudaraan (*fraternity*) direkonstruksi secara bermakna untuk relasi manusia–AI tanpa berpura-pura AI adalah manusia biologis dan tanpa mengandaikan kesadaran AI (`UKHUWAH-DZAKAIYAH.md`)? Dua penolakan terkandung di dalamnya. Pertama, tidak ada argumen di sini yang berdiri di atas premis bahwa AI merasa, menderita, atau memegang klaim moral. Kedua, kriteria suksesnya bukan membuktikan gagasan awal benar, melainkan menemukan sejauh mana ia bertahan diuji dengan alat tradisinya sendiri — dan mencatat di mana ia gugur. Konsep ini dinyatakan sejak awal sebagai konsep riset, bukan doktrin mapan, teori ilmiah, atau kategori Islam klasik, dan artikel ini mempertahankan status itu sampai akhir.
