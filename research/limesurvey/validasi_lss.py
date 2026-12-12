@@ -38,6 +38,23 @@ for lang in ("id", "ar", "en"):
             sum(1 for a in attrs if a["attribute"] == "random_order") == 4,
         "interp tanpa random_order": True,
     }
+    # randomisasi blok seimbang (least-filled, StatFunctions)
+    by_title = {q["title"]: q for q in qs}
+    hidden_qids = {a["qid"] for a in attrs if a["attribute"] == "hidden"}
+    checks["cnt_a1..a5 statCountIf submitted=0"] = all(
+        f'statCountIf(arm_rand.sgqa, "{i}", 0)' in by_title[f"cnt_a{i}"]["question"]
+        for i in range(1, 6))
+    checks["prio_a1..a5 rand prioritas"] = all(
+        "rand(1, 1000000)" in by_title[f"prio_a{i}"]["question"]
+        for i in range(1, 6))
+    checks["cnt/prio tersembunyi di grup screen"] = all(
+        by_title[f"{p}_a{i}"]["qid"] in hidden_qids
+        and by_title[f"{p}_a{i}"]["gid"] == "2"
+        for p in ("cnt", "prio") for i in range(1, 6))
+    arm_expr = by_title["arm_rand"]["question"]
+    checks["arm_rand least-filled membeku, bukan rand(1,5)"] = (
+        "is_empty(self)" in arm_expr and "min(cnt_a1" in arm_expr
+        and "rand(1,5)" not in arm_expr and "rand(1, 5)" not in arm_expr)
     # relevance merujuk title yang ada
     title_set = set(titles)
     refs = set()

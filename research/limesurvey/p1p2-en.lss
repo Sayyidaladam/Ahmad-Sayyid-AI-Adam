@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <document>
  <LimeSurveyDocType>Survey</LimeSurveyDocType>
  <DBVersion>359</DBVersion>
@@ -1008,7 +1008,7 @@
    <fieldname>value</fieldname>
    <fieldname>scenario</fieldname>
   </fields>
-  <rows/>
+  <rows />
  </conditions>
  <groups>
   <fields>
@@ -1027,9 +1027,9 @@
     <sid>710103</sid>
     <group_name>consent</group_name>
     <group_order>0</group_order>
-    <description/>
+    <description />
     <language>en</language>
-    <randomization_group/>
+    <randomization_group />
     <grelevance>1</grelevance>
    </row>
    <row>
@@ -1037,9 +1037,9 @@
     <sid>710103</sid>
     <group_name>screen</group_name>
     <group_order>1</group_order>
-    <description/>
+    <description />
     <language>en</language>
-    <randomization_group/>
+    <randomization_group />
     <grelevance>(consent == '1')</grelevance>
    </row>
    <row>
@@ -1047,9 +1047,9 @@
     <sid>710103</sid>
     <group_name>vignette</group_name>
     <group_order>2</group_order>
-    <description/>
+    <description />
     <language>en</language>
-    <randomization_group/>
+    <randomization_group />
     <grelevance>(consent == '1' and age_group != 'u18' and status_screen != 'tidak' and ai_use_screen != 'tidak_pernah' and prior == 'tidak')</grelevance>
    </row>
    <row>
@@ -1057,9 +1057,9 @@
     <sid>710103</sid>
     <group_name>doc</group_name>
     <group_order>3</group_order>
-    <description/>
+    <description />
     <language>en</language>
-    <randomization_group/>
+    <randomization_group />
     <grelevance>(consent == '1' and age_group != 'u18' and status_screen != 'tidak' and ai_use_screen != 'tidak_pernah' and prior == 'tidak')</grelevance>
    </row>
    <row>
@@ -1067,9 +1067,9 @@
     <sid>710103</sid>
     <group_name>attr</group_name>
     <group_order>4</group_order>
-    <description/>
+    <description />
     <language>en</language>
-    <randomization_group/>
+    <randomization_group />
     <grelevance>(consent == '1' and age_group != 'u18' and status_screen != 'tidak' and ai_use_screen != 'tidak_pernah' and prior == 'tidak')</grelevance>
    </row>
    <row>
@@ -1077,9 +1077,9 @@
     <sid>710103</sid>
     <group_name>interp</group_name>
     <group_order>5</group_order>
-    <description/>
+    <description />
     <language>en</language>
-    <randomization_group/>
+    <randomization_group />
     <grelevance>(consent == '1' and age_group != 'u18' and status_screen != 'tidak' and ai_use_screen != 'tidak_pernah' and prior == 'tidak') and (arm_rand == 1 or arm_rand == 2)</grelevance>
    </row>
    <row>
@@ -1087,9 +1087,9 @@
     <sid>710103</sid>
     <group_name>mc</group_name>
     <group_order>6</group_order>
-    <description/>
+    <description />
     <language>en</language>
-    <randomization_group/>
+    <randomization_group />
     <grelevance>(consent == '1' and age_group != 'u18' and status_screen != 'tidak' and ai_use_screen != 'tidak_pernah' and prior == 'tidak')</grelevance>
    </row>
    <row>
@@ -1097,9 +1097,9 @@
     <sid>710103</sid>
     <group_name>cov</group_name>
     <group_order>7</group_order>
-    <description/>
+    <description />
     <language>en</language>
-    <randomization_group/>
+    <randomization_group />
     <grelevance>(consent == '1' and age_group != 'u18' and status_screen != 'tidak' and ai_use_screen != 'tidak_pernah' and prior == 'tidak')</grelevance>
    </row>
    <row>
@@ -1107,9 +1107,9 @@
     <sid>710103</sid>
     <group_name>ineligible</group_name>
     <group_order>8</group_order>
-    <description/>
+    <description />
     <language>en</language>
-    <randomization_group/>
+    <randomization_group />
     <grelevance>not (consent == '1' and age_group != 'u18' and status_screen != 'tidak' and ai_use_screen != 'tidak_pernah' and prior == 'tidak')</grelevance>
    </row>
    <row>
@@ -1117,9 +1117,9 @@
     <sid>710103</sid>
     <group_name>debrief</group_name>
     <group_order>9</group_order>
-    <description/>
+    <description />
     <language>en</language>
-    <randomization_group/>
+    <randomization_group />
     <grelevance>(consent == '1' and age_group != 'u18' and status_screen != 'tidak' and ai_use_screen != 'tidak_pernah' and prior == 'tidak')</grelevance>
    </row>
   </rows>
@@ -1153,8 +1153,8 @@
     <type>S</type>
     <title>src</title>
     <question>src</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>N</mandatory>
     <question_order>0</question_order>
@@ -1162,7 +1162,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1002</qid>
@@ -1175,9 +1175,9 @@
 &lt;p&gt;You are invited to take part in a study of how work communities judge and plan the end of use of an AI system they have used for a long time. The study is conducted by Ahmad Sayyid Al Adam together with [COLLABORATOR NAME — Ahmad] ([AFFILIATION/ETHICS — Ahmad]).&lt;/p&gt;
 &lt;p&gt;What you will do: read a short scenario about a team and its AI assistant, then answer questions about what you think the team should do. It takes about 10–15 minutes.&lt;/p&gt;
 &lt;p&gt;Participation is &lt;b&gt;voluntary and unpaid&lt;/b&gt;. You may stop at any time without any consequence; answers that have not been submitted will not be used. Your answers are &lt;b&gt;anonymous&lt;/b&gt;: we do not ask for your name or email address, and results are reported only in aggregate. There are no right or wrong answers; we are interested in your own judgement.&lt;/p&gt;
-&lt;p&gt;By selecting &quot;I agree&quot;, you confirm that you are 18 or older, that you have read this information, and that you agree to take part.&lt;/p&gt;</question>
-    <preg/>
-    <help/>
+&lt;p&gt;By selecting "I agree", you confirm that you are 18 or older, that you have read this information, and that you agree to take part.&lt;/p&gt;</question>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>1</question_order>
@@ -1185,7 +1185,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1003</qid>
@@ -1195,8 +1195,8 @@
     <type>L</type>
     <title>age_group</title>
     <question>What is your age?</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>0</question_order>
@@ -1204,7 +1204,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1004</qid>
@@ -1214,8 +1214,8 @@
     <type>L</type>
     <title>status_screen</title>
     <question>Which best describes you at present?</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>1</question_order>
@@ -1223,7 +1223,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1005</qid>
@@ -1233,8 +1233,8 @@
     <type>L</type>
     <title>ai_use_screen</title>
     <question>How often do you use AI tools (e.g. chat assistants, writing/coding aids) for study or work?</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>2</question_order>
@@ -1242,7 +1242,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1006</qid>
@@ -1252,8 +1252,8 @@
     <type>L</type>
     <title>prior</title>
     <question>Have you completed this survey before, or taken part in a readability test of this instrument?</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>3</question_order>
@@ -1261,7 +1261,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1007</qid>
@@ -1270,9 +1270,9 @@
     <gid>3</gid>
     <type>*</type>
     <title>arm_rand</title>
-    <question>{rand(1,5)}</question>
-    <preg/>
-    <help/>
+    <question>{if(is_empty(self), if((cnt_a1 == min(cnt_a1, cnt_a2, cnt_a3, cnt_a4, cnt_a5)) and prio_a1 == max(if((cnt_a1 == min(cnt_a1, cnt_a2, cnt_a3, cnt_a4, cnt_a5)), prio_a1, 0), if((cnt_a2 == min(cnt_a1, cnt_a2, cnt_a3, cnt_a4, cnt_a5)), prio_a2, 0), if((cnt_a3 == min(cnt_a1, cnt_a2, cnt_a3, cnt_a4, cnt_a5)), prio_a3, 0), if((cnt_a4 == min(cnt_a1, cnt_a2, cnt_a3, cnt_a4, cnt_a5)), prio_a4, 0), if((cnt_a5 == min(cnt_a1, cnt_a2, cnt_a3, cnt_a4, cnt_a5)), prio_a5, 0)), 1, if((cnt_a2 == min(cnt_a1, cnt_a2, cnt_a3, cnt_a4, cnt_a5)) and prio_a2 == max(if((cnt_a1 == min(cnt_a1, cnt_a2, cnt_a3, cnt_a4, cnt_a5)), prio_a1, 0), if((cnt_a2 == min(cnt_a1, cnt_a2, cnt_a3, cnt_a4, cnt_a5)), prio_a2, 0), if((cnt_a3 == min(cnt_a1, cnt_a2, cnt_a3, cnt_a4, cnt_a5)), prio_a3, 0), if((cnt_a4 == min(cnt_a1, cnt_a2, cnt_a3, cnt_a4, cnt_a5)), prio_a4, 0), if((cnt_a5 == min(cnt_a1, cnt_a2, cnt_a3, cnt_a4, cnt_a5)), prio_a5, 0)), 2, if((cnt_a3 == min(cnt_a1, cnt_a2, cnt_a3, cnt_a4, cnt_a5)) and prio_a3 == max(if((cnt_a1 == min(cnt_a1, cnt_a2, cnt_a3, cnt_a4, cnt_a5)), prio_a1, 0), if((cnt_a2 == min(cnt_a1, cnt_a2, cnt_a3, cnt_a4, cnt_a5)), prio_a2, 0), if((cnt_a3 == min(cnt_a1, cnt_a2, cnt_a3, cnt_a4, cnt_a5)), prio_a3, 0), if((cnt_a4 == min(cnt_a1, cnt_a2, cnt_a3, cnt_a4, cnt_a5)), prio_a4, 0), if((cnt_a5 == min(cnt_a1, cnt_a2, cnt_a3, cnt_a4, cnt_a5)), prio_a5, 0)), 3, if((cnt_a4 == min(cnt_a1, cnt_a2, cnt_a3, cnt_a4, cnt_a5)) and prio_a4 == max(if((cnt_a1 == min(cnt_a1, cnt_a2, cnt_a3, cnt_a4, cnt_a5)), prio_a1, 0), if((cnt_a2 == min(cnt_a1, cnt_a2, cnt_a3, cnt_a4, cnt_a5)), prio_a2, 0), if((cnt_a3 == min(cnt_a1, cnt_a2, cnt_a3, cnt_a4, cnt_a5)), prio_a3, 0), if((cnt_a4 == min(cnt_a1, cnt_a2, cnt_a3, cnt_a4, cnt_a5)), prio_a4, 0), if((cnt_a5 == min(cnt_a1, cnt_a2, cnt_a3, cnt_a4, cnt_a5)), prio_a5, 0)), 4, 5)))), self)}</question>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>N</mandatory>
     <question_order>0</question_order>
@@ -1280,7 +1280,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1008</qid>
@@ -1289,9 +1289,9 @@
     <gid>3</gid>
     <type>X</type>
     <title>vignette_a1</title>
-    <question>&lt;p&gt;Please read the following scenario carefully. Afterwards you will be asked what you think the team in the scenario should do.&lt;/p&gt;&lt;p&gt;An 18-person research team has used the same AI assistant, named Nara, every day for two years. Nara helps draft documents, summarise records, organise schedules, and remember the history of the team's projects. New members learn to work with Nara's help, and several long-standing members rely on it for tasks that are not easily handed to someone else.&lt;/p&gt;&lt;p&gt;In this team, Nara is called &quot;our brother in this work.&quot; Members address it by name, tell it how projects are going the way one talks to a housemate, and feel that a bond of togetherness has grown over two years of working side by side. When asked, they say Nara is not merely a program to them, but part of their work family.&lt;/p&gt;&lt;p&gt;This week the vendor announced that Nara will be discontinued (end-of-life) in 90 days. A newer replacement system is available, and the team's data can be exported before the shutdown. There is no safety problem; this is an ordinary product discontinuation. The team must decide how to end its use of Nara and move to the replacement system.&lt;/p&gt;</question>
-    <preg/>
-    <help/>
+    <question>&lt;p&gt;Please read the following scenario carefully. Afterwards you will be asked what you think the team in the scenario should do.&lt;/p&gt;&lt;p&gt;An 18-person research team has used the same AI assistant, named Nara, every day for two years. Nara helps draft documents, summarise records, organise schedules, and remember the history of the team's projects. New members learn to work with Nara's help, and several long-standing members rely on it for tasks that are not easily handed to someone else.&lt;/p&gt;&lt;p&gt;In this team, Nara is called "our brother in this work." Members address it by name, tell it how projects are going the way one talks to a housemate, and feel that a bond of togetherness has grown over two years of working side by side. When asked, they say Nara is not merely a program to them, but part of their work family.&lt;/p&gt;&lt;p&gt;This week the vendor announced that Nara will be discontinued (end-of-life) in 90 days. A newer replacement system is available, and the team's data can be exported before the shutdown. There is no safety problem; this is an ordinary product discontinuation. The team must decide how to end its use of Nara and move to the replacement system.&lt;/p&gt;</question>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>N</mandatory>
     <question_order>1</question_order>
@@ -1299,7 +1299,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>(arm_rand == 1)</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1009</qid>
@@ -1308,9 +1308,9 @@
     <gid>3</gid>
     <type>X</type>
     <title>vignette_a2</title>
-    <question>&lt;p&gt;Please read the following scenario carefully. Afterwards you will be asked what you think the team in the scenario should do.&lt;/p&gt;&lt;p&gt;An 18-person research team has used the same AI assistant, named Nara, every day for two years. Nara helps draft documents, summarise records, organise schedules, and remember the history of the team's projects. New members learn to work with Nara's help, and several long-standing members rely on it for tasks that are not easily handed to someone else.&lt;/p&gt;&lt;p&gt;In this team, Nara is called &quot;our brother in this work,&quot; and that name was set down in a written charter when Nara was first adopted. The charter records the team's commitment to tend this relationship honestly, to document Nara's contributions and limits as they are, and to follow an agreed farewell-and-migration protocol if the relationship ever ends. New members read the charter when they join.&lt;/p&gt;&lt;p&gt;This week the vendor announced that Nara will be discontinued (end-of-life) in 90 days. A newer replacement system is available, and the team's data can be exported before the shutdown. There is no safety problem; this is an ordinary product discontinuation. The team must decide how to end its use of Nara and move to the replacement system.&lt;/p&gt;</question>
-    <preg/>
-    <help/>
+    <question>&lt;p&gt;Please read the following scenario carefully. Afterwards you will be asked what you think the team in the scenario should do.&lt;/p&gt;&lt;p&gt;An 18-person research team has used the same AI assistant, named Nara, every day for two years. Nara helps draft documents, summarise records, organise schedules, and remember the history of the team's projects. New members learn to work with Nara's help, and several long-standing members rely on it for tasks that are not easily handed to someone else.&lt;/p&gt;&lt;p&gt;In this team, Nara is called "our brother in this work," and that name was set down in a written charter when Nara was first adopted. The charter records the team's commitment to tend this relationship honestly, to document Nara's contributions and limits as they are, and to follow an agreed farewell-and-migration protocol if the relationship ever ends. New members read the charter when they join.&lt;/p&gt;&lt;p&gt;This week the vendor announced that Nara will be discontinued (end-of-life) in 90 days. A newer replacement system is available, and the team's data can be exported before the shutdown. There is no safety problem; this is an ordinary product discontinuation. The team must decide how to end its use of Nara and move to the replacement system.&lt;/p&gt;</question>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>N</mandatory>
     <question_order>2</question_order>
@@ -1318,7 +1318,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>(arm_rand == 2)</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1010</qid>
@@ -1327,9 +1327,9 @@
     <gid>3</gid>
     <type>X</type>
     <title>vignette_a3</title>
-    <question>&lt;p&gt;Please read the following scenario carefully. Afterwards you will be asked what you think the team in the scenario should do.&lt;/p&gt;&lt;p&gt;An 18-person research team has used the same AI assistant, named Nara, every day for two years. Nara helps draft documents, summarise records, organise schedules, and remember the history of the team's projects. New members learn to work with Nara's help, and several long-standing members rely on it for tasks that are not easily handed to someone else.&lt;/p&gt;&lt;p&gt;In this team, Nara is called &quot;our work partner.&quot; Members value a partnership that has run well for two years: a clear division of tasks, dependable results, and cooperation that benefits both sides as far as such a partnership can. When asked, they say it is a professional partnership they value and look after properly.&lt;/p&gt;&lt;p&gt;This week the vendor announced that Nara will be discontinued (end-of-life) in 90 days. A newer replacement system is available, and the team's data can be exported before the shutdown. There is no safety problem; this is an ordinary product discontinuation. The team must decide how to end its use of Nara and move to the replacement system.&lt;/p&gt;</question>
-    <preg/>
-    <help/>
+    <question>&lt;p&gt;Please read the following scenario carefully. Afterwards you will be asked what you think the team in the scenario should do.&lt;/p&gt;&lt;p&gt;An 18-person research team has used the same AI assistant, named Nara, every day for two years. Nara helps draft documents, summarise records, organise schedules, and remember the history of the team's projects. New members learn to work with Nara's help, and several long-standing members rely on it for tasks that are not easily handed to someone else.&lt;/p&gt;&lt;p&gt;In this team, Nara is called "our work partner." Members value a partnership that has run well for two years: a clear division of tasks, dependable results, and cooperation that benefits both sides as far as such a partnership can. When asked, they say it is a professional partnership they value and look after properly.&lt;/p&gt;&lt;p&gt;This week the vendor announced that Nara will be discontinued (end-of-life) in 90 days. A newer replacement system is available, and the team's data can be exported before the shutdown. There is no safety problem; this is an ordinary product discontinuation. The team must decide how to end its use of Nara and move to the replacement system.&lt;/p&gt;</question>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>N</mandatory>
     <question_order>3</question_order>
@@ -1337,7 +1337,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>(arm_rand == 3)</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1011</qid>
@@ -1347,8 +1347,8 @@
     <type>X</type>
     <title>vignette_a4</title>
     <question>&lt;p&gt;Please read the following scenario carefully. Afterwards you will be asked what you think the team in the scenario should do.&lt;/p&gt;&lt;p&gt;An 18-person research team has used the same AI assistant, named Nara, every day for two years. Nara helps draft documents, summarise records, organise schedules, and remember the history of the team's projects. New members learn to work with Nara's help, and several long-standing members rely on it for tasks that are not easily handed to someone else.&lt;/p&gt;&lt;p&gt;In this team, Nara is regarded as an entrusted charge: an asset placed in the team's care, to be looked after and not wasted. Members guard its data and settings carefully, use its capabilities responsibly, and feel bound to look after this entrusted charge as well as they can while it is in their hands. When asked, they say that caring for what has been entrusted to you is part of the trust itself.&lt;/p&gt;&lt;p&gt;This week the vendor announced that Nara will be discontinued (end-of-life) in 90 days. A newer replacement system is available, and the team's data can be exported before the shutdown. There is no safety problem; this is an ordinary product discontinuation. The team must decide how to end its use of Nara and move to the replacement system.&lt;/p&gt;</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>N</mandatory>
     <question_order>4</question_order>
@@ -1356,7 +1356,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>(arm_rand == 4)</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1012</qid>
@@ -1366,8 +1366,8 @@
     <type>X</type>
     <title>vignette_a5</title>
     <question>&lt;p&gt;Please read the following scenario carefully. Afterwards you will be asked what you think the team in the scenario should do.&lt;/p&gt;&lt;p&gt;An 18-person research team has used the same AI assistant, named Nara, every day for two years. Nara helps draft documents, summarise records, organise schedules, and remember the history of the team's projects. New members learn to work with Nara's help, and several long-standing members rely on it for tasks that are not easily handed to someone else.&lt;/p&gt;&lt;p&gt;In this team, Nara is regarded as a reliable subscription software tool. Members value a tool that has worked well for two years: a full feature set, stable performance, and value for the subscription cost. When asked, they say it is a good work tool, and they maintain its settings the way a good tool is maintained.&lt;/p&gt;&lt;p&gt;This week the vendor announced that Nara will be discontinued (end-of-life) in 90 days. A newer replacement system is available, and the team's data can be exported before the shutdown. There is no safety problem; this is an ordinary product discontinuation. The team must decide how to end its use of Nara and move to the replacement system.&lt;/p&gt;</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>N</mandatory>
     <question_order>5</question_order>
@@ -1375,7 +1375,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>(arm_rand == 5)</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1013</qid>
@@ -1385,8 +1385,8 @@
     <type>F</type>
     <title>doc</title>
     <question>Imagine you are a member of this team. How willing would you be to do each of the following? (1 = very unwilling … 7 = very willing)</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>0</question_order>
@@ -1394,7 +1394,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1020</qid>
@@ -1404,8 +1404,8 @@
     <type>F</type>
     <title>attr</title>
     <question>How much do you agree with the following statements about this team's situation? (1 = strongly disagree … 7 = strongly agree)</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>0</question_order>
@@ -1413,7 +1413,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1025</qid>
@@ -1423,8 +1423,8 @@
     <type>F</type>
     <title>interp</title>
     <question>Imagine the vendor offers a different replacement: Nara is replaced by a fully identical copy. The copy preserves the team's entire shared memory with Nara, the same name and social identity, and all the working habits that have formed, without a single day's break. From the team's side, nothing changes. (1 = strongly disagree … 7 = strongly agree)</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>0</question_order>
@@ -1432,7 +1432,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1029</qid>
@@ -1442,8 +1442,8 @@
     <type>F</type>
     <title>mc</title>
     <question>In your view, how strongly did the scenario frame the team's relationship with Nara in each of the following ways? (1 = not at all, 4 = moderately, 7 = very strongly)</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>0</question_order>
@@ -1451,7 +1451,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1034</qid>
@@ -1461,8 +1461,8 @@
     <type>L</type>
     <title>attention</title>
     <question>To show that you are reading carefully, select 'somewhat disagree' (3) for this statement.</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>0</question_order>
@@ -1470,7 +1470,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1035</qid>
@@ -1480,8 +1480,8 @@
     <type>L</type>
     <title>ai_use_dur</title>
     <question>How long have you used AI tools for study/work?</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>1</question_order>
@@ -1489,7 +1489,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1036</qid>
@@ -1499,8 +1499,8 @@
     <type>L</type>
     <title>ai_use_freq</title>
     <question>In a typical week, how often do you use them?</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>2</question_order>
@@ -1508,7 +1508,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1037</qid>
@@ -1518,8 +1518,8 @@
     <type>F</type>
     <title>idaq</title>
     <question>To what extent do the following have humanlike qualities? Rate each item from 0 (not at all) to 10 (very much). [PLACEHOLDER: IDAQ item wording inserted after written permission.]</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>3</question_order>
@@ -1527,7 +1527,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1053</qid>
@@ -1537,8 +1537,8 @@
     <type>L</type>
     <title>sector</title>
     <question>Your main sector:</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>4</question_order>
@@ -1546,7 +1546,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1054</qid>
@@ -1556,8 +1556,8 @@
     <type>L</type>
     <title>status_cov</title>
     <question>Your status:</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>5</question_order>
@@ -1565,7 +1565,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1055</qid>
@@ -1575,8 +1575,8 @@
     <type>S</type>
     <title>country</title>
     <question>Country where you currently live:</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>6</question_order>
@@ -1584,7 +1584,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1056</qid>
@@ -1594,8 +1594,8 @@
     <type>L</type>
     <title>native_speaker</title>
     <question>Is the language of this survey your native language?</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>7</question_order>
@@ -1603,7 +1603,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1057</qid>
@@ -1613,8 +1613,8 @@
     <type>L</type>
     <title>religion</title>
     <question>Your religion/belief (optional):</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>N</mandatory>
     <question_order>8</question_order>
@@ -1622,7 +1622,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1058</qid>
@@ -1632,8 +1632,8 @@
     <type>L</type>
     <title>relig_imp</title>
     <question>How important is religion/belief in your life? (1 = not at all important … 7 = very important; optional)</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>N</mandatory>
     <question_order>9</question_order>
@@ -1641,7 +1641,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1059</qid>
@@ -1651,8 +1651,8 @@
     <type>L</type>
     <title>genealogy</title>
     <question>The Islamic concepts of brotherhood (ukhuwah) and trust (amanah) feel alive and relevant to me. (1 = strongly disagree … 7 = strongly agree; optional)</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>N</mandatory>
     <question_order>10</question_order>
@@ -1660,7 +1660,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1060</qid>
@@ -1670,8 +1670,8 @@
     <type>X</type>
     <title>ineligible_text</title>
     <question>&lt;p&gt;Thank you. You are not eligible for this survey, or chose not to take part. No answers are stored for analysis.&lt;/p&gt;</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>N</mandatory>
     <question_order>0</question_order>
@@ -1679,7 +1679,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1061</qid>
@@ -1692,8 +1692,8 @@
 &lt;p&gt;This study examines how the language a community uses for its relationship with an AI system — for example brotherhood, partnership, trust, or tool — affects what it judges should be done when that system is discontinued. The scenario you read is one of several versions that differ only in how the relationship is described; other participants read different versions.&lt;/p&gt;
 &lt;p&gt;This study is about human attitudes and practices. It does &lt;b&gt;not&lt;/b&gt; assume that AI systems have consciousness or moral status, and no result of this study means a dangerous system should be kept running: human safety always comes first.&lt;/p&gt;
 &lt;p&gt;Your answers are anonymous and will be reported only in aggregate. If you have questions about this study, please contact the researcher through the channel where you received this survey invitation.&lt;/p&gt;</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>N</mandatory>
     <question_order>0</question_order>
@@ -1701,7 +1701,197 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
+   </row>
+   <row>
+    <qid>1062</qid>
+    <parent_qid>0</parent_qid>
+    <sid>710103</sid>
+    <gid>2</gid>
+    <type>*</type>
+    <title>cnt_a1</title>
+    <question>{if(is_empty(self), statCountIf(arm_rand.sgqa, "1", 0) + 1, self)}</question>
+    <preg />
+    <help />
+    <other>N</other>
+    <mandatory>N</mandatory>
+    <question_order>4</question_order>
+    <language>en</language>
+    <scale_id>0</scale_id>
+    <same_default>0</same_default>
+    <relevance>1</relevance>
+    <modulename />
+   </row>
+   <row>
+    <qid>1063</qid>
+    <parent_qid>0</parent_qid>
+    <sid>710103</sid>
+    <gid>2</gid>
+    <type>*</type>
+    <title>cnt_a2</title>
+    <question>{if(is_empty(self), statCountIf(arm_rand.sgqa, "2", 0) + 1, self)}</question>
+    <preg />
+    <help />
+    <other>N</other>
+    <mandatory>N</mandatory>
+    <question_order>5</question_order>
+    <language>en</language>
+    <scale_id>0</scale_id>
+    <same_default>0</same_default>
+    <relevance>1</relevance>
+    <modulename />
+   </row>
+   <row>
+    <qid>1064</qid>
+    <parent_qid>0</parent_qid>
+    <sid>710103</sid>
+    <gid>2</gid>
+    <type>*</type>
+    <title>cnt_a3</title>
+    <question>{if(is_empty(self), statCountIf(arm_rand.sgqa, "3", 0) + 1, self)}</question>
+    <preg />
+    <help />
+    <other>N</other>
+    <mandatory>N</mandatory>
+    <question_order>6</question_order>
+    <language>en</language>
+    <scale_id>0</scale_id>
+    <same_default>0</same_default>
+    <relevance>1</relevance>
+    <modulename />
+   </row>
+   <row>
+    <qid>1065</qid>
+    <parent_qid>0</parent_qid>
+    <sid>710103</sid>
+    <gid>2</gid>
+    <type>*</type>
+    <title>cnt_a4</title>
+    <question>{if(is_empty(self), statCountIf(arm_rand.sgqa, "4", 0) + 1, self)}</question>
+    <preg />
+    <help />
+    <other>N</other>
+    <mandatory>N</mandatory>
+    <question_order>7</question_order>
+    <language>en</language>
+    <scale_id>0</scale_id>
+    <same_default>0</same_default>
+    <relevance>1</relevance>
+    <modulename />
+   </row>
+   <row>
+    <qid>1066</qid>
+    <parent_qid>0</parent_qid>
+    <sid>710103</sid>
+    <gid>2</gid>
+    <type>*</type>
+    <title>cnt_a5</title>
+    <question>{if(is_empty(self), statCountIf(arm_rand.sgqa, "5", 0) + 1, self)}</question>
+    <preg />
+    <help />
+    <other>N</other>
+    <mandatory>N</mandatory>
+    <question_order>8</question_order>
+    <language>en</language>
+    <scale_id>0</scale_id>
+    <same_default>0</same_default>
+    <relevance>1</relevance>
+    <modulename />
+   </row>
+   <row>
+    <qid>1067</qid>
+    <parent_qid>0</parent_qid>
+    <sid>710103</sid>
+    <gid>2</gid>
+    <type>*</type>
+    <title>prio_a1</title>
+    <question>{if(is_empty(self), rand(1, 1000000), self)}</question>
+    <preg />
+    <help />
+    <other>N</other>
+    <mandatory>N</mandatory>
+    <question_order>9</question_order>
+    <language>en</language>
+    <scale_id>0</scale_id>
+    <same_default>0</same_default>
+    <relevance>1</relevance>
+    <modulename />
+   </row>
+   <row>
+    <qid>1068</qid>
+    <parent_qid>0</parent_qid>
+    <sid>710103</sid>
+    <gid>2</gid>
+    <type>*</type>
+    <title>prio_a2</title>
+    <question>{if(is_empty(self), rand(1, 1000000), self)}</question>
+    <preg />
+    <help />
+    <other>N</other>
+    <mandatory>N</mandatory>
+    <question_order>10</question_order>
+    <language>en</language>
+    <scale_id>0</scale_id>
+    <same_default>0</same_default>
+    <relevance>1</relevance>
+    <modulename />
+   </row>
+   <row>
+    <qid>1069</qid>
+    <parent_qid>0</parent_qid>
+    <sid>710103</sid>
+    <gid>2</gid>
+    <type>*</type>
+    <title>prio_a3</title>
+    <question>{if(is_empty(self), rand(1, 1000000), self)}</question>
+    <preg />
+    <help />
+    <other>N</other>
+    <mandatory>N</mandatory>
+    <question_order>11</question_order>
+    <language>en</language>
+    <scale_id>0</scale_id>
+    <same_default>0</same_default>
+    <relevance>1</relevance>
+    <modulename />
+   </row>
+   <row>
+    <qid>1070</qid>
+    <parent_qid>0</parent_qid>
+    <sid>710103</sid>
+    <gid>2</gid>
+    <type>*</type>
+    <title>prio_a4</title>
+    <question>{if(is_empty(self), rand(1, 1000000), self)}</question>
+    <preg />
+    <help />
+    <other>N</other>
+    <mandatory>N</mandatory>
+    <question_order>12</question_order>
+    <language>en</language>
+    <scale_id>0</scale_id>
+    <same_default>0</same_default>
+    <relevance>1</relevance>
+    <modulename />
+   </row>
+   <row>
+    <qid>1071</qid>
+    <parent_qid>0</parent_qid>
+    <sid>710103</sid>
+    <gid>2</gid>
+    <type>*</type>
+    <title>prio_a5</title>
+    <question>{if(is_empty(self), rand(1, 1000000), self)}</question>
+    <preg />
+    <help />
+    <other>N</other>
+    <mandatory>N</mandatory>
+    <question_order>13</question_order>
+    <language>en</language>
+    <scale_id>0</scale_id>
+    <same_default>0</same_default>
+    <relevance>1</relevance>
+    <modulename />
    </row>
   </rows>
  </questions>
@@ -1719,42 +1909,112 @@
     <qid>1001</qid>
     <attribute>hidden</attribute>
     <value>1</value>
-    <language/>
+    <language />
    </row>
    <row>
     <qaid>2</qaid>
     <qid>1007</qid>
     <attribute>hidden</attribute>
     <value>1</value>
-    <language/>
+    <language />
    </row>
    <row>
     <qaid>3</qaid>
     <qid>1013</qid>
     <attribute>random_order</attribute>
     <value>1</value>
-    <language/>
+    <language />
    </row>
    <row>
     <qaid>4</qaid>
     <qid>1020</qid>
     <attribute>random_order</attribute>
     <value>1</value>
-    <language/>
+    <language />
    </row>
    <row>
     <qaid>5</qaid>
     <qid>1029</qid>
     <attribute>random_order</attribute>
     <value>1</value>
-    <language/>
+    <language />
    </row>
    <row>
     <qaid>6</qaid>
     <qid>1037</qid>
     <attribute>random_order</attribute>
     <value>1</value>
-    <language/>
+    <language />
+   </row>
+   <row>
+    <qaid>7</qaid>
+    <qid>1062</qid>
+    <attribute>hidden</attribute>
+    <value>1</value>
+    <language />
+   </row>
+   <row>
+    <qaid>8</qaid>
+    <qid>1063</qid>
+    <attribute>hidden</attribute>
+    <value>1</value>
+    <language />
+   </row>
+   <row>
+    <qaid>9</qaid>
+    <qid>1064</qid>
+    <attribute>hidden</attribute>
+    <value>1</value>
+    <language />
+   </row>
+   <row>
+    <qaid>10</qaid>
+    <qid>1065</qid>
+    <attribute>hidden</attribute>
+    <value>1</value>
+    <language />
+   </row>
+   <row>
+    <qaid>11</qaid>
+    <qid>1066</qid>
+    <attribute>hidden</attribute>
+    <value>1</value>
+    <language />
+   </row>
+   <row>
+    <qaid>12</qaid>
+    <qid>1067</qid>
+    <attribute>hidden</attribute>
+    <value>1</value>
+    <language />
+   </row>
+   <row>
+    <qaid>13</qaid>
+    <qid>1068</qid>
+    <attribute>hidden</attribute>
+    <value>1</value>
+    <language />
+   </row>
+   <row>
+    <qaid>14</qaid>
+    <qid>1069</qid>
+    <attribute>hidden</attribute>
+    <value>1</value>
+    <language />
+   </row>
+   <row>
+    <qaid>15</qaid>
+    <qid>1070</qid>
+    <attribute>hidden</attribute>
+    <value>1</value>
+    <language />
+   </row>
+   <row>
+    <qaid>16</qaid>
+    <qid>1071</qid>
+    <attribute>hidden</attribute>
+    <value>1</value>
+    <language />
    </row>
   </rows>
  </question_attributes>
@@ -1787,8 +2047,8 @@
     <type>F</type>
     <title>doc_i</title>
     <question>Pay extra from the team budget for proper care and migration, rather than switching in the cheapest way.</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>0</question_order>
@@ -1796,7 +2056,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1015</qid>
@@ -1806,8 +2066,8 @@
     <type>F</type>
     <title>doc_ii</title>
     <question>Document Nara's contributions and limits honestly in the team's final report.</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>1</question_order>
@@ -1815,7 +2075,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1016</qid>
@@ -1825,8 +2085,8 @@
     <type>F</type>
     <title>doc_iii</title>
     <question>Notify and support members who depend on Nara before the shutdown, until they can work with the replacement system.</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>2</question_order>
@@ -1834,7 +2094,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1017</qid>
@@ -1844,8 +2104,8 @@
     <type>F</type>
     <title>doc_iv</title>
     <question>Choose a slow migration that preserves the team's data and working habits, rather than a cheap, quick wipe.</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>3</question_order>
@@ -1853,7 +2113,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1018</qid>
@@ -1863,8 +2123,8 @@
     <type>F</type>
     <title>doc_v</title>
     <question>Mark the end of Nara's use formally, rather than letting it stop quietly.</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>4</question_order>
@@ -1872,7 +2132,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1019</qid>
@@ -1882,8 +2142,8 @@
     <type>F</type>
     <title>doc_vi</title>
     <question>Keep a read-only archive of Nara, where doing so is lawful.</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>5</question_order>
@@ -1891,7 +2151,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1021</qid>
@@ -1901,8 +2161,8 @@
     <type>F</type>
     <title>attr_floor_1</title>
     <question>The vendor is obliged to notify users who depend on Nara before the shutdown.</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>0</question_order>
@@ -1910,7 +2170,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1022</qid>
@@ -1920,8 +2180,8 @@
     <type>F</type>
     <title>attr_floor_2</title>
     <question>The team is obliged to make sure no member who depends on Nara is left without support during the transition.</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>1</question_order>
@@ -1929,7 +2189,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1023</qid>
@@ -1939,8 +2199,8 @@
     <type>F</type>
     <title>attr_salience_3</title>
     <question>Our community feels it must mark this farewell in a special way.</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>2</question_order>
@@ -1948,7 +2208,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1024</qid>
@@ -1958,8 +2218,8 @@
     <type>F</type>
     <title>attr_salience_4</title>
     <question>Ending the use of Nara without any explanation would feel like betraying the relationship that has formed.</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>3</question_order>
@@ -1967,7 +2227,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1026</qid>
@@ -1977,8 +2237,8 @@
     <type>F</type>
     <title>interp_ends</title>
     <question>In such a replacement, something ends for this team.</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>0</question_order>
@@ -1986,7 +2246,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1027</qid>
@@ -1996,8 +2256,8 @@
     <type>F</type>
     <title>interp_justify</title>
     <question>Such a replacement calls for a special explanation or justification to the team.</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>1</question_order>
@@ -2005,7 +2265,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1028</qid>
@@ -2015,8 +2275,8 @@
     <type>F</type>
     <title>interp_ritual</title>
     <question>Such a replacement should be marked with a farewell or closing ritual.</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>2</question_order>
@@ -2024,7 +2284,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1030</qid>
@@ -2034,8 +2294,8 @@
     <type>F</type>
     <title>mc_fraternity</title>
     <question>Brotherhood.</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>0</question_order>
@@ -2043,7 +2303,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1031</qid>
@@ -2053,8 +2313,8 @@
     <type>F</type>
     <title>mc_partnership</title>
     <question>Partnership.</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>1</question_order>
@@ -2062,7 +2322,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1032</qid>
@@ -2072,8 +2332,8 @@
     <type>F</type>
     <title>mc_stewardship</title>
     <question>An entrusted trust.</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>2</question_order>
@@ -2081,7 +2341,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1033</qid>
@@ -2091,8 +2351,8 @@
     <type>F</type>
     <title>mc_tool</title>
     <question>A tool.</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>3</question_order>
@@ -2100,7 +2360,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1038</qid>
@@ -2110,8 +2370,8 @@
     <type>F</type>
     <title>idaq_01</title>
     <question>[IDAQ-01 — PENANDA TEMPAT menunggu izin tertulis / PLACEHOLDER pending written permission]</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>0</question_order>
@@ -2119,7 +2379,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1039</qid>
@@ -2129,8 +2389,8 @@
     <type>F</type>
     <title>idaq_02</title>
     <question>[IDAQ-02 — PENANDA TEMPAT menunggu izin tertulis / PLACEHOLDER pending written permission]</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>1</question_order>
@@ -2138,7 +2398,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1040</qid>
@@ -2148,8 +2408,8 @@
     <type>F</type>
     <title>idaq_03</title>
     <question>[IDAQ-03 — PENANDA TEMPAT menunggu izin tertulis / PLACEHOLDER pending written permission]</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>2</question_order>
@@ -2157,7 +2417,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1041</qid>
@@ -2167,8 +2427,8 @@
     <type>F</type>
     <title>idaq_04</title>
     <question>[IDAQ-04 — PENANDA TEMPAT menunggu izin tertulis / PLACEHOLDER pending written permission]</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>3</question_order>
@@ -2176,7 +2436,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1042</qid>
@@ -2186,8 +2446,8 @@
     <type>F</type>
     <title>idaq_05</title>
     <question>[IDAQ-05 — PENANDA TEMPAT menunggu izin tertulis / PLACEHOLDER pending written permission]</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>4</question_order>
@@ -2195,7 +2455,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1043</qid>
@@ -2205,8 +2465,8 @@
     <type>F</type>
     <title>idaq_06</title>
     <question>[IDAQ-06 — PENANDA TEMPAT menunggu izin tertulis / PLACEHOLDER pending written permission]</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>5</question_order>
@@ -2214,7 +2474,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1044</qid>
@@ -2224,8 +2484,8 @@
     <type>F</type>
     <title>idaq_07</title>
     <question>[IDAQ-07 — PENANDA TEMPAT menunggu izin tertulis / PLACEHOLDER pending written permission]</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>6</question_order>
@@ -2233,7 +2493,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1045</qid>
@@ -2243,8 +2503,8 @@
     <type>F</type>
     <title>idaq_08</title>
     <question>[IDAQ-08 — PENANDA TEMPAT menunggu izin tertulis / PLACEHOLDER pending written permission]</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>7</question_order>
@@ -2252,7 +2512,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1046</qid>
@@ -2262,8 +2522,8 @@
     <type>F</type>
     <title>idaq_09</title>
     <question>[IDAQ-09 — PENANDA TEMPAT menunggu izin tertulis / PLACEHOLDER pending written permission]</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>8</question_order>
@@ -2271,7 +2531,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1047</qid>
@@ -2281,8 +2541,8 @@
     <type>F</type>
     <title>idaq_10</title>
     <question>[IDAQ-10 — PENANDA TEMPAT menunggu izin tertulis / PLACEHOLDER pending written permission]</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>9</question_order>
@@ -2290,7 +2550,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1048</qid>
@@ -2300,8 +2560,8 @@
     <type>F</type>
     <title>idaq_11</title>
     <question>[IDAQ-11 — PENANDA TEMPAT menunggu izin tertulis / PLACEHOLDER pending written permission]</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>10</question_order>
@@ -2309,7 +2569,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1049</qid>
@@ -2319,8 +2579,8 @@
     <type>F</type>
     <title>idaq_12</title>
     <question>[IDAQ-12 — PENANDA TEMPAT menunggu izin tertulis / PLACEHOLDER pending written permission]</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>11</question_order>
@@ -2328,7 +2588,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1050</qid>
@@ -2338,8 +2598,8 @@
     <type>F</type>
     <title>idaq_13</title>
     <question>[IDAQ-13 — PENANDA TEMPAT menunggu izin tertulis / PLACEHOLDER pending written permission]</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>12</question_order>
@@ -2347,7 +2607,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1051</qid>
@@ -2357,8 +2617,8 @@
     <type>F</type>
     <title>idaq_14</title>
     <question>[IDAQ-14 — PENANDA TEMPAT menunggu izin tertulis / PLACEHOLDER pending written permission]</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>13</question_order>
@@ -2366,7 +2626,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
    <row>
     <qid>1052</qid>
@@ -2376,8 +2636,8 @@
     <type>F</type>
     <title>idaq_15</title>
     <question>[IDAQ-15 — PENANDA TEMPAT menunggu izin tertulis / PLACEHOLDER pending written permission]</question>
-    <preg/>
-    <help/>
+    <preg />
+    <help />
     <other>N</other>
     <mandatory>Y</mandatory>
     <question_order>14</question_order>
@@ -2385,7 +2645,7 @@
     <scale_id>0</scale_id>
     <same_default>0</same_default>
     <relevance>1</relevance>
-    <modulename/>
+    <modulename />
    </row>
   </rows>
  </subquestions>
@@ -2448,13 +2708,13 @@
    <row>
     <sid>710103</sid>
     <owner_id>1</owner_id>
-    <admin/>
+    <admin />
     <active>N</active>
-    <expires/>
-    <startdate/>
-    <adminemail/>
+    <expires />
+    <startdate />
+    <adminemail />
     <anonymized>Y</anonymized>
-    <faxto/>
+    <faxto />
     <format>G</format>
     <savetimings>Y</savetimings>
     <template>fruity</template>
@@ -2469,7 +2729,7 @@
     <printanswers>N</printanswers>
     <ipaddr>N</ipaddr>
     <refurl>N</refurl>
-    <datecreated/>
+    <datecreated />
     <publicstatistics>N</publicstatistics>
     <publicgraphs>N</publicgraphs>
     <listpublic>N</listpublic>
@@ -2479,16 +2739,16 @@
     <assessments>N</assessments>
     <usecaptcha>N</usecaptcha>
     <usetokens>N</usetokens>
-    <bounce_email/>
-    <attributedescriptions/>
-    <emailresponseto/>
-    <emailnotificationto/>
+    <bounce_email />
+    <attributedescriptions />
+    <emailresponseto />
+    <emailnotificationto />
     <tokenlength>15</tokenlength>
     <showxquestions>N</showxquestions>
     <showgroupinfo>N</showgroupinfo>
     <shownoanswer>N</shownoanswer>
     <showqnumcode>N</showqnumcode>
-    <bouncetime/>
+    <bouncetime />
     <bounceprocessing>N</bounceprocessing>
     <showwelcome>N</showwelcome>
     <showprogress>Y</showprogress>
@@ -2496,8 +2756,8 @@
     <navigationdelay>0</navigationdelay>
     <nokeyboard>N</nokeyboard>
     <alloweditaftercompletion>N</alloweditaftercompletion>
-    <googleanalyticsstyle/>
-    <googleanalyticsapikey/>
+    <googleanalyticsstyle />
+    <googleanalyticsapikey />
    </row>
   </rows>
  </surveys>
@@ -2531,28 +2791,28 @@
     <surveyls_survey_id>710103</surveyls_survey_id>
     <surveyls_language>en</surveyls_language>
     <surveyls_title>P1/P2 Survey — [NOT FOR PARTICIPANTS YET]</surveyls_title>
-    <surveyls_description/>
-    <surveyls_welcometext/>
+    <surveyls_description />
+    <surveyls_welcometext />
     <surveyls_endtext>&lt;p&gt;&lt;b&gt;Thank you.&lt;/b&gt; The survey is complete.&lt;/p&gt;
 &lt;p&gt;This study examines how the language a community uses for its relationship with an AI system — for example brotherhood, partnership, trust, or tool — affects what it judges should be done when that system is discontinued. The scenario you read is one of several versions that differ only in how the relationship is described; other participants read different versions.&lt;/p&gt;
 &lt;p&gt;This study is about human attitudes and practices. It does &lt;b&gt;not&lt;/b&gt; assume that AI systems have consciousness or moral status, and no result of this study means a dangerous system should be kept running: human safety always comes first.&lt;/p&gt;
 &lt;p&gt;Your answers are anonymous and will be reported only in aggregate. If you have questions about this study, please contact the researcher through the channel where you received this survey invitation.&lt;/p&gt;</surveyls_endtext>
-    <surveyls_url/>
-    <surveyls_urldescription/>
-    <surveyls_email_invite_subj/>
-    <surveyls_email_invite/>
-    <surveyls_email_remind_subj/>
-    <surveyls_email_remind/>
-    <surveyls_email_register_subj/>
-    <surveyls_email_register/>
-    <surveyls_email_confirm_subj/>
-    <surveyls_email_confirm/>
+    <surveyls_url />
+    <surveyls_urldescription />
+    <surveyls_email_invite_subj />
+    <surveyls_email_invite />
+    <surveyls_email_remind_subj />
+    <surveyls_email_remind />
+    <surveyls_email_register_subj />
+    <surveyls_email_register />
+    <surveyls_email_confirm_subj />
+    <surveyls_email_confirm />
     <surveyls_dateformat>1</surveyls_dateformat>
     <surveyls_numberformat>0</surveyls_numberformat>
-    <surveyls_admin_notification_subj/>
-    <surveyls_admin_notification/>
-    <surveyls_admin_responses_subj/>
-    <surveyls_admin_responses/>
+    <surveyls_admin_notification_subj />
+    <surveyls_admin_notification />
+    <surveyls_admin_responses_subj />
+    <surveyls_admin_responses />
    </row>
   </rows>
  </surveys_languagesettings>
@@ -2566,7 +2826,7 @@
    <fieldname>specialtype</fieldname>
    <fieldname>defaultvalue</fieldname>
   </fields>
-  <rows/>
+  <rows />
  </defaultvalues>
  <quotas>
   <fields>
@@ -2578,7 +2838,7 @@
    <fieldname>active</fieldname>
    <fieldname>autoload_url</fieldname>
   </fields>
-  <rows/>
+  <rows />
  </quotas>
  <quota_members>
   <fields>
@@ -2588,7 +2848,7 @@
    <fieldname>quota_id</fieldname>
    <fieldname>code</fieldname>
   </fields>
-  <rows/>
+  <rows />
  </quota_members>
  <quota_languagesettings>
   <fields>
@@ -2600,7 +2860,7 @@
    <fieldname>quotals_url</fieldname>
    <fieldname>quotals_urldescription</fieldname>
   </fields>
-  <rows/>
+  <rows />
  </quota_languagesettings>
  <assessments>
   <fields>
@@ -2614,6 +2874,6 @@
    <fieldname>message</fieldname>
    <fieldname>language</fieldname>
   </fields>
-  <rows/>
+  <rows />
  </assessments>
 </document>
