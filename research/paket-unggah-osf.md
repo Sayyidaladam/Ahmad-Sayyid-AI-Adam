@@ -16,7 +16,7 @@ Isian berikut disiapkan untuk kolom metadata proyek/registrasi OSF. Teks deskrip
 
 - **Kata kunci (usulan):** human–AI relations; fraternity framing; duty of care; non-abandonment; AI decommissioning; vignette experiment; preregistration; anthropomorphism (IDAQ); Islamic ethics; maqasid; cross-linguistic (Indonesian, Arabic, English)
 - **Kategori subjek OSF (usulan):** Social and Behavioral Sciences — sesuaikan dengan taksonomi yang tampil saat unggah; jangan memaksakan kategori yang tidak ada.
-- **Lisensi usulan:** CC BY 4.0 untuk teks pra-registrasi dan materi instrumen milik proyek, **dengan pengecualian eksplisit**: butir IDAQ (Waytz, Cacioppo & Epley, 2010) bukan milik proyek dan tidak dilisensikan ulang oleh registrasi ini; pemakaian dan lampiran publiknya mengikuti izin tertulis penulis/penerbit (§4–§5). Bila izin IDAQ membatasi lisensi lampiran, lampiran IDAQ diberi catatan hak cipta tersendiri dan tidak dicakup CC BY. Lisensi final adalah keputusan Ahmad/kolaborator sebelum unggah.
+- **Lisensi usulan:** CC BY 4.0 untuk teks pra-registrasi dan materi instrumen milik proyek, **dengan pengecualian eksplisit**: butir IDAQ (Waytz, Cacioppo & Epley, 2010) bukan milik proyek dan tidak dilisensikan ulang oleh registrasi ini; pemakaian dan lampiran publiknya mengikuti izin tertulis Adam Waytz (11 Desember 2026; §3 L6), dan lampiran IDAQ diberi catatan atribusi/hak cipta tersendiri dan tidak dicakup CC BY. Lisensi final adalah keputusan Ahmad/kolaborator sebelum unggah.
 - **Visibilitas:** publik sejak unggah, tanpa embargo (Keputusan 3a). Konsekuensinya dinyatakan di muka: seluruh isi registrasi dan lampiran terbaca publik sejak diajukan, termasuk naskah vignette; tidak ada bagian yang bisa ditarik menjadi privat sesudahnya.
 - **Tautan terkait (usulan):** repo proyek Ahmad-Sayyid-AI-Adam dan laman labnya, dicantumkan sebagai tautan eksternal bila Ahmad menyetujui; tautan itu tidak menggantikan lampiran materi di registrasi.
 
@@ -45,7 +45,7 @@ Pemetaan berikut mengikuti struktur umum templat **OSF Preregistration** (Study 
 | Analysis Plan — Statistical models | §7 ANOVA + kontras terencana, bahasa faktor tetap tiga taraf, kovariat antropomorfisme penyesuai | Kontras interaksi dimensi × lengan adalah uji P2 yang sebenarnya. |
 | Analysis Plan — Inference criteria | §6 kriteria lulus/gagal P1, P2 cara (a)/(b), DEC-006, PRD-001; §7 koreksi Holm atas keluarga kontras terencana | Keluarga Holm = kontras gabungan terencana; per bahasa dan interaksi di luar keluarga, eksploratori. |
 | Analysis Plan — Data exclusion | §4 gagal attention check; waktu pengerjaan di bawah ambang detik final per bahasa dari uji keterbacaan | Angka ambang per bahasa wajib terisi sebelum unggah (§5 butir 3); tanpa angka ini kolom tidak boleh diajukan. |
-| Analysis Plan — Missing data | §7 aturan missing data/respons parsial (amandemen 2026-12-11): prorata index ≥4/6 butir dan ≥2/3 per subskala, prorata IDAQ ≥12/15, tanpa imputasi primer, sensitivitas complete-case | Celah tertutup sebagai usulan terkunci sebelum unggah; konfirmasi kolaborator atas aturan ini masih masuk daftar sisa §5 butir 6. |
+| Analysis Plan — Missing data | §7 aturan missing data/respons parsial (amandemen 2026-12-11): prorata index ≥4/6 butir dan ≥2/3 per subskala, prorata IDAQ ≥12/15, tanpa imputasi primer, sensitivitas complete-case | Celah tertutup sebagai usulan terkunci sebelum unggah; konfirmasi kolaborator atas aturan ini masih masuk daftar sisa §5 butir 5. |
 | Analysis Plan — Exploratory analysis | §5, §7 religiositas eksploratori, hasil per bahasa, interaksi lengan × bahasa, subskala IDAQ | Semuanya dinyatakan eksploratori di muka. |
 | Other | §8 ancaman validitas; §9 pelaporan hasil ke repo; penundaan Design C (§7); catatan ketegangan desain kepala dokumen | Keterbatasan ditempel utuh, bukan disingkat menjadi tidak terlihat. |
 | Lampiran (files) | §10 materi terlampir | Lihat daftar dan status §3 paket ini. |
@@ -63,16 +63,16 @@ Status per 11 Desember 2026. "Menunggu" berarti lampiran belum boleh diajukan se
 | L3 | Instrumen survei final tiga bahasa (persetujuan, penyaringan, vignette, index, atribusi, interpretasi, manipulation check, kovariat, debrief) | `instrumen-survei-trilingual.md` | **Menunggu tinjauan ahli**, **uji keterbacaan**, isian kolaborator/etik di lembar persetujuan, dan persetujuan atas butir [USULAN BUTIR]. |
 | L4 | Catatan kesetaraan makna antarversi + tabel istilah rawan | `naskah-vignette-trilingual.md` §6; `back-translation-vignette.md` | Draf siap; **menunggu** hasil tinjauan ahli yang mengadili istilah rawan. |
 | L5 | Hasil uji keterbacaan per bahasa + angka ambang eksklusi waktu per bahasa | `rencana-uji-keterbacaan.md` (rencana); hasil belum ada | **Menunggu uji keterbacaan** tiga bahasa di luar sampel; angka detik final per bahasa masuk L1 dan lampiran ini. |
-| L6 | Butir IDAQ 15 butir antropomorfik tiga bahasa | Slot §8.3 instrumen; bunyi belum ditempel | **Menunggu izin IDAQ** tertulis penulis/penerbit dan terjemahan ID/AR tertinjau ahli + back-translation. Selama izin belum ada: hanya rujukan artikel asli, bunyi butir tidak dilampirkan. |
+| L6 | Butir IDAQ 15 butir antropomorfik tiga bahasa | `lampiran-idaq-trilingual.md`; bunyi juga tertempel di §8.3 instrumen | **Izin tertulis diterima** dari Adam Waytz 11 Desember 2026 untuk pemakaian, terjemahan ID/AR, dan lampiran publik OSF/repo dengan atribusi penuh. Terjemahan ID/AR masih menunggu tinjauan ahli + back-translation dan belum tervalidasi psikometrik. |
 | L7 | Skrip analisis terkunci | Belum disiapkan | **Menunggu** penyiapan sejauh memungkinkan (§7 dokumen terkunci); bila tidak dilampirkan, ketiadaannya dinyatakan, bukan disiratkan ada. |
 | L8 | Paket tinjauan ahli Arab/Inggris | `paket-tinjauan-ahli-arab.md`, `paket-tinjauan-ahli-inggris.md` | Siap diteruskan ke peninjau; **bukan lampiran OSF** — dokumen kerja, tidak diunggah sebagai materi registrasi. |
-| L9 | Draf email izin IDAQ | `draf-email-izin-idaq.md` | Dokumen kerja; **bukan lampiran OSF**. Yang relevan bagi registrasi hanyalah izin tertulis yang kelak diterima, dicatat statusnya di L1. |
+| L9 | Draf email izin IDAQ | `draf-email-izin-idaq.md` | Dokumen kerja; **bukan lampiran OSF**. Izin tertulis diterima 11 Desember 2026 dan dicatat statusnya di L6 dan dokumen terkunci. |
 
 Catatan kebersihan berkas sebelum unggah: catatan kepala `instrumen-survei-trilingual.md` dan `naskah-vignette-trilingual.md` masih menyebut amandemen dua→tiga bahasa sebagai keputusan yang menunggu, padahal amandemen itu sudah diterapkan di dokumen terkunci (Opsi A). Kedua catatan itu diselaraskan sebelum berkasnya dilampirkan, supaya lampiran tidak bertentangan dengan registrasi. Tanda [USULAN BUTIR] dan [NAMA KOLABORATOR — Ahmad]/[AFILIASI/ETIK — Ahmad] harus hilang dari versi final yang dilampirkan.
 
 ## 4. Hal yang TIDAK boleh diunggah sebelum izin
 
-1. **Bunyi butir IDAQ** — Inggris maupun terjemahan Indonesia/Arab — tidak diposting di OSF publik atau repo publik sebelum izin tertulis pemakaian, penerjemahan, dan lampiran publik dari penulis (Waytz/Epley) atau penerbit (SAGE) diperoleh. Selama izin belum ada, registrasi hanya merujuk artikel asli (Waytz dkk., 2010, DOI 10.1177/1745691610369336). Email permintaan izin sudah terkirim 11 Desember 2026; balasan ditunggu dan izin belum ada pada saat paket ini ditulis.
+1. **Bunyi butir IDAQ di luar cakupan izin.** Izin tertulis Adam Waytz (11 Desember 2026) mencakup pemakaian 15 butir antropomorfik skala 0–10 tanpa IDAQ-NA, terjemahan Indonesia/Arab, dan pemostingan bunyi Inggris beserta kedua terjemahan sebagai lampiran OSF publik dan repo publik dengan atribusi penuh (`lampiran-idaq-trilingual.md`). Di luar cakupan itu — butir IDAQ-NA, pelisensian ulang butir, atau pemakaian tanpa atribusi — tidak diunggah. Terjemahan dinyatakan belum tervalidasi psikometrik sampai tinjauan ahli, back-translation, dan reliabilitas per bahasa dari data studi ada.
 2. **Registrasi itu sendiri** tidak diajukan sebelum daftar sisa §5 kosong: tanpa nama kolaborator/etik, tanpa angka ambang per bahasa, atau tanpa vignette final, unggahan melanggar Keputusan 5, 8a, dan 13a yang terkunci.
 3. **Materi yang menyiratkan persetujuan etik** yang belum ada. Status etik dinyatakan apa adanya; tidak ada nomor persetujuan, nama komite, atau afiliasi yang dicantumkan sebelum benar-benar ada dan diizinkan institusinya.
 4. **Data peserta apa pun** — termasuk data uji keterbacaan mentah yang bisa mengidentifikasi peserta. Yang dilampirkan dari uji keterbacaan adalah ringkasan hasil dan angka ambang, bukan data per orang.
@@ -86,11 +86,10 @@ Mengikuti daftar sisa dokumen terkunci, ditambah celah pengisian yang ditemukan 
 2. Tinjauan penutur asli/ahli versi Arab dan Inggris + back-translation istilah rawan, beserta revisinya; tiga versi instrumen final dan catatan kesetaraan makna.
 3. Tiga uji keterbacaan per bahasa di luar sampel dan angka ambang eksklusi waktu (detik) per bahasa (Keputusan 8a).
 4. Naskah vignette final kelima lengan tiga bahasa sesudah tinjauan dan uji keterbacaan (Keputusan 13a).
-5. Izin tertulis IDAQ dan terjemahan ID/AR tertinjau ahli + back-translation; atau, bila izin tidak diperoleh, keputusan eksplisit mengunggah hanya dengan rujukan artikel asli sesuai §10 dokumen terkunci.
-6. Konfirmasi kolaborator pendamping atas aturan missing data/respons parsial §7 dokumen terkunci (amandemen 2026-12-11); aturannya sudah dirumuskan dan terkunci sebelum unggah, perubahan hanya lewat amandemen bertanggal sebelum unggah.
-7. Persetujuan Ahmad/kolaborator atas butir [USULAN BUTIR] instrumen, termasuk butir manipulation check komitmen tertulis yang memerlukan amandemen pra-registrasi bila dipakai. (Penyelarasan catatan kepala instrumen/vignette soal amandemen tiga bahasa Opsi A, IDAQ 15 butir, dan keluarga Holm PR1–PR3 sudah dilakukan 2026-12-11.)
-8. Skrip analisis terkunci sejauh memungkinkan, atau pernyataan eksplisit ketiadaannya.
-9. Uji teknis randomisasi blok seimbang least-filled di server LimeSurvey sungguhan (amandemen metode randomisasi, 2026-12-11): penugasan dummy per bahasa dengan StatFunctions aktif, snapshot audit `cnt`/`prio`/`arm_rand` cocok, kegagalan terlihat bila plugin nonaktif, lalu seluruh data uji dihapus dan hitungan diverifikasi nol sebelum peluncuran. Selama belum lulus, metode dinyatakan belum teruji server di registrasi dan survei tidak diaktifkan.
+5. Konfirmasi kolaborator pendamping atas aturan missing data/respons parsial §7 dokumen terkunci (amandemen 2026-12-11); aturannya sudah dirumuskan dan terkunci sebelum unggah, perubahan hanya lewat amandemen bertanggal sebelum unggah.
+6. Persetujuan Ahmad/kolaborator atas butir [USULAN BUTIR] instrumen, termasuk butir manipulation check komitmen tertulis yang memerlukan amandemen pra-registrasi bila dipakai. (Penyelarasan catatan kepala instrumen/vignette soal amandemen tiga bahasa Opsi A, IDAQ 15 butir, dan keluarga Holm PR1–PR3 sudah dilakukan 2026-12-11.)
+7. Skrip analisis terkunci sejauh memungkinkan, atau pernyataan eksplisit ketiadaannya.
+8. Uji teknis randomisasi blok seimbang least-filled di server LimeSurvey sungguhan (amandemen metode randomisasi, 2026-12-11): penugasan dummy per bahasa dengan StatFunctions aktif, snapshot audit `cnt`/`prio`/`arm_rand` cocok, kegagalan terlihat bila plugin nonaktif, lalu seluruh data uji dihapus dan hitungan diverifikasi nol sebelum peluncuran. Selama belum lulus, metode dinyatakan belum teruji server di registrasi dan survei tidak diaktifkan.
 
 ## 6. Checklist unggah langkah demi langkah
 
@@ -98,7 +97,7 @@ Dijalankan hanya sesudah §5 kosong. Urutannya: finalisasi materi → unggah pub
 
 - [ ] 1. Pastikan daftar sisa §5 kosong dan dokumen terkunci tidak lagi memuat tanda [NAMA KOLABORATOR — Ahmad], [AFILIASI/ETIK — Ahmad], atau [USULAN BUTIR] pada versi yang diunggah.
 - [ ] 2. Bekukan versi final L1–L6 sebagai berkas tersendiri (PDF atau Markdown) dengan nama berkas yang jelas per lampiran dan per bahasa; jangan mengunggah berkas kerja yang masih berubah.
-- [ ] 3. Periksa izin IDAQ: bila izin tertulis ada, lampirkan butir tiga bahasa sesuai syarat izin; bila tidak ada, pastikan tidak ada bunyi butir di registrasi maupun lampiran, hanya rujukan artikel asli.
+- [ ] 3. Periksa lampiran IDAQ: izin tertulis Waytz 11 Desember 2026 ada; pastikan lampiran `lampiran-idaq-trilingual.md` ber-atribusi penuh, terjemahan dinyatakan belum tervalidasi, dan tidak dicakup lisensi CC BY registrasi.
 - [ ] 4. Buat proyek OSF (atau pakai proyek yang disepakati), tambahkan Ahmad dan kolaborator sebagai kontributor, sepakati urutan penulis dan peran.
 - [ ] 5. Isi metadata §1 paket ini: judul persis, deskripsi yang disetujui, kata kunci, kategori subjek, lisensi (dengan pengecualian IDAQ), tautan terkait bila disetujui.
 - [ ] 6. Buat registrasi baru dengan templat OSF Preregistration; verifikasi nama kolom templat saat itu terhadap pemetaan §2 dan catat perbedaan nama kolomnya.
@@ -106,7 +105,7 @@ Dijalankan hanya sesudah §5 kosong. Urutannya: finalisasi materi → unggah pub
 - [ ] 8. Isi angka ambang eksklusi waktu per bahasa dan perlakuan missing data pada kolomnya; cocokkan dengan L1 dan L5.
 - [ ] 9. Unggah lampiran L2–L6 (dan L7 bila ada) ke registrasi; buka tiap lampiran dari tampilan registrasi untuk memastikan berkas yang benar dan terbaca, termasuk arah RTL Arab.
 - [ ] 10. Tetapkan visibilitas **publik sejak unggah** tanpa embargo (Keputusan 3a); baca ulang peringatan OSF bahwa registrasi yang diajukan tidak bisa diubah isinya.
-- [ ] 11. Pratinjau registrasi lengkap bersama kolaborator: judul, penulis, hipotesis, N, ambang eksklusi, lampiran, lisensi, dan ketiadaan bunyi butir IDAQ tanpa izin.
+- [ ] 11. Pratinjau registrasi lengkap bersama kolaborator: judul, penulis, hipotesis, N, ambang eksklusi, lampiran, lisensi, dan atribusi serta catatan izin pada lampiran IDAQ.
 - [ ] 12. Ajukan registrasi; simpan DOI/tautan registrasi dan cap waktu pengajuan di repo proyek beserta entri CHANGELOG, tanpa menimpa entri lama.
 - [ ] 13. Sesudah cap waktu registrasi ada, barulah rekrutmen dan pengumpulan data utama dibuka; data uji keterbacaan tidak dicampur ke sampel utama.
 - [ ] 14. Setiap penyimpangan dari registrasi sesudah unggah dicatat dan dilaporkan sebagai eksploratori; perubahan desain sesudah data masuk tidak ditulis ulang ke registrasi.

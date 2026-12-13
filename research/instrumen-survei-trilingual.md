@@ -4,7 +4,7 @@ Status: **draf instrumen lengkap, belum diuji**, 11 Desember 2026. Berkas ini me
 
 > **Catatan kejujuran terjemahan.** Versi Indonesia adalah versi sumber. Versi Arab (MSA) dan Inggris adalah **draf terjemahan yang wajib ditinjau penutur asli/ahli dan melalui back-translation sebelum unggah**; keduanya belum divalidasi. Istilah rawan mengikuti tabel kesetaraan `naskah-vignette-trilingual.md` §6 (saudara/أخ/brother; amanah/أمانة/entrusted charge; kemitraan/شراكة/partnership; piagam/وثيقة التزام/charter; ritual/طقس/ritual). Instrumen ini **belum diuji** pada peserta mana pun; uji keterbacaan per bahasa (`rencana-uji-keterbacaan.md`) mendahului pengumpulan data utama. Revisi back-translation 2026-12-11 (A2 Arab, A4 Inggris, item interpretasi dan atribusi Arab, A3 Inggris) sudah diterapkan identik dengan naskah vignette; lihat riwayat revisi di naskah itu.
 >
-> **Status desain terkunci (diselaraskan 2026-12-11).** Amandemen tiga bahasa sudah diterapkan ke dokumen terkunci, bukan keputusan menunggu: bahasa instrumen **Indonesia, Arab, dan Inggris** (diamandemen dari dua negara/bahasa Keputusan 7c), pembagian N **Opsi A** (N total ≈875 sesudah eksklusi dibagi tiga bahasa, ≈290 per bahasa, ≈58 per lengan per bahasa; analisis gabungan utama, per bahasa eksploratori), populasi didefinisikan per bahasa instrumen dengan negara domisili dicatat, randomisasi lengan di dalam tiap bahasa, dan bahasa masuk model sebagai faktor tetap. Kovariat antropomorfisme adalah **IDAQ 15 butir antropomorfik** (Waytz dkk., 2010), skala asli 0–10, butir IDAQ-NA tidak diadministrasikan (amandemen redaksi IDAQ, 2026-12-11; bunyi butir menunggu izin tertulis, lihat §8.3 dan §10). Keluarga koreksi Holm adalah **tiga kontras primer PR1–PR3** (PR1 P1 fraternity gabungan vs A3 pada index; PR2 P2 interaksi dimensi fraternity vs A4; PR3 DEC-006 A2 vs A1 pada non-abandonment), kontras lain sekunder/eksploratori (amandemen keluarga Holm, 2026-12-11). Aturan missing data/respons parsial terkunci di dokumen pra-registrasi §7 (prorata index ≥4/6 butir dan ≥2/3 per subskala; prorata IDAQ ≥12/15; tanpa imputasi primer; sensitivitas complete-case) sebagai usulan terkunci sebelum unggah yang perlu konfirmasi kolaborator. Yang masih menunggu bukan lagi keputusan desain di atas, melainkan isian faktual pada §10.
+> **Status desain terkunci (diselaraskan 2026-12-11).** Amandemen tiga bahasa sudah diterapkan ke dokumen terkunci, bukan keputusan menunggu: bahasa instrumen **Indonesia, Arab, dan Inggris** (diamandemen dari dua negara/bahasa Keputusan 7c), pembagian N **Opsi A** (N total ≈875 sesudah eksklusi dibagi tiga bahasa, ≈290 per bahasa, ≈58 per lengan per bahasa; analisis gabungan utama, per bahasa eksploratori), populasi didefinisikan per bahasa instrumen dengan negara domisili dicatat, randomisasi lengan di dalam tiap bahasa, dan bahasa masuk model sebagai faktor tetap. Kovariat antropomorfisme adalah **IDAQ 15 butir antropomorfik** (Waytz dkk., 2010), skala asli 0–10, butir IDAQ-NA tidak diadministrasikan (amandemen redaksi IDAQ, 2026-12-11; izin tertulis Waytz diterima 2026-12-11, bunyi tertempel di §8.3 dan `lampiran-idaq-trilingual.md`). Keluarga koreksi Holm adalah **tiga kontras primer PR1–PR3** (PR1 P1 fraternity gabungan vs A3 pada index; PR2 P2 interaksi dimensi fraternity vs A4; PR3 DEC-006 A2 vs A1 pada non-abandonment), kontras lain sekunder/eksploratori (amandemen keluarga Holm, 2026-12-11). Aturan missing data/respons parsial terkunci di dokumen pra-registrasi §7 (prorata index ≥4/6 butir dan ≥2/3 per subskala; prorata IDAQ ≥12/15; tanpa imputasi primer; sensitivitas complete-case) sebagai usulan terkunci sebelum unggah yang perlu konfirmasi kolaborator. Yang masih menunggu bukan lagi keputusan desain di atas, melainkan isian faktual pada §10.
 >
 > **Tanpa outcome uang.** Sesuai Keputusan 4c, tidak ada alokasi bonus/uang dalam instrumen ini. Item berbiaya pada duty-of-care index (butir i dan iv) mengukur kesediaan menanggung biaya yang dilaporkan peserta; outcome adalah penilaian dan niat, bukan perilaku, dan tidak boleh disebut perilaku.
 
@@ -300,7 +300,61 @@ Ditempatkan di antara butir kovariat, skala persetujuan 7 poin yang sama.
 
 Kovariat ini diukur dengan Individual Differences in Anthropomorphism Questionnaire (Waytz, Cacioppo & Epley, 2010), 15 butir antropomorfik, skala 0–10. Butir IDAQ-NA tidak diadministrasikan; penyimpangan ini dinyatakan di pra-registrasi (amandemen redaksi IDAQ, 2026-12-11 — sebutan lama "IDAQ-short" tidak menunjuk instrumen resmi dan tidak dipakai lagi). Enam butir usulan antropomorfisme umum yang semula menjadi penanda tempat slot ini sudah dikeluarkan dan tidak dipakai.
 
-**[BUNYI BUTIR IDAQ — ditempel di sini sesudah izin tertulis penulis/penerbit.]** Bunyi butir Inggris mengikuti Table 4 artikel asli; sebelum izin tertulis pemakaian, penerjemahan, dan lampiran publik diperoleh, bunyi lengkapnya tidak diposting di berkas ini dan hanya dirujuk lewat artikel asli (Waytz dkk., 2010, DOI 10.1177/1745691610369336; naskah penulis di PMC4021380). Versi Indonesia dan Arab adalah terjemahan baru proyek ini, wajib ditinjau ahli dan di-back-translate sebelum unggah, belum tervalidasi psikometrik; reliabilitas per bahasa dilaporkan dari data studi ini.
+**Bunyi butir** (izin tertulis Adam Waytz, 11 Desember 2026, untuk pemakaian, terjemahan, dan lampiran publik dengan atribusi penuh; lampiran lengkap beserta catatan istilah rawan: `lampiran-idaq-trilingual.md`). Angka dalam kurung siku adalah nomor butir administrasi asli. Butir ditampilkan dalam urutan acak per peserta. Versi Indonesia dan Arab adalah terjemahan baru proyek ini, wajib ditinjau ahli dan di-back-translate sebelum unggah, belum tervalidasi psikometrik; reliabilitas per bahasa dilaporkan dari data studi ini.
+
+**ID:**
+
+1. [3] Sejauh mana teknologi — perangkat dan mesin untuk manufaktur, hiburan, dan proses produktif (mis. mobil, komputer, televisi) — memiliki niat?
+2. [4] Sejauh mana ikan pada umumnya memiliki kehendak bebas?
+3. [7] Sejauh mana gunung pada umumnya memiliki kehendak bebas?
+4. [9] Sejauh mana sebuah televisi mengalami emosi?
+5. [11] Sejauh mana robot pada umumnya memiliki kesadaran?
+6. [12] Sejauh mana sapi memiliki niat?
+7. [13] Sejauh mana sebuah mobil memiliki kehendak bebas?
+8. [14] Sejauh mana samudra memiliki kesadaran?
+9. [17] Sejauh mana komputer pada umumnya memiliki pikiran sendiri?
+10. [20] Sejauh mana seekor cheetah mengalami emosi?
+11. [21] Sejauh mana lingkungan mengalami emosi?
+12. [22] Sejauh mana serangga pada umumnya memiliki pikiran sendiri?
+13. [23] Sejauh mana sebatang pohon memiliki pikiran sendiri?
+14. [26] Sejauh mana angin memiliki niat?
+15. [29] Sejauh mana reptil pada umumnya memiliki kesadaran?
+
+**AR:**
+
+1. [3] إلى أي مدى تمتلك التكنولوجيا — الأجهزة والآلات المستخدمة في التصنيع والترفيه والعمليات الإنتاجية (مثل السيارات والحواسيب وأجهزة التلفاز) — نوايا؟
+2. [4] إلى أي مدى تمتلك السمكة العادية إرادة حرة؟
+3. [7] إلى أي مدى يمتلك الجبل العادي إرادة حرة؟
+4. [9] إلى أي مدى يشعر جهاز التلفاز بمشاعر؟
+5. [11] إلى أي مدى يمتلك الروبوت العادي وعيًا؟
+6. [12] إلى أي مدى تمتلك الأبقار نوايا؟
+7. [13] إلى أي مدى تمتلك سيارة إرادة حرة؟
+8. [14] إلى أي مدى يمتلك المحيط وعيًا؟
+9. [17] إلى أي مدى يمتلك الحاسوب العادي عقلًا خاصًّا به؟
+10. [20] إلى أي مدى يشعر الفهد بمشاعر؟
+11. [21] إلى أي مدى تشعر البيئة بمشاعر؟
+12. [22] إلى أي مدى تمتلك الحشرة العادية عقلًا خاصًّا بها؟
+13. [23] إلى أي مدى تمتلك شجرة عقلًا خاصًّا بها؟
+14. [26] إلى أي مدى تمتلك الرياح نوايا؟
+15. [29] إلى أي مدى يمتلك الزاحف العادي وعيًا؟
+
+**EN:**
+
+1. [3] To what extent does technology—devices and machines for manufacturing, entertainment, and productive processes (e.g., cars, computers, television sets)—have intentions?
+2. [4] To what extent does the average fish have free will?
+3. [7] To what extent does the average mountain have free will?
+4. [9] To what extent does a television set experience emotions?
+5. [11] To what extent does the average robot have consciousness?
+6. [12] To what extent do cows have intentions?
+7. [13] To what extent does a car have free will?
+8. [14] To what extent does the ocean have consciousness?
+9. [17] To what extent does the average computer have a mind of its own?
+10. [20] To what extent does a cheetah experience emotions?
+11. [21] To what extent does the environment experience emotions?
+12. [22] To what extent does the average insect have a mind of its own?
+13. [23] To what extent does a tree have a mind of its own?
+14. [26] To what extent does the wind have intentions?
+15. [29] To what extent does the average reptile have consciousness?
 
 Instruksi peserta:
 
@@ -362,7 +416,7 @@ Debrief terkunci menyatakan studi tentang sikap dan praktik yang dinilai manusia
 
 1. Peninjauan penutur asli/ahli + back-translation untuk seluruh versi Arab dan Inggris, termasuk jangkar skala.
 2. Uji keterbacaan per bahasa; estimasi waktu 10–15 menit dan ambang eksklusi final berasal dari uji itu, bukan dari berkas ini.
-3. Izin tertulis pemakaian, penerjemahan, dan lampiran publik butir IDAQ 15 butir dari penulis/penerbit, lalu bunyi butir ditempel ke §8.3 beserta terjemahan Indonesia dan Arab yang ditinjau ahli dan di-back-translate; selama izin belum ada, bunyi butir tidak diposting dan hanya dirujuk lewat artikel asli.
+3. Tinjauan ahli + back-translation terjemahan Indonesia dan Arab butir IDAQ (izin tertulis Waytz diterima 2026-12-11; bunyi sudah tertempel di §8.3 dan `lampiran-idaq-trilingual.md`, belum tervalidasi psikometrik).
 4. Isian [NAMA KOLABORATOR — Ahmad] dan [AFILIASI/ETIK — Ahmad] di lembar persetujuan, mengikuti susunan kolaborasi dan jalur etik Keputusan 5.
 5. Persetujuan Ahmad/kolaborator atas semua butir bertanda [USULAN BUTIR], termasuk butir manipulation check komitmen tertulis yang memerlukan amandemen pra-registrasi.
 6. Konfirmasi kolaborator pendamping atas aturan missing data/respons parsial dokumen pra-registrasi §7 (amandemen 2026-12-11). Amandemen tiga bahasa Opsi A, IDAQ 15 butir, dan keluarga Holm primer PR1–PR3 sudah diterapkan ke dokumen terkunci dan bukan lagi butir yang menunggu.
