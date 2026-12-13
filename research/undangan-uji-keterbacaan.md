@@ -6,7 +6,7 @@ Catatan sebelum mengirim:
 
 - Isi penanda `[TAUTAN]`, `[NAMA/KONTAK]`, dan bila perlu `[BATAS WAKTU]`; jangan kirim dengan penanda yang masih kosong.
 - Populasi/negara tiap bahasa harus sudah ditetapkan Ahmad sebelum rekrutmen bahasa itu dibuka (rencana uji §1–§2). Undangan Arab dan Inggris tidak boleh disebar ke penutur dari mana saja tanpa penetapan itu.
-- Estimasi di undangan ditulis ±15–20 menit total. Instrumen sendiri diperkirakan ±10–15 menit dan wawancara singkat sesudahnya direncanakan ±10 menit, jadi total nyata bisa mencapai ±20–25 menit; Ahmad perlu memutuskan angka yang dijanjikan sebelum undangan dikirim, dan angka itu tidak boleh lebih kecil dari yang realistis.
+- Estimasi di undangan ditulis ±20–25 menit total. Instrumen sendiri diperkirakan ±10–15 menit dan wawancara singkat sesudahnya direncanakan ±10 menit, jadi total nyata bisa mencapai ±20–25 menit; Ahmad perlu memutuskan angka yang dijanjikan sebelum undangan dikirim, dan angka itu tidak boleh lebih kecil dari yang realistis.
 - Versi Arab dan Inggris adalah draf yang mengikuti status terjemahan instrumen: wajib ditinjau penutur asli/ahli sebelum dipakai merekrut.
 
 ## 1. Teks undangan siap teruskan
@@ -15,7 +15,7 @@ Catatan sebelum mengirim:
 
 > Assalamu'alaikum / Halo, saya Ahmad Sayyid Al Adam. Saya sedang menyiapkan survei penelitian tentang bagaimana komunitas kerja menilai akhir pemakaian sistem AI yang telah lama mereka gunakan. Sebelum survei utama dijalankan, saya perlu menguji kejelasan instrumennya: apakah skenario dan pertanyaannya mudah dipahami.
 >
-> Saya mencari **10 peserta** untuk uji keterbacaan versi Bahasa Indonesia. Yang Anda lakukan: mengisi survei singkat secara mandiri (±10–15 menit), lalu menjawab beberapa pertanyaan singkat tentang apa yang Anda pahami dari skenario dan istilah-istilahnya, dengan kata-kata Anda sendiri. Totalnya sekitar **15–20 menit**. Tidak ada jawaban benar atau salah; yang diuji adalah kejelasan instrumennya, bukan sikap atau pengetahuan Anda.
+> Saya mencari **10 peserta** untuk uji keterbacaan versi Bahasa Indonesia. Yang Anda lakukan: mengisi survei singkat secara mandiri (±10–15 menit), lalu menjawab beberapa pertanyaan singkat tentang apa yang Anda pahami dari skenario dan istilah-istilahnya, dengan kata-kata Anda sendiri. Totalnya sekitar **20–25 menit**. Tidak ada jawaban benar atau salah; yang diuji adalah kejelasan instrumennya, bukan sikap atau pengetahuan Anda.
 >
 > Partisipasi bersifat **sukarela dan tanpa kompensasi**. Jawaban Anda **anonim** (tanpa nama/email) dan dilaporkan hanya dalam bentuk gabungan. Karena Anda sudah melihat instrumennya, peserta uji keterbacaan **tidak ikut survei utama** nanti.
 >
@@ -23,13 +23,13 @@ Catatan sebelum mengirim:
 
 Versi sangat singkat (WhatsApp satu paragraf):
 
-> Halo, saya Ahmad Sayyid Al Adam. Saya mencari 10 sukarelawan untuk uji keterbacaan instrumen survei penelitian saya (Bahasa Indonesia): mengisi survei singkat lalu memparafrasekan pemahaman Anda, total ±15–20 menit, anonim, tanpa kompensasi, dan peserta uji tidak ikut survei utama. Syarat: 18+, mahasiswa/profesional pengguna AI. Bila bersedia: [TAUTAN]. Terima kasih!
+> Halo, saya Ahmad Sayyid Al Adam. Saya mencari 10 sukarelawan untuk uji keterbacaan instrumen survei penelitian saya (Bahasa Indonesia): mengisi survei singkat lalu memparafrasekan pemahaman Anda, total ±20–25 menit, anonim, tanpa kompensasi, dan peserta uji tidak ikut survei utama. Syarat: 18+, mahasiswa/profesional pengguna AI. Bila bersedia: [TAUTAN]. Terima kasih!
 
 ### 1.2 العربية (MSA — draf, wajib ditinjau penutur/ahli)
 
 > السلام عليكم / مرحبًا، أنا أحمد سيد آل آدم. أُعدّ استبيانًا بحثيًّا حول كيفية تقييم مجتمعات العمل لنهاية استخدام نظام ذكاء اصطناعي استخدمته مدة طويلة. وقبل إطلاق الاستبيان الرئيسي، أحتاج إلى اختبار وضوح أداته: هل السيناريو والأسئلة سهلة الفهم؟
 >
-> أبحث عن **١٠ مشاركين** لاختبار قابلية قراءة النسخة العربية. ما ستفعله: ملء استبيان قصير بنفسك (نحو ١٠–١٥ دقيقة)، ثم الإجابة عن أسئلة قصيرة عمّا فهمته من السيناريو ومصطلحاته بكلماتك الخاصة. المجموع نحو **١٥–٢٠ دقيقة**. لا توجد إجابات صحيحة أو خاطئة؛ ما يُختبَر هو وضوح الأداة، لا موقفك أو معرفتك.
+> أبحث عن **١٠ مشاركين** لاختبار قابلية قراءة النسخة العربية. ما ستفعله: ملء استبيان قصير بنفسك (نحو ١٠–١٥ دقيقة)، ثم الإجابة عن أسئلة قصيرة عمّا فهمته من السيناريو ومصطلحاته بكلماتك الخاصة. المجموع نحو **٢٠–٢٥ دقيقة**. لا توجد إجابات صحيحة أو خاطئة؛ ما يُختبَر هو وضوح الأداة، لا موقفك أو معرفتك.
 >
 > المشاركة **طوعية ودون أي مقابل مادي**. إجاباتك **مجهولة الهوية** (دون اسم أو بريد إلكتروني) وتُعرَض في صورة مجمّعة فقط. ولأنك ستكون قد اطّلعت على الأداة، فإن مشاركي اختبار قابلية القراءة **لن يشاركوا في الاستبيان الرئيسي** لاحقًا.
 >
@@ -37,13 +37,13 @@ Versi sangat singkat (WhatsApp satu paragraf):
 
 Versi sangat singkat:
 
-> مرحبًا، أنا أحمد سيد آل آدم. أبحث عن ١٠ متطوّعين لاختبار قابلية قراءة أداة استبيان بحثي (النسخة العربية): ملء استبيان قصير ثم إعادة صياغة ما فهمته بكلماتك، المجموع نحو ١٥–٢٠ دقيقة، مجهول الهوية، دون مقابل مادي، ومشاركو الاختبار لن يشاركوا في الاستبيان الرئيسي. الشروط: ١٨ عامًا فأكثر، طالب جامعي أو مهني يستخدم الذكاء الاصطناعي. إن كنت راغبًا: [الرابط]. شكرًا!
+> مرحبًا، أنا أحمد سيد آل آدم. أبحث عن ١٠ متطوّعين لاختبار قابلية قراءة أداة استبيان بحثي (النسخة العربية): ملء استبيان قصير ثم إعادة صياغة ما فهمته بكلماتك، المجموع نحو ٢٠–٢٥ دقيقة، مجهول الهوية، دون مقابل مادي، ومشاركو الاختبار لن يشاركوا في الاستبيان الرئيسي. الشروط: ١٨ عامًا فأكثر، طالب جامعي أو مهني يستخدم الذكاء الاصطناعي. إن كنت راغبًا: [الرابط]. شكرًا!
 
 ### 1.3 English (draft — native-speaker review required)
 
 > Hello, I am Ahmad Sayyid Al Adam. I am preparing a research survey on how work communities judge the end of use of an AI system they have used for a long time. Before the main survey runs, I need to test the clarity of the instrument: whether the scenario and the questions are easy to understand.
 >
-> I am looking for **10 participants** for a readability test of the English version. What you would do: complete a short survey on your own (about 10–15 minutes), then answer a few brief questions about what you understood from the scenario and its terms, in your own words. In total about **15–20 minutes**. There are no right or wrong answers; what is being tested is the clarity of the instrument, not your views or knowledge.
+> I am looking for **10 participants** for a readability test of the English version. What you would do: complete a short survey on your own (about 10–15 minutes), then answer a few brief questions about what you understood from the scenario and its terms, in your own words. In total about **20–25 minutes**. There are no right or wrong answers; what is being tested is the clarity of the instrument, not your views or knowledge.
 >
 > Participation is **voluntary and unpaid**. Your answers are **anonymous** (no name or email) and reported only in aggregate. Because you will have seen the instrument, readability-test participants **will not take part in the main survey** later.
 >
@@ -51,7 +51,7 @@ Versi sangat singkat:
 
 Versi sangat singkat:
 
-> Hello, I am Ahmad Sayyid Al Adam. I am looking for 10 volunteers for a readability test of my research survey instrument (English version): complete a short survey, then paraphrase what you understood, about 15–20 minutes in total, anonymous, unpaid, and test participants will not join the main survey. Requirements: 18+, student or professional AI user. If willing: [LINK]. Thank you!
+> Hello, I am Ahmad Sayyid Al Adam. I am looking for 10 volunteers for a readability test of my research survey instrument (English version): complete a short survey, then paraphrase what you understood, about 20–25 minutes in total, anonymous, unpaid, and test participants will not join the main survey. Requirements: 18+, student or professional AI user. If willing: [LINK]. Thank you!
 
 ## 2. Instruksi untuk Ahmad: memilih peserta per lengan
 
@@ -108,3 +108,5 @@ Sesudah 10 peserta satu bahasa selesai, ringkas hasilnya dengan format lampiran 
 ## 4. Status kejujuran
 
 Undangan ini **belum dikirim** dan peserta **belum direkrut**. Teks Arab dan Inggris mengikuti status draf terjemahan instrumen dan wajib ditinjau penutur asli/ahli sebelum dipakai. Angka waktu di undangan adalah estimasi yang harus diputuskan Ahmad (lihat catatan di kepala berkas). Uji keterbacaan bukan pengumpulan data utama; hasilnya hanya menghasilkan ambang eksklusi per bahasa dan sinyal revisi instrumen.
+
+> Keputusan Ahmad, 13 Desember 2026: janji waktu undangan 20–25 menit (keputusan akhir, menggantikan 15–20).

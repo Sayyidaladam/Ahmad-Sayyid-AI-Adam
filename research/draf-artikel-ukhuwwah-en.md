@@ -176,7 +176,7 @@ Second-wave placement references (metadata and abstracts verified from publisher
 
 ## Translator's notes: terms for adjudication
 
-The following renderings were chosen provisionally and should be adjudicated by the author and a native-speaker editor:
+The following renderings were chosen provisionally and adjudicated by the author on 13 December 2026: all renderings below accepted as they stand; native-speaker editor review still recommended:
 
 1. *ukhuwah* rendered "fraternity" (following the project's own English usage and HAFF's expansion), not "brotherhood" — except in Qur'anic/hadith translation contexts, where "brothers/brotherhood" is retained. DECIDED by Ahmad, 13 December 2026: "fraternity" is the rendering; "brothers/brotherhood" retained only in Qur'anic/hadith quotation contexts.
 2. *'illah* rendered "operative ground" (from the abstract's existing translation), not the standard legal-theory "effective cause" / "ratio legis". Consistency with usul al-fiqh literature should be checked.
