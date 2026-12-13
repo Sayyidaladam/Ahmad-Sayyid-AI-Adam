@@ -5,9 +5,31 @@ philosophical_horizon: Ukhuwah Dzakaiyah
 candidate_framework: HAFF
 state: VERSIONED_OUTPUT
 current_mode: DEVELOPMENT
-last_updated: 2026-12-08
+last_updated: 2026-12-13
 public_lab: https://sayyidaladam.github.io/Ahmad-Sayyid-AI-Adam/
 notes: >
+  Update 2026-12-13 (VER-042): status surfaces synchronized to the
+  recorded DEC-008..DEC-012 line. HAFF v0.4 is the candidate framework in
+  force per DEC-010 (2026-12-11), adopting lexical safety priority,
+  continuity-bundle individuation, and salience-not-existence over the
+  v0.3 candidate (DEC-007). DEC-008 closes CTR-002 as a premise dispute;
+  DEC-009 keeps CTR-001 open; DEC-011 approves withholding the name
+  ukhuwwah while the object cannot be a party, so CTR-003 is closed
+  conditionally on its terminological side and open on its empirical
+  side; DEC-012 adopts three clause-repair procedures as an elaboration
+  of the v0.4 candidate, not a new framework version. The P1/P2
+  pre-registration in the repository is locked (thirteen owner
+  decisions, Indonesian/Arabic/English, Option A total N approx. 875,
+  15-item IDAQ with Adam Waytz's permission and the trilingual appendix
+  published 2026-12-13) but has NOT been uploaded to OSF; the remaining
+  upload prerequisites are human ones: a named collaborating companion
+  and ethics route, expert review of the translations, and readability
+  testing per language. The Journal of Islamic Ethics article has
+  completed EI3 transliteration with Word/PDF files ready and has not
+  been submitted. HAFF v0.4 remains a candidate framework, the theory
+  gate remains unpassed, P1/P2 remain untested with no empirical data,
+  and UNC-004 remains open. State remains VERSIONED_OUTPUT for the
+  recorded line; current_mode remains DEVELOPMENT.
   Update 2026-12-08 (VER-037): DEC-007 REFRAME — HAFF v0.2 reframed as
   v0.3 after audit. Normative, empirical, and genealogical tracks are
   separated; standing is replaced by procedural non-abandonment in human

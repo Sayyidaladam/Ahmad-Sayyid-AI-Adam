@@ -29,7 +29,9 @@ Indeks lengkap dan alur baca: [research/README.md](research/README.md). Yang ter
 - [research/perbaikan-tiga-celah-haff.md](research/perbaikan-tiga-celah-haff.md) dan [research/haff-v0.4-draf-usulan.md](research/haff-v0.4-draf-usulan.md) — perbaikan tiga celah dan rumusan HAFF v0.4; **diadopsi sebagai v0.4 kandidat lewat DEC-010 (2026-12-11)**
 - [research/rubrik-maqasid-v2.md](research/rubrik-maqasid-v2.md) — rubrik maqasid v2 (usulan), mengatasi tiga kegagalan rubrik di kasus tepi
 - [research/praregistrasi-p1-p2-terkunci.md](research/praregistrasi-p1-p2-terkunci.md) — pra-registrasi P1/P2 terkunci: 13 keputusan terjawab (2026-12-11), tiga bahasa Indonesia/Arab/Inggris Opsi A N total ≈875, belum diunggah ke OSF (draf awalnya, [research/draf-praregistrasi-p1-p2.md](research/draf-praregistrasi-p1-p2.md), tergantikan)
-- [research/penutupan-ctr.md](research/penutupan-ctr.md) — bedah CTR-001/002/003; DEC-008/009 tercatat 2026-12-11, usulan penahanan nama menjadi usulan DEC-011 (belum disetujui)
+- [research/lampiran-idaq-trilingual.md](research/lampiran-idaq-trilingual.md) — lampiran IDAQ 15 butir trilingual terbit 2026-12-13 dengan izin Adam Waytz; audit pra-unggah OSF menyisakan nol sisa mesin, unggah OSF menunggu kolaborator pendamping dan jalur etik, tinjauan ahli terjemahan, dan uji keterbacaan per bahasa
+- [research/artikel-jie.md](research/artikel-jie.md) — artikel Journal of Islamic Ethics: transliterasi EI3 tuntas, berkas Word/PDF siap, ukhuwah diterjemahkan “fraternity”; belum terkirim dan penanda celahnya dipertahankan
+- [research/penutupan-ctr.md](research/penutupan-ctr.md) — bedah CTR-001/002/003; DEC-008 menutup CTR-002 dan DEC-009 membiarkan CTR-001 terbuka (2026-12-11); penahanan nama ukhuwwah disetujui sebagai DEC-011 (CTR-003 terminologis tertutup bersyarat, empiris terbuka) dan tiga prosedur perbaikan klausul diadopsi dengan perubahan per DEC-012 sebagai elaborasi HAFF v0.4 kandidat
 
 ## License
 MIT — see [LICENSE](LICENSE).
